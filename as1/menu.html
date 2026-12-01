@@ -9,23 +9,59 @@
 </head>
 
 <body>
+
     <!-- HEADER -->
     <header class="header hero-header">
 
         <div class="header-container">
 
+            <!-- Logo -->
             <div class="header-logo">
                 <img src="images/logo.png" alt="ROMALIYA Logo">
             </div>
 
             <!-- Navigation -->
-            <nav class="header-nav">
+            <nav class="header-nav" id="mobile-menu">
+
                 <a href="index.html">Home</a>
-                <a href="#">Menu</a>
-                <a href="#">Order</a>
-                <a href="#">Promotion</a>
-                <a href="#">About Us</a>
-                <a href="#">Our Restaurant</a>
+                <a href="menu.html">Menu</a>
+                <a href="order.html">Order</a>
+                <a href="promotion.html">Promotion</a>
+
+                <!-- About Us Submenu -->
+                <div class="has-submenu">
+                    <a href="about_us.html">About Us</a>
+
+                    <div class="submenu">
+                        <a href="about_us.html#culinary">
+                            Culinary Philosophy
+                        </a>
+
+                        <a href="about_us.html#commitment">
+                            Our Commitment
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Our Restaurant Submenu -->
+                <div class="has-submenu">
+                    <a href="our_restaurant.html">Our Restaurant</a>
+
+                    <div class="submenu">
+                        <a href="our_restaurant.html#elegance">
+                            Elegance in Every Detail
+                        </a>
+
+                        <a href="our_restaurant.html#gallery">
+                            Gallery
+                        </a>
+
+                        <a href="our_restaurant.html#testimonials">
+                            Testimonials
+                        </a>
+                    </div>
+                </div>
+
             </nav>
 
             <!-- Order Icon -->
@@ -33,15 +69,15 @@
                 <img src="images/order.png" alt="Order">
             </a>
 
-            <div class="header-hamburger">
-                <img src="images/hamburger.png" alt="hamburger">
-            </div>
-    
-
+            <!-- Hamburger Menu Toggle -->
+                <div class="header-hamburger" id="menu-toggle">
+                    &#9776;
+                </div>
 
         </div>
 
     </header>
+
 
     <main>
 
@@ -303,6 +339,8 @@
         </div>
 
     </footer>
+    
+    <script src="js/hamburger_menu.js"></script>
     
 </body>
 </html>

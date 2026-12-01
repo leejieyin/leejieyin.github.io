@@ -1,0 +1,778 @@
+
+/* FEATURED PROMOTION */
+
+.promotion-hero {
+    display: flex;
+    background-color: var(--bg-black);
+}
+
+/* Promotion Image */
+
+.promotion-image {
+    width: 50%;
+}
+
+.promotion-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Promotion Content */
+
+.promotion-content {
+    width: 50%;
+    padding: 0 6%;
+    color: var(--text-white);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+}
+
+
+/* === SEASONAL SPECIALS === */
+
+.seasonal-specials {
+    background-color: var(--bg-white);
+    padding: 100px 9%;
+    text-align: center;
+}
+
+/* Heading */
+
+.seasonal-heading {
+    margin-bottom: 70px;
+}
+
+.seasonal-divider {
+    width: 60px;
+    border-top: 1px solid var(--grey-light);
+    margin: 20px auto 35px;
+}
+
+.seasonal-heading h2 {
+    margin-bottom: 25px;
+}
+
+/* Promotion Cards */
+
+.seasonal-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.seasonal-card {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Card Image */
+
+.seasonal-card img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 35px;
+}
+
+/* Card Content */
+
+.seasonal-card h4 {
+    margin-bottom: 20px;
+}
+
+.seasonal-card p {
+    margin-bottom: 18px;
+}
+
+.seasonal-card .btn {
+    margin-top: auto;
+}
+
+
+/* === ROMANTIC DINING COLLECTION === */
+
+.romantic-dining {
+    height: 490px;
+    background-image: url("../images/romantic_dining.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Content */
+
+.romantic-content {
+    width: 70%;
+    text-align: center;
+    color: var(--text-white);
+}
+
+.romantic-content h2 {
+    margin-bottom: 25px;
+}
+
+/* === COUPLES DINING EXPERIENCE === */
+
+.couples-promotion {
+    width: 1000px;
+    max-width: 90%;
+    margin: 70px auto 60px;
+    background-color: var(--bg-white);
+}
+
+/* Common Layout */
+
+.couples-item {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    position: relative;
+}
+
+.couples-item img {
+    display: block;
+    height: auto;
+}
+
+/* First Image - Dessert */
+
+.couples-dessert-row {
+    z-index: 2;
+}
+
+.couples-dessert-row img {
+    width: 120%;
+}
+
+.couples-dessert-row h5 {
+    text-align: right;
+    padding: 0 15px;
+    margin-top: -90px;
+}
+
+/* Second Image - Set Menu */
+
+.couples-menu-row {
+    z-index: 1;
+    margin-top: -230px;
+}
+
+.couples-menu-row h5 {
+    text-align: center;
+    padding: 0 25px;
+    
+}
+
+.couples-menu-row img {
+    width: 110%;
+    justify-self: end;
+}
+
+/* Third Image - Sparkling Wine */
+
+.couples-wine-row {
+    z-index: 3;
+    margin-top: -109px;
+}
+
+.couples-wine-row img {
+    width: 85%;
+    justify-self: center;
+    margin-left: 250px;
+}
+
+.couples-wine-row h5 {
+    text-align: right;
+    padding: 0 15px;
+}
+
+/* Reservation Information */
+
+.couples-reserve-note {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+.couples-reserve-note .subtitle {
+    color: var(--text-black);
+}
+.reserve-line {
+    width: 20px;
+    border-top: 1px solid var(--grey);
+}
+
+/* Reservation Button */
+
+.couples-reserve-action {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+/* === MEMBERSHIP TIER === */
+
+.membership-tier {
+    height: 467px;
+    background-image: url("../images/membership_tier.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Content */
+
+.membership-content {
+    width: 850px;
+    max-width: 90%;
+    text-align: center;
+    color: var(--text-white);
+}
+
+.membership-content h2 {
+    margin-bottom: 30px;
+}
+
+.membership-content p {
+    line-height: 1.6;
+}
+
+/* === MEMBERSHIP PLANS === */
+
+.membership-plans {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 9%;
+    gap: 50px;
+    background-color: var(--bg-white);
+}
+
+/* Membership Card */
+
+.membership-card {
+    width: 33.33%;
+    height: 470px;
+    color: var(--text-white);
+    text-align: center;
+    padding: 35px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Background Images */
+
+.classic {
+    background-image: url("../images/classic.jpg");
+}
+
+.prestige {
+    background-image: url("../images/prestige.jpg");
+}
+
+.elite {
+    background-image: url("../images/elite.jpg");
+}
+
+/* Membership Title */
+
+.membership-card h4 {
+    margin-top: 15px;
+    margin-bottom: 35px;
+}
+
+/* Benefits */
+
+.membership-benefits {
+    width: 100%;
+    text-align: left;
+}
+
+.benefit {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.benefit img {
+    width: 15px;
+    height: 15px;
+}
+
+.membership-card .btn {
+    margin-top: auto;
+}
+
+
+/* === MEDIUM DESKTOP RESPONSIVE === */
+
+@media screen and (min-width: 1251px) and (max-width: 1466px) {
+
+    /* MEMBERSHIP PLANS */
+
+    .membership-plans {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 40px 9%;
+    gap: 40px;
+    }
+
+    .membership-card {
+    width: 30%;
+}
+
+    .membership-card h4 {
+        font-size: 27px;
+        line-height: 34px;
+        margin-bottom: 28px;
+    }
+
+    .benefit {
+        font-size: 17px;
+        line-height: 1.5;
+        gap: 10px;
+        margin-bottom: 18px;
+    }
+
+}
+
+/* === SMALL DESKTOP RESPONSIVE === */
+
+@media screen and (min-width: 1025px) and (max-width: 1250px) {
+
+    /* FEATURED PROMOTION */
+
+    .promotion-content {
+        padding: 0 5%;
+        gap: 18px;
+    }
+
+    .promotion-content h1 {
+        font-size: 70px;
+        line-height: 76px;
+    }
+
+    /* MEMBERSHIP PLANS */
+
+    .membership-plans {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 40px 7%;
+        gap: 40px;
+    }
+
+    .membership-card {
+        width: 43%;
+    }
+
+ 
+}
+
+/* === TABLET RESPONSIVE === */
+
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+
+    /* FEATURED PROMOTION */
+
+    .promotion-hero {
+        flex-direction: column;
+    }
+
+    /* Promotion Image */
+
+    .promotion-image {
+        width: 100%;
+    }
+
+    /* Promotion Content */
+
+    .promotion-content {
+        width: 100%;
+        padding: 90px 23%;
+    }
+
+    /* SEASONAL SPECIALS */
+
+    .seasonal-specials {
+        padding: 70px 5%;
+    }
+
+    /* Heading */
+
+    .seasonal-heading {
+        margin-bottom: 35px;
+    }
+
+    /* Heading Description */
+
+    .seasonal-heading p {
+        max-width: 550px;
+        margin: 0 auto;
+    }
+
+    /* Promotion Cards */
+
+    .seasonal-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .seasonal-card {
+        width: 100%;
+    }
+
+    /* Card Image */
+
+    .seasonal-card img {
+        width: 280px;
+        margin-bottom: 25px;
+    }
+
+    /* COUPLES DINING EXPERIENCE */
+
+    .couples-promotion {
+        max-width: 100%;
+        margin: 60px auto;
+    }
+
+    /* Common Layout */
+
+    .couples-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 50px;
+        position: relative;
+    }
+
+    /* Images */
+
+    .couples-item img {
+        order: 1;
+        width: 400px;
+        max-width: 100%;
+        object-fit: cover;
+        display: block;
+
+    }
+
+    /* Reset Original Image Positions */
+
+    .couples-dessert-row img,
+    .couples-menu-row img,
+    .couples-wine-row img {
+        width: 65%;
+        max-width: 550px;
+        height: auto;
+        margin: 0 auto;
+        align-self: center;
+    }
+
+    /* Image Titles */
+
+    .couples-item h5 {
+        order: 2;
+        width: 100%;
+        text-align: center;
+        padding: 0;
+        margin-top: 15px;
+    }
+
+    /* Reset Original Layout */
+
+    .couples-dessert-row {
+        z-index: auto;
+    }
+
+    .couples-menu-row {
+        margin-top: 50px;
+    }
+
+    .couples-wine-row {
+        margin-top: 50px;
+    }
+
+    /* Reservation Information */
+
+    .couples-reserve-note {
+        margin-top: 50px;
+        gap: 15px;
+        text-align: center;
+    }
+
+    /* Reservation Button */
+
+    .couples-reserve-action {
+        margin-top: 25px;
+    }
+
+    /* MEMBERSHIP PLANS */
+
+    .membership-plans {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 40px 9%;
+    gap: 50px;
+    }
+
+    /* Membership Cards */
+
+    .membership-card {
+        width: 45%;
+    }
+}
+
+/* === SMALL TABLET - MEMBERSHIP PLANS === */
+
+@media screen and (min-width: 641px) and (max-width: 830px) {
+
+    .membership-plans {
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 0;
+        gap: 25px;
+    }
+
+    .membership-card {
+        width: 66%;
+        max-width: 420px;
+        height: auto;
+        aspect-ratio: 4 / 5;
+        box-sizing: border-box;
+        padding: 75px 18px 22px;
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+}
+
+/* === MOBILE RESPONSIVE === */
+
+@media screen and (max-width: 640px) {
+
+    /* FEATURED PROMOTION */
+
+    .promotion-hero {
+        flex-direction: column;
+    }
+
+    /* Promotion Image */
+
+    .promotion-image {
+        width: 100%;
+    }
+
+    .promotion-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* Promotion Content */
+
+    .promotion-content {
+        width: 100%;
+        padding: 45px 20px 85px;
+        gap: 16px;
+        box-sizing: border-box;
+    }
+
+    /* === SEASONAL SPECIALS === */
+
+    .seasonal-specials {
+        padding: 55px 20px;
+        text-align: center;
+    }
+
+    /* Heading */
+
+    .seasonal-heading {
+        margin-bottom: 35px;
+    }
+
+    .seasonal-divider {
+        margin: 15px auto 25px;
+    }
+
+    .seasonal-heading h2 {
+        margin-bottom: 18px;
+    }
+
+    .seasonal-heading p {
+        max-width: 100%;
+    }
+
+    /* Promotion Cards */
+
+    .seasonal-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .seasonal-card {
+        width: 100%;
+    }
+
+    /* Card Image */
+
+    .seasonal-card img {
+        margin-bottom: 20px;
+    }
+
+    /* Card Content */
+
+    .seasonal-card h4 {
+        margin-bottom: 12px;
+    }
+
+    .seasonal-card p {
+        margin-bottom: 15px;
+    }
+
+    .seasonal-card .btn {
+        margin-top: 5px;
+    }
+
+    .romantic-dining {
+        height: auto;
+        min-height: 490px;
+        padding: 70px 20px;
+        box-sizing: border-box;
+    }
+
+    .romantic-content {
+        width: 100%;
+        max-width: 600px;
+    }
+
+        /* === COUPLES DINING EXPERIENCE === */
+
+    .couples-promotion {
+        width: 82%;
+        max-width: 100%;
+        margin: 50px auto;
+    }
+
+    /* Common Layout */
+
+    .couples-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 40px;
+        position: relative;
+    }
+
+    /* Reset Original Image Positions */
+
+    .couples-item img {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        display: block;
+        order: 1;
+    }
+
+    .couples-item h5 {
+        order: 2;
+        width: 100%;
+        text-align: center;
+        padding: 0;
+        margin-top: 12px;
+    }
+
+    /* Reservation Information */
+
+    .couples-reserve-note {
+        margin-top: 35px;
+        gap: 12px;
+        text-align: center;
+    }
+
+    /* Reservation Button */
+
+    .couples-reserve-action {
+        margin-top: 20px;
+    }
+
+    
+/* === MEMBERSHIP PLANS - MOBILE === */
+
+.membership-plans {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 40px 0;
+    gap: 25px;
+}
+
+/* Membership Cards */
+
+.membership-card {
+    width: 66%;
+    max-width: 420px;
+
+    height: auto;
+    aspect-ratio: 4 / 5;
+
+    box-sizing: border-box;
+    padding: 75px 18px 22px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Membership Title */
+
+.membership-card h4 {
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+/* Benefits */
+
+.membership-benefits {
+    width: 100%;
+    text-align: left;
+}
+
+.benefit {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+}
+
+/* Apply Button */
+
+.membership-card .btn {
+    margin-top: auto;
+}
+
+}
