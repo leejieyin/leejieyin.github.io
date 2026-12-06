@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* === ROOT VARIABLES === */
+:root {
+/* Colors */
+
+/* Typography Text Colors */
+/* Title Text Colors */
+--text-hero-title: #FFFEFE;
+--text-main-title: #1E1A31;
+--text-section-title: #FFFEFE;
+--text-memories-title: #B5ABE7;
+--text-address-title: #86898C;
+--text-section-title-nohover: #ACAFB2;
+--text-section-highlights: #ACAFB2;
+--text-pricing-tab: #ACAFB2;
+
+/* Paragraph Text Colors */
+--text-main-paragraph: #86898C;
+--text-mailbox: #86898C;
+--text-consent-highlight: #E13E06;
+
+/* Running Bar Text Colors */
+--text-runningbar-dark: #1E1A31;
+--text-runningbar-light: #FFFEFE;
+
+/* Footer Text Colors */
+--text-footer: #B8BCC4;
+--text-footer-hover: #FFFEFE;
+--text-footer-highlight: #FFFEFE;
+--text-footer-bigtitle: #1E1A31;
+
+/* Navbar Text Colors */
+--text-navbar-light: #FFFEFE;
+--text-navbar-light-hover: #ACAFB2;
+--text-navbar-dark: #1E1A31;
+--text-navbar-dark-hover: #86898C;
+
+/* Special Text Colors */
+--text-link-hover: #F25823;
+--text-menu-price: #FEB3DA;
+
+/* Background Colors */
+--bg-main-light:#F7F9F1;
+--bg-section-dark:#080613;
+--bg-card-main:#FFFEFE;
+--bg-footer:#080613;
+
+--bg-pricing-card-center:#FEB3DA;
+--bg-pricing-card:#FFFEFE;
+
+--bg-runningbar-blue:#9cb7c9;
+--bg-runningbar-orange:#F25823;
+--bg-decorate:#BCDE3F;
+
+--bg-inbox-section:#FFFEFE;
+--bg-location-icon:#F7F9F1;
+
+/* Button Colors */
+ --btn-bg-orange:#F25823;
+ --btn-bg-orange-hover:#E13E06;
+
+ --btn-bg-black:#080613;
+ --btn-bg-black-hover:#1E1A31;
+
+ --btn-border-white:#FFFEFE;
+ --btn-border-white-hover:#B8BCC4;
+
+ --btn-pricing:#F7F9F1;
+--btn-bg-pricing-hover:#E13E06;
+
+ --btn-card:#E6EAE2;
+ --btn-bg-card-hover:#080613;
+
+ /* Button Settings*/
+ --btn-padding: 20px 40px;
+ --text-transform: uppercase; 
+ --letter-spacing: 04em;
+ --border: 0; 
+ --border-radius: 0;
+
+ /* Fonts */
+ --font-base: "Inter", sans-serif;
+ --font-heading: "Anton", sans-serif;
+ --font-paragraph: "Inter", sans-serif;
+}
