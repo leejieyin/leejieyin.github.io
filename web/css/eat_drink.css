@@ -1,0 +1,78 @@
+
+/* === EAT AND DRINK SECTION === */
+
+.eat-drink-section {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 100px 0 53px;
+    background-color: var(--bg-main-light);
+}
+
+/* Section Title */
+
+.eat-drink-title {
+    text-align: center;
+    margin: 0 0 110px;
+}
+
+/* Main Content Container */
+
+.eat-drink-container {
+    max-width: 1206px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Drink Images */
+
+.drink-images {
+    display: flex;
+    gap: 25px;
+}
+
+.drink-images img {
+    width: 278px;
+    height: 473px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Food Menu */
+
+.food-menu {
+    width: 450px;
+}
+
+/* Food Menu Title */
+
+.food-menu-title {
+    margin: 0 0 36px;
+    padding-bottom: 12px;
+    border-bottom: 3px double var(--text-main-title);
+}
+
+/* Menu Items */
+
+.menu-item {
+    margin-bottom: 30px;
+}
+
+/* Menu Item Name and Price */
+
+.menu-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-item-top h5 {
+    margin: 0;
+}
+
+/* Menu Description */
+
+.menu-item p {
+    margin: 6px 0 0;
+}
