@@ -72,17 +72,155 @@
  --btn-card:#E6EAE2;
  --btn-bg-card-hover:#080613;
 
+ --btn-inbox:#1E1A31;
+ --btn-bg-inbox-hover:#E13E06;
+
+ --btn-text-white: #FFFEFE;
+ --btn-text-black: #1E1A31;
+
+ /* Inbox / Email Input Colors */
+--email-text: #1E1A31;
+--email-text-dark: #B8BCC4;
+
+--email-bg: #FFFEFE;
+--email-bg-dark: #080613;
+
+--email-border: #E6EAE2;
+--email-border-dark: #1E1A31;
+
+--email-placeholder: #ACAFB2;
+--email-text-focus: #FFFEFE;
+
  /* Button Settings*/
- --btn-padding: 20px 40px;
+ --btn-padding: 12px 36px;
  --text-transform: uppercase; 
- --letter-spacing: 04em;
- --border: 0; 
- --border-radius: 0;
+ --letter-spacing: 0.04em;
 
  /* Fonts */
  --font-base: "Inter", sans-serif;
  --font-heading: "Anton", sans-serif;
  --font-paragraph: "Inter", sans-serif;
+}
+
+/* BUTTON */
+
+/* General Button */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--btn-padding);
+    border: none;
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: var(--letter-spacing);
+    text-transform: var(--text-transform);
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Orange Button */
+.btn-orange {
+    background-color: var(--btn-bg-orange);
+    color: var(--btn-text-white);
+}
+
+.btn-orange:hover {
+    background-color: var(--btn-bg-orange-hover);
+    color: var(--btn-text-white);
+}
+
+/* Black Button */
+.btn-black {
+    background-color: var(--btn-bg-black);
+    color: var(--btn-text-white);
+}
+
+.btn-black:hover {
+    background-color: var(--btn-bg-black-hover);
+    color: var(--btn-text-white);
+}
+
+/* Card Button */
+.btn-card {
+    background-color: var(--btn-card);
+    color: var(--btn-text-black);
+}
+
+.btn-card:hover {
+    background-color: var(--btn-bg-card-hover);
+    color: var(--btn-text-white);
+}
+
+/* Pricing Button */
+.btn-pricing {
+    background-color: var(--btn-pricing);
+    color: var(--btn-text-black);
+}
+
+.btn-pricing:hover {
+    background-color: var(--btn-bg-pricing-hover);
+    color: var(--btn-text-white);
+}
+
+/* Inbox / Email Input Button */
+.btn-inbox {
+    background-color: var(--btn-inbox);
+    color: var(--btn-text-white);
+}
+
+.btn-inbox:hover {
+    background-color: var(--btn-bg-inbox-hover);
+    color: var(--btn-text-white);
+}
+
+/* Footer buttons */
+/* Social Media Button */
+.footer .btn-social-media {
+    padding: 10px 32px;
+    background-color: transparent;
+    border: 1px solid var(--btn-border-white);
+    color: var(--btn-text-white);
+    font-family: var(--font-base);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+.footer .btn-social-media:hover {
+    border-color: var(--btn-border-white-hover);
+    color: var(--btn-border-white-hover);
+}
+
+.email-input {
+    box-sizing: border-box;
+    width: 100%;
+    font: 400 15px/27px Inter, sans-serif;
+    padding: 15px 140px 15px 43px;
+    color: var(--email-text);
+    background-color: var(--email-bg);
+    border: 1px solid var(--email-border);
+}
+
+.email-input::placeholder {
+    color: var(--email-placeholder);
+}
+
+.email-input--dark {
+    color: var(--email-text-dark);
+    background-color: var(--email-bg-dark);
+    border-color: var(--email-border-dark);
+}
+
+.email-input--dark:focus {
+    color: var(--email-text-focus);
 }
 
 /* === TYPOGRAPHY === */
@@ -157,9 +295,74 @@ p,
     font-size: 15px;
 }
 
-.btn {
-    font-size: 16px;
-    line-height: 1.15;
+/* === TABLET TYPOGRAPHY === */
+
+@media screen and (max-width: 1280px) {
+    h1 {
+        font-size: 60px;
+    }
+
+    .home-hero-title {
+        font-size: 84px;
+    }
+
+    h2 {
+        font-size: 45px;
+    }
+
+    h3 {
+        font-size: 32px;
+    }
+
+    h4 {
+        font-size: 28px;
+    }
+
+    h5 {
+        font-size: 20px;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+}
+
+/* === MOBILE TYPOGRAPHY === */
+
+@media screen and (max-width: 767px) {
+    h1 {
+        font-size: 46px;
+    }
+
+    .home-hero-title {
+        font-size: 56px;
+        line-height: 1.1;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+
+    h3 {
+        font-size: 31px;
+    }
+
+    h4 {
+        font-size: 26px;
+    }
+
+    h5 {
+        font-size: 19px;
+    }
+
+    h6 {
+        font-size: 13px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
 }
 
 /* === HEADER === */
@@ -250,76 +453,212 @@ p,
     display: block;
 }
 
-/* === TABLET TYPOGRAPHY === */
+/* FOOTER */
 
-@media screen and (max-width: 1280px) {
-    h1 {
-        font-size: 60px;
-    }
-
-    .home-hero-title {
-        font-size: 84px;
-    }
-
-    h2 {
-        font-size: 45px;
-    }
-
-    h3 {
-        font-size: 32px;
-    }
-
-    h4 {
-        font-size: 28px;
-    }
-
-    h5 {
-        font-size: 20px;
-    }
-
-    p {
-        line-height: 1.6;
-    }
+.footer {
+    width: 100%;
+    background-color: var(--bg-footer);
+    color: var(--text-footer);
+    padding: 45px 2.7% 0;
+    box-sizing: border-box;
 }
 
-/* === MOBILE TYPOGRAPHY === */
-
-@media screen and (max-width: 767px) {
-    h1 {
-        font-size: 46px;
-    }
-
-    .home-hero-title {
-        font-size: 56px;
-        line-height: 1.1;
-    }
-
-    h2 {
-        font-size: 36px;
-    }
-
-    h3 {
-        font-size: 31px;
-    }
-
-    h4 {
-        font-size: 26px;
-    }
-
-    h5 {
-        font-size: 19px;
-    }
-
-    h6 {
-        font-size: 13px;
-    }
-
-    p,
-    .btn {
-        font-size: 15px;
-    }
-
-    .btn {
-        line-height: 1.2;
-    }
+/* Footer Container */
+.footer-container {
+    width: 100%;
 }
+
+/* Footer Top */
+.footer-top {
+    display: flex;
+    min-height: 390px;
+}
+
+/* Footer Left */
+.footer-left {
+    width: 66%;
+    box-sizing: border-box;
+    padding: 25px 65px 65px 150px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Newsletter Title */
+.footer-title {
+    font-family: var(--font-heading);
+    font-size: 57px;
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--text-footer-highlight);
+    text-transform: uppercase;
+}
+
+/* Footer Inbox */
+.footer-inbox {
+    position: relative;
+    width: 460px;
+    margin-top: 10px;
+}
+
+/* Footer Email Input */
+.footer-inbox .email-input {
+    width: 100%;
+    padding: 15px 150px 15px 55px;
+    box-sizing: border-box;
+}
+
+/* Footer Email Icon */
+.footer-inbox .email-icon {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Footer Inbox Button */
+.footer-inbox .btn-inbox {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+}
+
+/* Newsletter Consent */
+.footer-consent {
+    margin-top: 20px;
+    font-family: var(--font-base);
+    font-size: 14px;
+    color: var(--text-footer);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Footer Checkbox */
+.footer-consent input[type="checkbox"] {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    border: 2px solid #1E1A31;
+    border-radius: 4px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+/* Checkbox Checked */
+.footer-consent input[type="checkbox"]:checked {
+    background-color: transparent;
+    border-color: #1E1A31;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 8 3 3 7-7' fill='none' stroke='%23B8BCC4' stroke-width='2'/%3E%3C/svg%3E");
+    background-size: 14px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.footer-consent a {
+    color: var(--text-consent-highlight);
+    text-decoration: none;
+}
+
+/* Footer Copyright */
+.footer-left-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    font-family: var(--font-base);
+    font-size: 14px;
+}
+
+.footer-credit strong {
+    color: var(--text-footer-highlight);
+}
+
+/* Footer Right */
+.footer-right {
+    width: 34%;
+    box-sizing: border-box;
+    padding: 35px 0 60px 60px;
+    border-left: 1px solid #2C293E;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Footer Columns */
+.footer-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-column {
+    flex: 1;
+}
+
+/* Footer Column Title */
+.footer-column h6 {
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--text-footer-highlight);
+    margin-bottom: 15px;
+}
+
+/* Footer Text */
+.footer-column p,
+.footer-column li {
+    font-family: var(--font-base);
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--text-footer);
+}
+
+/* Useful Links */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+/* Footer Social Media */
+.footer-social-links {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: auto;
+}
+
+.footer .btn-social-media {
+    padding: 4px 13px;
+    border: 1px solid var(--btn-border-white);
+    font-size: 13px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    border-top: 1px solid #2C293E;
+    padding-top: 55px;
+    padding-bottom: 55px;
+    overflow: hidden;
+}
+
+/* Footer Brand */
+.footer-brand {
+    font-family: var(--font-heading);
+    font-size: 480px;
+    font-weight: 400;
+    line-height: 0.85;
+    letter-spacing: -0.02em;
+    text-align: center;
+    color: var(--text-footer-bigtitle);
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
