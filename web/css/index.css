@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+}
+
+/* === HOME HERO === */
+
+.home-hero {
+    background-color: var(--bg-section-dark);
+    background-image: url("../images/index-bgpic-hero.png");
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-container {
+    max-width: 1560px;
+    min-height: 1050px;
+    aspect-ratio: 1560 / 1270;
+    margin: 0 auto;
+    padding: 175px 70px 70px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.home-hero-title {
+    margin: 0 0 40px;
+}
+
+.home-hero .btn-orange {
+    min-width: 160px;
+    min-height: 60px;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.hero-bottom {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.hero-slogan {
+    margin: 0;
+    color: var(--text-hero-title);
+    font-family: var(--font-heading);
+    font-size: 47px;
+    line-height: 1.15;
+}
+
+.hero-scroll {
+    color: var(--text-hero-title);
+    font-family: var(--font-heading);
+    font-size: 14px;
+    line-height: 1;
+    text-decoration: none;
+}
+
+@media screen and (min-width: 1561px) {
+    .home-hero {
+        background-position: center 60%;
+    }
+
+    .header-home .header-container,
+    .hero-container {
+        max-width: none;
+    }
+
+    .hero-container {
+        min-height: 1270px;
+        aspect-ratio: auto;
+    }
+}

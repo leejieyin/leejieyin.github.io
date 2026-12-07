@@ -76,3 +76,19 @@
 .menu-item p {
     margin: 6px 0 0;
 }
+
+/* === EAT AND DRINK HEADER === */
+
+@media screen and (min-width: 1281px) {
+    .header {
+        /* Offset the default body margin around the header only. */
+        width: auto;
+        margin: -8px -8px 8px;
+    }
+}
+
+@media screen and (min-width: 1561px) {
+    .header .header-container {
+        max-width: none;
+    }
+}
