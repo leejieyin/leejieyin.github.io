@@ -1,7 +1,3 @@
-body {
-    margin: 0;
-}
-
 /* === HOME HERO === */
 
 .home-hero {
@@ -15,23 +11,23 @@ body {
     max-width: 1560px;
     min-height: 1050px;
     aspect-ratio: 1560 / 1270;
-    margin: 0 auto;
     padding: 175px 70px 70px;
-    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
 }
 
-.home-hero-title {
+.page-tittle {
     margin: 0 0 40px;
+    font-family: var(--font-heading);
+    color: var(--text-hero-title);
+    font-size: 84px;
 }
 
-.home-hero .btn-orange {
+.home-hero {
     min-width: 160px;
     min-height: 60px;
     padding: 0 20px;
-    box-sizing: border-box;
 }
 
 .hero-bottom {
@@ -41,7 +37,6 @@ body {
 }
 
 .hero-slogan {
-    margin: 0;
     color: var(--text-hero-title);
     font-family: var(--font-heading);
     font-size: 47px;

@@ -1,0 +1,109 @@
+ /* Button Colors */
+ :root {
+     --btn-bg-orange: #F25823;
+     --btn-bg-orange-hover: #E13E06;
+
+     --btn-bg-black: #080613;
+     --btn-bg-black-hover: #1E1A31;
+
+     --btn-border-white: #FFFEFE;
+     --btn-border-white-hover: #B8BCC4;
+
+     --btn-pricing: #F7F9F1;
+     --btn-bg-pricing-hover: #E13E06;
+
+     --btn-card: #E6EAE2;
+     --btn-bg-card-hover: #080613;
+
+     --btn-inbox: #1E1A31;
+     --btn-bg-inbox-hover: #E13E06;
+
+     --btn-text-white: #FFFEFE;
+     --btn-text-black: #1E1A31;
+
+
+     /* Button Settings*/
+     --btn-padding: 12px 36px;
+     --text-transform: uppercase;
+     --letter-spacing: 0.04em;
+ }
+
+ /* General Button */
+ .btn {
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     padding: var(--btn-padding);
+     border: none;
+     font-family: var(--font-heading);
+     font-size: 16px;
+     font-weight: 400;
+     line-height: 1.15;
+     letter-spacing: var(--letter-spacing);
+     text-transform: var(--text-transform);
+     text-align: center;
+     text-decoration: none;
+     white-space: nowrap;
+     cursor: pointer;
+     transition: all 0.3s ease;
+ }
+
+ /* Orange Button */
+ .btn-orange {
+     background-color: var(--btn-bg-orange);
+     color: var(--btn-text-white);
+ }
+
+ .btn-orange:hover {
+     background-color: var(--btn-bg-orange-hover);
+     color: var(--btn-text-white);
+ }
+
+ /* Black Button */
+ .btn-black {
+     background-color: var(--btn-bg-black);
+     color: var(--btn-text-white);
+ }
+
+ .btn-black:hover {
+     background-color: var(--btn-bg-black-hover);
+     color: var(--btn-text-white);
+ }
+
+ /* Card Button */
+ .btn-card {
+     background-color: var(--btn-card);
+     color: var(--btn-text-black);
+ }
+
+ .btn-card:hover {
+     background-color: var(--btn-bg-card-hover);
+     color: var(--btn-text-white);
+ }
+
+ /* Pricing Button */
+ .btn-pricing {
+     background-color: var(--btn-pricing);
+     color: var(--btn-text-black);
+ }
+
+ .btn-pricing:hover {
+     background-color: var(--btn-bg-pricing-hover);
+     color: var(--btn-text-white);
+ }
+
+ /* Inbox / Email Input Button */
+ .btn-inbox {
+     background-color: var(--btn-inbox);
+     color: var(--btn-text-white);
+ }
+
+ .btn-inbox:hover {
+     background-color: var(--btn-bg-inbox-hover);
+     color: var(--btn-text-white);
+ }
+
+ .btn {
+     font-family: var(--font-heading);
+     font-weight: 400;
+ }

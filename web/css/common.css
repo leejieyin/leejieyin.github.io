@@ -1,182 +1,86 @@
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
+/* reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 /* === ROOT VARIABLES === */
 :root {
-/* Colors */
+    /* Colors */
 
-/* Typography Text Colors */
-/* Title Text Colors */
---text-hero-title: #FFFEFE;
---text-main-title: #1E1A31;
---text-section-title: #FFFEFE;
---text-memories-title: #B5ABE7;
---text-address-title: #86898C;
---text-section-title-nohover: #ACAFB2;
---text-section-highlights: #ACAFB2;
---text-pricing-tab: #ACAFB2;
+    /* Typography Text Colors */
+    /* Title Text Colors */
+    --text-hero-title: #FFFEFE;
+    --text-main-title: #1E1A31;
+    --text-section-title: #FFFEFE;
+    --text-memories-title: #B5ABE7;
+    --text-address-title: #86898C;
+    --text-section-title-nohover: #ACAFB2;
+    --text-section-highlights: #ACAFB2;
+    --text-pricing-tab: #ACAFB2;
 
-/* Paragraph Text Colors */
---text-main-paragraph: #86898C;
---text-mailbox: #86898C;
---text-consent-highlight: #E13E06;
+    /* Paragraph Text Colors */
+    --text-main-paragraph: #86898C;
+    --text-mailbox: #86898C;
+    --text-consent-highlight: #E13E06;
 
-/* Running Bar Text Colors */
---text-runningbar-dark: #1E1A31;
---text-runningbar-light: #FFFEFE;
+    /* Running Bar Text Colors */
+    --text-runningbar-dark: #1E1A31;
+    --text-runningbar-light: #FFFEFE;
 
-/* Footer Text Colors */
---text-footer: #B8BCC4;
---text-footer-hover: #FFFEFE;
---text-footer-highlight: #FFFEFE;
---text-footer-bigtitle: #1E1A31;
+    /* Footer Text Colors */
+    --text-footer: #B8BCC4;
+    --text-footer-hover: #FFFEFE;
+    --text-footer-highlight: #FFFEFE;
+    --text-footer-bigtitle: #1E1A31;
 
-/* Navbar Text Colors */
---text-navbar-light: #FFFEFE;
---text-navbar-light-hover: #ACAFB2;
---text-navbar-dark: #1E1A31;
---text-navbar-dark-hover: #86898C;
+    /* Navbar Text Colors */
+    --text-navbar-light: #FFFEFE;
+    --text-navbar-light-hover: #ACAFB2;
+    --text-navbar-dark: #1E1A31;
+    --text-navbar-dark-hover: #86898C;
 
-/* Special Text Colors */
---text-link-hover: #F25823;
---text-menu-price: #FEB3DA;
+    /* Special Text Colors */
+    --text-link-hover: #F25823;
+    --text-menu-price: #FEB3DA;
 
-/* Background Colors */
---bg-main-light:#F7F9F1;
---bg-section-dark:#080613;
---bg-card-main:#FFFEFE;
---bg-footer:#080613;
+    /* Background Colors */
+    --bg-main-light: #F7F9F1;
+    --bg-section-dark: #080613;
+    --bg-card-main: #FFFEFE;
+    --bg-footer: #080613;
 
---bg-pricing-card-center:#FEB3DA;
---bg-pricing-card:#FFFEFE;
+    --bg-pricing-card-center: #FEB3DA;
+    --bg-pricing-card: #FFFEFE;
 
---bg-runningbar-blue:#9cb7c9;
---bg-runningbar-orange:#F25823;
---bg-decorate:#BCDE3F;
+    --bg-runningbar-blue: #9cb7c9;
+    --bg-runningbar-orange: #F25823;
+    --bg-decorate: #BCDE3F;
 
---bg-inbox-section:#FFFEFE;
---bg-location-icon:#F7F9F1;
+    --bg-inbox-section: #FFFEFE;
+    --bg-location-icon: #F7F9F1;
 
-/* Button Colors */
- --btn-bg-orange:#F25823;
- --btn-bg-orange-hover:#E13E06;
+    /* Inbox / Email Input Colors */
+    --email-text: #1E1A31;
+    --email-text-dark: #B8BCC4;
 
- --btn-bg-black:#080613;
- --btn-bg-black-hover:#1E1A31;
+    --email-bg: #FFFEFE;
+    --email-bg-dark: #080613;
 
- --btn-border-white:#FFFEFE;
- --btn-border-white-hover:#B8BCC4;
+    --email-border: #E6EAE2;
+    --email-border-dark: #1E1A31;
 
- --btn-pricing:#F7F9F1;
---btn-bg-pricing-hover:#E13E06;
+    --email-placeholder: #ACAFB2;
+    --email-text-focus: #FFFEFE;
 
- --btn-card:#E6EAE2;
- --btn-bg-card-hover:#080613;
+    /* LINE-HEIGHT */
 
- --btn-inbox:#1E1A31;
- --btn-bg-inbox-hover:#E13E06;
-
- --btn-text-white: #FFFEFE;
- --btn-text-black: #1E1A31;
-
- /* Inbox / Email Input Colors */
---email-text: #1E1A31;
---email-text-dark: #B8BCC4;
-
---email-bg: #FFFEFE;
---email-bg-dark: #080613;
-
---email-border: #E6EAE2;
---email-border-dark: #1E1A31;
-
---email-placeholder: #ACAFB2;
---email-text-focus: #FFFEFE;
-
- /* Button Settings*/
- --btn-padding: 12px 36px;
- --text-transform: uppercase; 
- --letter-spacing: 0.04em;
-
- /* Fonts */
- --font-base: "Inter", sans-serif;
- --font-heading: "Anton", sans-serif;
- --font-paragraph: "Inter", sans-serif;
-}
-
-/* BUTTON */
-
-/* General Button */
-.btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: var(--btn-padding);
-    border: none;
-    font-family: var(--font-heading);
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 1.15;
-    letter-spacing: var(--letter-spacing);
-    text-transform: var(--text-transform);
-    text-align: center;
-    text-decoration: none;
-    white-space: nowrap;
-    cursor: pointer;
-    transition: all 0.3s ease;
-}
-
-/* Orange Button */
-.btn-orange {
-    background-color: var(--btn-bg-orange);
-    color: var(--btn-text-white);
-}
-
-.btn-orange:hover {
-    background-color: var(--btn-bg-orange-hover);
-    color: var(--btn-text-white);
-}
-
-/* Black Button */
-.btn-black {
-    background-color: var(--btn-bg-black);
-    color: var(--btn-text-white);
-}
-
-.btn-black:hover {
-    background-color: var(--btn-bg-black-hover);
-    color: var(--btn-text-white);
-}
-
-/* Card Button */
-.btn-card {
-    background-color: var(--btn-card);
-    color: var(--btn-text-black);
-}
-
-.btn-card:hover {
-    background-color: var(--btn-bg-card-hover);
-    color: var(--btn-text-white);
-}
-
-/* Pricing Button */
-.btn-pricing {
-    background-color: var(--btn-pricing);
-    color: var(--btn-text-black);
-}
-
-.btn-pricing:hover {
-    background-color: var(--btn-bg-pricing-hover);
-    color: var(--btn-text-white);
-}
-
-/* Inbox / Email Input Button */
-.btn-inbox {
-    background-color: var(--btn-inbox);
-    color: var(--btn-text-white);
-}
-
-.btn-inbox:hover {
-    background-color: var(--btn-bg-inbox-hover);
-    color: var(--btn-text-white);
+    /* Fonts */
+    --font-base: "Inter", sans-serif;
+    --font-heading: "Anton", sans-serif;
 }
 
 /* Footer buttons */
@@ -200,7 +104,6 @@
 }
 
 .email-input {
-    box-sizing: border-box;
     width: 100%;
     font: 400 15px/27px Inter, sans-serif;
     padding: 15px 140px 15px 43px;
@@ -225,27 +128,28 @@
 
 /* === TYPOGRAPHY === */
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-.btn {
-    font-family: var(--font-heading);
-    font-weight: 400;
+.page-tittle,
+.section-tittle,
+.subsection-tittle,
+.item-tittle,
+.compact-tittle,
+.eyebrow,
+{
+font-family: var(--font-heading);
+font-weight: 400;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-    color: var(--text-main-title);
+.page-tittle,
+.section-tittle,
+.subsection-tittle,
+.item-tittle,
+.compact-tittle,
+.eyebrow,
+{
+color: var(--text-main-title);
 }
 
-h1 {
+.page-tittle {
     font-size: 76px;
     line-height: 1.1;
 }
@@ -257,27 +161,27 @@ h1 {
     letter-spacing: -0.02em;
 }
 
-h2 {
+.section-tittle {
     font-size: 57px;
     line-height: 1.1;
 }
 
-h3 {
+.subsection-tittle {
     font-size: 47px;
     line-height: 1.15;
 }
 
-h4 {
+.item-tittle {
     font-size: 35px;
     line-height: 1.1;
 }
 
-h5 {
+.compact-tittle {
     font-size: 23px;
     line-height: 1.2;
 }
 
-h6 {
+.eyebrow {
     font-size: 15px;
     line-height: 1;
     letter-spacing: 0.04em;
@@ -287,18 +191,14 @@ p,
 .supporting-text {
     font-family: var(--font-paragraph);
     color: var(--text-main-paragraph);
-    font-size: 16px;
-    line-height: 1.5;
-}
-
-.supporting-text {
     font-size: 15px;
+    line-height: 1.5;
 }
 
 /* === TABLET TYPOGRAPHY === */
 
 @media screen and (max-width: 1280px) {
-    h1 {
+    .page-tittle {
         font-size: 60px;
     }
 
@@ -306,19 +206,19 @@ p,
         font-size: 84px;
     }
 
-    h2 {
+    .section-tittle {
         font-size: 45px;
     }
 
-    h3 {
+    .subsection-tittle {
         font-size: 32px;
     }
 
-    h4 {
+    .item-tittle {
         font-size: 28px;
     }
 
-    h5 {
+    .compact-tittle {
         font-size: 20px;
     }
 
@@ -330,7 +230,7 @@ p,
 /* === MOBILE TYPOGRAPHY === */
 
 @media screen and (max-width: 767px) {
-    h1 {
+    .page-tittle {
         font-size: 46px;
     }
 
@@ -339,23 +239,23 @@ p,
         line-height: 1.1;
     }
 
-    h2 {
+    .section-tittle {
         font-size: 36px;
     }
 
-    h3 {
+    .subsection-tittle {
         font-size: 31px;
     }
 
-    h4 {
+    .item-tittle {
         font-size: 26px;
     }
 
-    h5 {
+    .compact-tittle {
         font-size: 19px;
     }
 
-    h6 {
+    .eyebrow {
         font-size: 13px;
     }
 
@@ -376,7 +276,6 @@ p,
 
 .header-home {
     position: absolute;
-    top: 0;
     left: 0;
     z-index: 1;
     color: var(--text-navbar-light);
@@ -386,9 +285,7 @@ p,
 .header-container {
     max-width: 1560px;
     min-height: 65px;
-    margin: auto;
     padding: 0 70px;
-    box-sizing: border-box;
     display: flex;
     align-items: center;
 }
@@ -460,7 +357,6 @@ p,
     background-color: var(--bg-footer);
     color: var(--text-footer);
     padding: 45px 2.7% 0;
-    box-sizing: border-box;
 }
 
 /* Footer Container */
@@ -504,7 +400,6 @@ p,
 .footer-inbox .email-input {
     width: 100%;
     padding: 15px 150px 15px 55px;
-    box-sizing: border-box;
 }
 
 /* Footer Email Icon */
@@ -579,7 +474,6 @@ p,
 /* Footer Right */
 .footer-right {
     width: 34%;
-    box-sizing: border-box;
     padding: 35px 0 60px 60px;
     border-left: 1px solid #2C293E;
     display: flex;
@@ -619,8 +513,6 @@ p,
 /* Useful Links */
 .footer-links {
     list-style: none;
-    padding: 0;
-    margin: 0;
 }
 
 .footer-links li {
@@ -661,4 +553,3 @@ p,
     text-transform: uppercase;
     white-space: nowrap;
 }
-
