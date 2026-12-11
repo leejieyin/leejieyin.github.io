@@ -239,14 +239,22 @@
 }
 
 
-/* === EAT AND DRINK PROMOTIONAL BANNERS === */
+
+/* === EAT AND DRINK PROMOTIONAL SECTION === */
 
 .eat-drink-promo-section {
+    width: 100%;
+    background-color: var(--bg-main-light);
+}
+
+
+/* === PROMOTIONAL BANNERS === */
+
+.eat-drink-promo-banners {
     position: relative;
     width: 100%;
-    height: 680px;
+    height: 740px;
     overflow: hidden;
-    background-color: var(--bg-main-light);
 }
 
 
@@ -289,3 +297,90 @@
     background-color: #F25823;
     transform: rotate(-7deg);
 }
+
+
+/* === PROMOTIONAL IMAGE CARDS === */
+
+.eat-drink-feature-cards {
+    width: calc(100% - 600px);
+    max-width: none;
+    margin: 0 auto;
+    padding-bottom: 74px;
+    display: flex;
+    gap: 20px;
+}
+
+/* Feature Card */
+
+.eat-drink-feature-card {
+    position: relative;
+    display: block;
+    flex: 1;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    overflow: hidden;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.eat-drink-feature-card:hover {
+    transform: scale(0.97);
+}
+
+
+/* Feature Card Image */
+
+.eat-drink-feature-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* Dark Overlay */
+
+.eat-drink-feature-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+/* Feature Card Content */
+
+.eat-drink-feature-content {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 85px 30px 30px;
+    text-align: center;
+    color: #FFFEFE;
+}
+
+/* Feature Card Heading */
+
+.eat-drink-feature-content h2 {
+    font-family: var(--font-heading);
+    font-size: 105px;
+    font-weight: 400;
+    line-height: 1.1;
+    color: #FFFEFE;
+    margin: 0;
+}
+
+/* Feature Card Description */
+
+.eat-drink-feature-content p {
+    max-width: 460px;
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #FFFEFE;
+    margin: 0;
+}
+
