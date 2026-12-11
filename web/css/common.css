@@ -79,28 +79,8 @@
     /* LINE-HEIGHT */
 
     /* Fonts */
-    --font-base: "Inter", sans-serif;
     --font-heading: "Anton", sans-serif;
-}
-
-/* Footer buttons */
-/* Social Media Button */
-.footer .btn-social-media {
-    padding: 10px 32px;
-    background-color: transparent;
-    border: 1px solid var(--btn-border-white);
-    color: var(--btn-text-white);
-    font-family: var(--font-base);
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 1.2;
-    letter-spacing: normal;
-    text-transform: none;
-}
-
-.footer .btn-social-media:hover {
-    border-color: var(--btn-border-white-hover);
-    color: var(--btn-border-white-hover);
+    --font-base: "Inter", sans-serif;
 }
 
 .email-input {
@@ -133,7 +113,7 @@
 .subsection-tittle,
 .item-tittle,
 .compact-tittle,
-.eyebrow,
+.eyebrow 
 {
 font-family: var(--font-heading);
 font-weight: 400;
@@ -144,7 +124,7 @@ font-weight: 400;
 .subsection-tittle,
 .item-tittle,
 .compact-tittle,
-.eyebrow,
+.eyebrow
 {
 color: var(--text-main-title);
 }
@@ -189,7 +169,7 @@ color: var(--text-main-title);
 
 p,
 .supporting-text {
-    font-family: var(--font-paragraph);
+    font-family: var(--font-base);
     color: var(--text-main-paragraph);
     font-size: 15px;
     line-height: 1.5;

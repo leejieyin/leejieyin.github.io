@@ -103,7 +103,22 @@
      color: var(--btn-text-white);
  }
 
- .btn {
-     font-family: var(--font-heading);
-     font-weight: 400;
- }
+/* Footer buttons */
+/* Social Media Button */
+.footer .btn-social-media {
+    padding: 10px 32px;
+    background-color: transparent;
+    border: 1px solid var(--btn-border-white);
+    color: var(--btn-text-white);
+    font-family: var(--font-base);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+.footer .btn-social-media:hover {
+    border-color: var(--btn-border-white-hover);
+    color: var(--btn-border-white-hover);
+}
