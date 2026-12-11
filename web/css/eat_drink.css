@@ -3,17 +3,23 @@
 
 .eat-drink-section {
     width: 100%;
-    box-sizing: border-box;
     padding: 100px 0 53px;
     background-color: var(--bg-main-light);
 }
 
+
 /* Section Title */
 
 .eat-drink-title {
+    font-family: var(--font-heading);
+    font-size: 90px;
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--text-main-title);
     text-align: center;
     margin: 0 0 110px;
 }
+
 
 /* Main Content Container */
 
@@ -24,6 +30,7 @@
     align-items: center;
     justify-content: space-between;
 }
+
 
 /* Drink Images */
 
@@ -39,25 +46,34 @@
     display: block;
 }
 
+
 /* Food Menu */
 
 .food-menu {
     width: 450px;
 }
 
+
 /* Food Menu Title */
 
 .food-menu-title {
+    font-family: var(--font-heading);
+    font-size: 54px;
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--text-main-title);
     margin: 0 0 36px;
     padding-bottom: 12px;
     border-bottom: 3px double var(--text-main-title);
 }
+
 
 /* Menu Items */
 
 .menu-item {
     margin-bottom: 30px;
 }
+
 
 /* Menu Item Name and Price */
 
@@ -67,21 +83,33 @@
     align-items: center;
 }
 
-.menu-item-top h5 {
+.menu-item-top h3 {
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--text-main-title);
     margin: 0;
 }
+
 
 /* Menu Description */
 
 .menu-item p {
+    font-family: var(--font-base);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-main-paragraph);
     margin: 6px 0 0;
 }
 
+
 /* === EAT AND DRINK HEADER === */
+/* Existing Header Settings - Preserved */
 
 @media screen and (min-width: 1281px) {
     .header {
-        /* Offset the default body margin around the header only. */
         width: auto;
         margin: -8px -8px 8px;
     }
