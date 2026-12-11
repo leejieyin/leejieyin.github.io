@@ -108,7 +108,6 @@
 
 .food-menu-heading {
     font-family: var(--font-heading);
-    font-size: 64px;
     font-weight: 400;
     line-height: 0.97;
     color: var(--text-main-title);
@@ -286,7 +285,6 @@
     position: relative;
     display: block;
     flex: 1;
-    aspect-ratio: 1 / 1;
     height: auto;
     overflow: hidden;
     text-decoration: none;
@@ -337,7 +335,6 @@
 /* Special Feature Card Heading */
 
 .eat-drink-feature-content h2 {
-    font-size: 105px;
     line-height: 1.1;
     color: #FFFEFE;
     margin: 0;
@@ -625,4 +622,269 @@
 }
 
 }
+
+
+/* ========================================
+   MOBILE RESPONSIVE
+   767px and below
+======================================== */
+
+@media screen and (max-width: 767px) {
+
+    /* SECTION 1: EAT AND DRINK */
+
+    .eat-drink-section {
+        padding: 32px 14px 35px;
+    }
+
+    .eat-drink-title {
+    margin-bottom: 25px;
+    }
+
+    .eat-drink-container {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .drink-images {
+        width: 100%;
+        display: flex;
+        gap: 9px;
+    }
+
+    .drink-images img {
+        width: calc((100% - 9px) / 2);
+        height: auto;
+        aspect-ratio: 278 / 473;
+        object-fit: cover;
+    }
+
+    .food-menu {
+        width: 100%;
+    }
+
+    .food-menu-title {
+        line-height: 1.2;
+        margin: 0 0 10px;
+        padding-bottom: 7px;
+        border-bottom-width: 2px;
+    }
+
+    .menu-item {
+        margin-bottom: 10px;
+    }
+
+    .menu-item p {
+        margin-top: 3px;
+    }
+
+
+/* SECTION 2: FOOD MENU */
+
+.food-menu-section {
+    padding: 30px 14px 45px;
+}
+
+/* Section Introduction */
+
+.food-menu-intro {
+    width: 100%;
+}
+
+.food-menu-heading > span {
+    display: inline;
+}
+
+.food-menu-description {
+    width: 100%;
+    margin: 12px 0 0;
+}
+
+/* Food Menu Grid */
+
+.food-menu-grid {
+    width: 100%;
+    margin: 35px auto 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+
+.food-menu-column {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+
+/* Food Menu Item */
+
+.food-menu-item {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+.food-menu-item img {
+    width: 90%;
+    max-width: 380px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* Food Menu Information */
+
+.food-menu-info {
+    width: 90%;
+    max-width: 380px;
+}
+
+.food-menu-item-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+}
+
+.food-menu-item-top h3 {
+    margin: 0;
+}
+
+.food-menu-info p {
+    margin-top: 3px;
+}
+
+/* View Full Menu Button */
+
+.food-menu-button {
+    margin-top: 35px;
+}
+
+
+/* SECTION 3: PROMOTIONAL SECTION */
+
+.eat-drink-promo-banners {
+    height: 300px;
+}
+
+.eat-drink-promo-banner {
+    width: 120%;
+    left: -10%;
+    padding: 13px 0;
+}
+
+.eat-drink-promo-text {
+    font-size: 40px;
+    line-height: 1.2;
+}
+
+.promo-banner-blue {
+    top: 55px;
+}
+
+.promo-banner-orange {
+    top: 155px;
+}
+
+/* Promotional Image Cards */
+
+.eat-drink-feature-cards {
+    width: calc(100% - 28px);
+    max-width: none;
+    margin: 0 auto;
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.eat-drink-feature-card {
+    width: 100%;
+    height: 300px;
+    flex: none;
+}
+
+/* Feature Card Content */
+
+.eat-drink-feature-content {
+    padding: 18px 15px 15px;
+}
+
+.eat-drink-feature-content h2 {
+    line-height: 1.1;
+}
+
+.eat-drink-feature-content p {
+    max-width: 100%;
+}
+
+
+/* SECTION 4: CUSTOMER TESTIMONIALS */
+
+.eat-drink-testimonials {
+    padding: 40px 0 0;
+}
+
+.testimonial-container {
+    width: 100%;
+    padding: 0 14px;
+    text-align: center;
+}
+
+/* Testimonial Slides */
+
+.testimonial-slide h2 {
+    margin-bottom: 18px;
+}
+
+/* Testimonial Review */
+.testimonial-review {
+    width: 100%;
+    max-width: none;
+    margin: 0 auto 30px;
+}
+
+/* Customer Avatar */
+.testimonial-avatar {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 18px;
+}
+
+/* Customer Name */
+.testimonial-slide h3 {
+    margin-bottom: 8px;
+}
+
+/* Testimonial Pagination */
+.testimonial-dots {
+    gap: 12px;
+    margin-top: 24px;
+}
+
+/* Bottom Food Image */
+.testimonial-image {
+    width: 100%;
+    max-width: none;
+    margin: 35px 0 0;
+}
+
+.testimonial-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+}
+
 

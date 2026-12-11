@@ -180,26 +180,32 @@ p,
 @media screen and (max-width: 1280px) {
     .page-tittle {
         font-size: 60px;
+        line-height: 1.10;
     }
 
     .home-hero-title {
         font-size: 84px;
+        line-height: 1.09;
     }
 
     .section-tittle {
         font-size: 45px;
+        line-height: 1.13;
     }
 
     .subsection-tittle {
         font-size: 32px;
+        line-height: 1.11;
     }
 
     .item-tittle {
         font-size: 28px;
+        line-height: 1.20;
     }
 
     .compact-tittle {
         font-size: 20px;
+        line-height: 1.00;
     }
 
     p {
@@ -212,31 +218,37 @@ p,
 @media screen and (max-width: 767px) {
     .page-tittle {
         font-size: 46px;
+        line-height: 1.13;
     }
 
     .home-hero-title {
         font-size: 56px;
-        line-height: 1.1;
+        line-height: 1.13;
     }
 
     .section-tittle {
         font-size: 36px;
+        line-height: 1.08;
     }
 
     .subsection-tittle {
         font-size: 31px;
+        line-height: 1.13;
     }
 
     .item-tittle {
         font-size: 26px;
+        line-height: 1.12;
     }
 
     .compact-tittle {
         font-size: 19px;
+        line-height: 1.21;
     }
 
     .eyebrow {
         font-size: 13px;
+        line-height: 1.00;
     }
 
     p {
@@ -362,9 +374,6 @@ p,
 /* Newsletter Title */
 .footer-title {
     font-family: var(--font-heading);
-    font-size: 57px;
-    font-weight: 400;
-    line-height: 1.1;
     color: var(--text-footer-highlight);
     text-transform: uppercase;
 }
@@ -474,7 +483,6 @@ p,
 /* Footer Column Title */
 .footer-column h6 {
     font-family: var(--font-heading);
-    font-size: 23px;
     font-weight: 400;
     line-height: 1.2;
     color: var(--text-footer-highlight);
@@ -569,13 +577,6 @@ p,
         min-width: 0;
     }
 
-    /* Newsletter Title */
-
-    .footer-title {
-        font-size: 40px;
-        line-height: 1.1;
-    }
-
     /* Footer Inbox */
 
     .footer-inbox {
@@ -632,12 +633,6 @@ p,
         min-width: 0;
     }
 
-    /* Footer Column Title */
-
-    .footer-column h6 {
-        font-size: 20px;
-    }
-
     /* Footer Text */
 
     .footer-column p,
@@ -674,3 +669,143 @@ p,
     }
 
 }
+
+
+
+/* ========================================
+   MOBILE RESPONSIVE - FOOTER
+   767px and below
+======================================== */
+
+@media screen and (max-width: 767px) {
+
+    .footer {
+        padding: 35px 14px 0;
+        overflow: hidden;
+    }
+
+    .footer-top {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    .footer-left {
+        width: 100%;
+        min-width: 0;
+        padding: 15px 8px 0;
+    }
+
+    /* Newsletter Title */
+
+    .footer-title {
+        line-height: 1.2;
+        margin-bottom: 8px;
+    }
+
+    /* Hide Desktop Line Break */
+
+    .footer-title br {
+        display: none;
+    }
+
+    /* Footer Inbox */
+
+    .footer-inbox {
+        width: 100%;
+        max-width: none;
+        margin-top: 20px;
+    }
+
+    .footer-inbox .email-input {
+        padding: 9px 105px 9px 38px;
+    }
+
+    .footer-inbox .email-icon {
+        width: 16px;
+        height: 16px;
+        left: 11px;
+    }
+
+    .footer-inbox .btn-inbox {
+        top: 5px;
+        right: 5px;
+    }
+
+    /* Consent */
+
+    .footer-consent {
+        margin-top: 18px;
+        gap: 6px;
+        line-height: 1.4;
+    }
+
+    .footer-consent input[type="checkbox"] {
+        width: 16px;
+        height: 16px;
+    }
+
+    /* Copyright */
+
+    .footer-left-bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 28px;
+        gap: 9px;
+    }
+
+    /* Footer Right */
+
+    .footer-right {
+        width: 100%;
+        min-width: 0;
+        padding: 38px 8px 30px;
+        border-left: none;
+    }
+
+    .footer-columns {
+        display: flex;
+        justify-content: space-between;
+        gap: 24px;
+    }
+
+    .footer-column {
+        min-width: 0;
+    }
+
+    .footer-column h6 {
+        line-height: 1.2;
+        margin-bottom: 16px;
+    }
+
+    .footer-links li {
+        margin-bottom: 10px;
+    }
+
+    /* Social Media */
+
+    .footer-social-links {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        margin-top: 28px;
+        gap: 7px;
+    }
+
+    /* Footer Bottom */
+
+    .footer-bottom {
+        padding-top: 35px;
+        padding-bottom: 25px;
+    }
+
+    .footer-brand {
+        font-size: 22vw;
+        line-height: 0.85;
+        letter-spacing: -0.02em;
+        text-align: center;
+    }
+
+}
+
