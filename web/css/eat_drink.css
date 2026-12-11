@@ -105,6 +105,140 @@
 }
 
 
+/* === FOOD MENU SECTION === */
+
+.food-menu-section {
+    width: 100%;
+    padding: 50px 0 70px;
+    background-color: var(--bg-main-light);
+}
+
+
+/* Section Introduction */
+
+.food-menu-intro {
+    max-width: 1215px;
+    margin: 0 auto;
+}
+
+.food-menu-heading {
+    font-family: var(--font-heading);
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 0.97;
+    color: var(--text-main-title);
+    margin: 0;
+}
+
+.food-menu-heading > span {
+    display: block;
+}
+
+.food-menu-heading .heading-highlight {
+    color: var(--text-section-title-nohover);
+}
+
+.food-menu-description {
+    width: 580px;
+    margin: 40px 0 0 auto;
+    font-family: var(--font-base);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-main-paragraph);
+}
+
+
+/* Food Menu Grid */
+
+.food-menu-grid {
+    max-width: 1215px;
+    margin: 52px auto 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.food-menu-column {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+/* Food Menu Item */
+
+.food-menu-item {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+.food-menu-item img {
+    width: 108px;
+    height: 108px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Food Menu Information */
+
+.food-menu-info {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* Menu Item Name and Price */
+
+.food-menu-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.food-menu-item-top h3 {
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--text-main-title);
+    margin: 0;
+}
+
+.food-menu-price {
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--text-menu-price);
+}
+
+
+/* Menu Description */
+
+.food-menu-info p {
+    font-family: var(--font-base);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--text-main-paragraph);
+    margin: 10px 0 0;
+}
+
+
+/* View Full Menu Button */
+
+.food-menu-button {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+
 /* === EAT AND DRINK HEADER === */
 /* Existing Header Settings - Preserved */
 
