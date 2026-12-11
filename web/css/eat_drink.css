@@ -1,5 +1,5 @@
 
-/* === EAT AND DRINK SECTION === */
+/* SECTION 1: EAT AND DRINK */
 
 .eat-drink-section {
     width: 100%;
@@ -11,11 +11,6 @@
 /* Section Title */
 
 .eat-drink-title {
-    font-family: var(--font-heading);
-    font-size: 90px;
-    font-weight: 400;
-    line-height: 1.1;
-    color: var(--text-main-title);
     text-align: center;
     margin: 0 0 110px;
 }
@@ -57,10 +52,6 @@
 /* Food Menu Title */
 
 .food-menu-title {
-    font-family: var(--font-heading);
-    font-size: 54px;
-    font-weight: 400;
-    line-height: 1.1;
     color: var(--text-main-title);
     margin: 0 0 36px;
     padding-bottom: 12px;
@@ -84,10 +75,6 @@
 }
 
 .menu-item-top h3 {
-    font-family: var(--font-heading);
-    font-size: 23px;
-    font-weight: 400;
-    line-height: 1.2;
     color: var(--text-main-title);
     margin: 0;
 }
@@ -96,16 +83,11 @@
 /* Menu Description */
 
 .menu-item p {
-    font-family: var(--font-base);
-    font-size: 15px;
-    font-weight: 400;
-    line-height: 1.5;
-    color: var(--text-main-paragraph);
     margin: 6px 0 0;
 }
 
 
-/* === FOOD MENU SECTION === */
+/* SECTION 2: FOOD MENU */
 
 .food-menu-section {
     width: 100%;
@@ -120,6 +102,9 @@
     max-width: 1215px;
     margin: 0 auto;
 }
+
+
+/* Special Food Menu Heading */
 
 .food-menu-heading {
     font-family: var(--font-heading);
@@ -138,14 +123,12 @@
     color: var(--text-section-title-nohover);
 }
 
+
+/* Food Menu Description */
+
 .food-menu-description {
     width: 580px;
     margin: 40px 0 0 auto;
-    font-family: var(--font-base);
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 1.5;
-    color: var(--text-main-paragraph);
 }
 
 
@@ -201,19 +184,11 @@
 }
 
 .food-menu-item-top h3 {
-    font-family: var(--font-heading);
-    font-size: 23px;
-    font-weight: 400;
-    line-height: 1.2;
     color: var(--text-main-title);
     margin: 0;
 }
 
 .food-menu-price {
-    font-family: var(--font-heading);
-    font-size: 23px;
-    font-weight: 400;
-    line-height: 1.2;
     color: var(--text-menu-price);
 }
 
@@ -221,11 +196,6 @@
 /* Menu Description */
 
 .food-menu-info p {
-    font-family: var(--font-base);
-    font-size: 15px;
-    font-weight: 400;
-    line-height: 1.5;
-    color: var(--text-main-paragraph);
     margin: 10px 0 0;
 }
 
@@ -239,8 +209,7 @@
 }
 
 
-
-/* === EAT AND DRINK PROMOTIONAL SECTION === */
+/* SECTION 3: PROMOTIONAL SECTION */
 
 .eat-drink-promo-section {
     width: 100%;
@@ -248,7 +217,7 @@
 }
 
 
-/* === PROMOTIONAL BANNERS === */
+/* Promotional Banners */
 
 .eat-drink-promo-banners {
     position: relative;
@@ -268,7 +237,7 @@
 }
 
 
-/* Promotional Banner Text */
+/* Special Running Banner Text */
 
 .eat-drink-promo-text {
     font-family: var(--font-heading);
@@ -299,7 +268,7 @@
 }
 
 
-/* === PROMOTIONAL IMAGE CARDS === */
+/* Promotional Image Cards */
 
 .eat-drink-feature-cards {
     width: calc(100% - 600px);
@@ -309,6 +278,7 @@
     display: flex;
     gap: 20px;
 }
+
 
 /* Feature Card */
 
@@ -337,6 +307,7 @@
     object-fit: cover;
 }
 
+
 /* Dark Overlay */
 
 .eat-drink-feature-card::after {
@@ -345,6 +316,7 @@
     inset: 0;
     background-color: rgba(0, 0, 0, 0.2);
 }
+
 
 /* Feature Card Content */
 
@@ -361,31 +333,27 @@
     color: #FFFEFE;
 }
 
-/* Feature Card Heading */
+
+/* Special Feature Card Heading */
 
 .eat-drink-feature-content h2 {
-    font-family: var(--font-heading);
     font-size: 105px;
-    font-weight: 400;
     line-height: 1.1;
     color: #FFFEFE;
     margin: 0;
 }
 
+
 /* Feature Card Description */
 
 .eat-drink-feature-content p {
     max-width: 460px;
-    font-family: var(--font-heading);
-    font-size: 22px;
-    font-weight: 400;
-    line-height: 1.5;
     color: #FFFEFE;
     margin: 0;
 }
 
 
-/* === EAT AND DRINK TESTIMONIAL SECTION === */
+/* SECTION 4: CUSTOMER TESTIMONIALS */
 
 .eat-drink-testimonials {
     width: 100%;
@@ -394,7 +362,7 @@
 }
 
 
-/* === TESTIMONIAL CONTAINER === */
+/* Testimonial Container */
 
 .testimonial-container {
     width: 100%;
@@ -402,7 +370,7 @@
 }
 
 
-/* Testimonial Slide */
+/* Testimonial Slides */
 
 .testimonial-slide {
     display: none;
@@ -416,10 +384,6 @@
 /* Testimonial Heading */
 
 .testimonial-slide h2 {
-    font-family: var(--font-heading);
-    font-size: 64px;
-    font-weight: 400;
-    line-height: 1.1;
     color: var(--text-main-title);
     margin: 0 0 30px;
 }
@@ -430,10 +394,6 @@
 .testimonial-review {
     max-width: 740px;
     margin: 0 auto 42px;
-    font-family: var(--font-heading);
-    font-size: 23px;
-    font-weight: 400;
-    line-height: 1.1;
     color: var(--text-main-title);
 }
 
@@ -453,10 +413,6 @@
 /* Customer Name */
 
 .testimonial-slide h3 {
-    font-family: var(--font-heading);
-    font-size: 18px;
-    font-weight: 400;
-    line-height: 1.2;
     color: var(--text-main-title);
     margin: 0 0 6px;
 }
@@ -465,16 +421,11 @@
 /* Customer Location */
 
 .testimonial-location {
-    font-family: var(--font-base);
-    font-size: 15px;
-    font-weight: 400;
-    line-height: 1.5;
-    color: var(--text-main-paragraph);
     margin: 0;
 }
 
 
-/* === TESTIMONIAL PAGINATION === */
+/* Testimonial Pagination */
 
 .testimonial-dots {
     display: flex;
@@ -497,7 +448,7 @@
 }
 
 
-/* === BOTTOM FOOD IMAGE === */
+/* BOTTOM FOOD IMAGE */
 
 .testimonial-image {
     width: 88%;
@@ -510,5 +461,168 @@
     height: auto;
     display: block;
     object-fit: cover;
+}
+
+
+
+/* ========================================
+   TABLET RESPONSIVE
+   768px - 1280px
+======================================== */
+
+@media screen and (min-width: 768px) and (max-width: 1280px) {
+
+    /* SECTION 1: EAT AND DRINK */
+
+    .eat-drink-section {
+        padding: 70px 40px 45px;
+    }
+
+    .eat-drink-title {
+        margin-bottom: 75px;
+    }
+
+    .eat-drink-container {
+        max-width: 100%;
+        gap: 30px;
+    }
+
+    .drink-images {
+        flex: 1;
+        min-width: 0;
+        gap: 15px;
+    }
+
+    .drink-images img {
+        width: calc((100% - 15px) / 2);
+        height: auto;
+        aspect-ratio: 278 / 473;
+    }
+
+    .food-menu {
+        width: 42%;
+        min-width: 0;
+    }
+
+    .food-menu-title {
+        margin-bottom: 25px;
+    }
+
+    .menu-item {
+        margin-bottom: 22px;
+    }
+
+
+    /* SECTION 2: FOOD MENU */
+
+    .food-menu-section {
+        padding: 40px 40px 55px;
+    }
+
+    .food-menu-intro {
+        max-width: 100%;
+    }
+
+    .food-menu-description {
+        width: 55%;
+        margin-top: 30px;
+    }
+
+    .food-menu-grid {
+        max-width: 100%;
+        gap: 30px;
+        margin-top: 40px;
+    }
+
+    .food-menu-column {
+        flex: 1;
+        width: auto;
+        min-width: 0;
+        gap: 30px;
+    }
+
+    .food-menu-item {
+        gap: 15px;
+    }
+
+    .food-menu-item img {
+        width: 85px;
+        height: 85px;
+        flex-shrink: 0;
+    }
+
+    .food-menu-item-top {
+        gap: 8px;
+    }
+
+    .food-menu-button {
+        margin-top: 60px;
+    }
+
+
+    /* SECTION 3: PROMOTIONAL SECTION */
+
+    .eat-drink-promo-banners {
+        height: 600px;
+    }
+
+    .eat-drink-promo-text {
+        font-size: 75px;
+    }
+
+    .promo-banner-blue {
+        top: 90px;
+    }
+
+    .promo-banner-orange {
+        top: 260px;
+    }
+
+    .eat-drink-feature-cards {
+        width: calc(100% - 80px);
+        max-width: 900px;
+        gap: 15px;
+        padding-bottom: 60px;
+    }
+
+    .eat-drink-feature-content {
+        padding: 40px 15px 20px;
+    }
+
+    .eat-drink-feature-content h2 {
+        font-size: 60px;
+    }
+
+    .eat-drink-feature-content p {
+        max-width: 300px;
+    }
+
+
+    /* SECTION 4: TESTIMONIALS */
+
+    .eat-drink-testimonials {
+        padding-top: 65px;
+    }
+
+    .testimonial-review {
+        width: calc(100% - 80px);
+        margin-bottom: 35px;
+    }
+
+    /* Bottom Food Image */
+
+.testimonial-image {
+    width: 100%;
+    max-width: none;
+    margin: 65px 0 0;
+}
+
+.testimonial-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
 }
 
