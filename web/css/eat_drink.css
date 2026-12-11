@@ -239,18 +239,53 @@
 }
 
 
-/* === EAT AND DRINK HEADER === */
-/* Existing Header Settings - Preserved */
+/* === EAT AND DRINK PROMOTIONAL BANNERS === */
 
-@media screen and (min-width: 1281px) {
-    .header {
-        width: auto;
-        margin: -8px -8px 8px;
-    }
+.eat-drink-promo-section {
+    position: relative;
+    width: 100%;
+    height: 680px;
+    overflow: hidden;
+    background-color: var(--bg-main-light);
 }
 
-@media screen and (min-width: 1561px) {
-    .header .header-container {
-        max-width: none;
-    }
+
+/* Common Promotional Banner */
+
+.eat-drink-promo-banner {
+    position: absolute;
+    width: 110%;
+    left: -5%;
+    padding: 25px 0;
+}
+
+
+/* Promotional Banner Text */
+
+.eat-drink-promo-text {
+    font-family: var(--font-heading);
+    font-size: 100px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #FFFEFE;
+    white-space: nowrap;
+    margin: 0;
+}
+
+
+/* Blue Promotional Banner */
+
+.promo-banner-blue {
+    top: 100px;
+    background-color: #9CB7C9;
+    transform: rotate(3deg);
+}
+
+
+/* Orange Promotional Banner */
+
+.promo-banner-orange {
+    top: 300px;
+    background-color: #F25823;
+    transform: rotate(-7deg);
 }
