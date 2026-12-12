@@ -1,0 +1,70 @@
+
+/* Section 1: Parties & Events */
+.parties-events-section {
+    padding: 140px 0 40px;
+}
+
+/* Section Heading */
+.parties-events-heading {
+    text-align: center;
+    max-width: 1100px;
+    margin: 0 auto 110px;
+    padding: 0 30px;
+}
+
+.parties-events-heading .page-tittle {
+    margin: 20px 0;
+}
+
+.parties-events-heading p {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Event Feature Cards */
+.parties-events-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 22px;
+    width: calc(100% - 160px);
+    max-width: 1205px;
+    margin: 0 auto;
+}
+
+/* Individual Card */
+.parties-events-card {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Card Image */
+.parties-events-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+.parties-events-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.parties-events-image img:hover {
+    transform: scale(1.08);
+}
+
+/* Card Caption */
+.parties-events-caption {
+    background-color: var(--bg-section-dark);
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 8px;
+}
+
+.parties-events-caption h2 {
+    color: var(--text-section-title);
+    margin: 0;
+}
