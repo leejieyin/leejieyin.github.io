@@ -270,8 +270,8 @@
 /* Promotional Image Cards */
 
 .eat-drink-feature-cards {
-    width: calc(100% - 600px);
-    max-width: none;
+    width: calc(100% - 160px);
+    max-width: 1284px;
     margin: 0 auto;
     padding-bottom: 74px;
     display: flex;
@@ -520,6 +520,12 @@
         max-width: 100%;
     }
 
+    /* Food Menu Heading */
+
+    .food-menu-heading > span {
+        display: inline;
+    }
+
     .food-menu-description {
         width: 55%;
         margin-top: 30px;
@@ -584,10 +590,6 @@
 
     .eat-drink-feature-content {
         padding: 40px 15px 20px;
-    }
-
-    .eat-drink-feature-content h2 {
-        font-size: 60px;
     }
 
     .eat-drink-feature-content p {
