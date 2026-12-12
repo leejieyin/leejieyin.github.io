@@ -1,19 +1,20 @@
 
 /* Section 1: Parties & Events */
 .parties-events-section {
-    padding: 140px 0 40px;
+    padding: 160px 0 40px;
+    background-color: var(--bg-main-light);
 }
 
 /* Section Heading */
 .parties-events-heading {
     text-align: center;
-    max-width: 1100px;
+    max-width: 1400px;
     margin: 0 auto 110px;
     padding: 0 30px;
 }
 
-.parties-events-heading .page-tittle {
-    margin: 20px 0;
+.parties-events-heading .section-tittle {
+    margin: 30px 0;
 }
 
 .parties-events-heading p {
@@ -66,5 +67,108 @@
 
 .parties-events-caption h2 {
     color: var(--text-section-title);
+    margin: 0;
+}
+
+
+/* Section 2: Event Highlights */
+.event-highlights-section {
+    padding: 100px 0 150px;
+    background-color: var(--bg-main-light);
+}
+
+/* Statistics */
+.event-statistics {
+    display: flex;
+    justify-content: space-between;
+    width: calc(100% - 200px);
+    max-width: 1450px;
+    margin: 0 auto 220px;
+    text-align: center;
+}
+
+.event-stat {
+    flex: 1;
+}
+
+.event-stat h2 {
+    font-size: 120px;
+    margin: 0 0 18px;
+    color: var(--text-main-title);
+}
+
+.event-stat span {
+    color: var(--text-main-title);
+}
+
+/* Event Feature */
+.event-feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 180px;
+    width: calc(100% - 220px);
+    max-width: 1708px;
+    margin: 0 auto;
+}
+
+/* Event Image */
+.event-feature-image {
+    width: 44%;
+    flex-shrink: 0;
+}
+
+.event-feature-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* Event Content */
+.event-feature-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 733px;
+}
+
+.event-feature-content > h2 {
+    margin: 0;
+    color: var(--text-main-title);
+}
+
+/* Event Options */
+.event-options {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    margin-top: 120px;
+}
+
+.event-option {
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+    color: var(--text-section-title-nohover);
+}
+
+.event-option.active {
+    color: var(--text-main-title);
+}
+
+/* Event Description */
+.event-feature-description {
+    margin-top: auto;
+}
+
+.event-feature-description h3 {
+    color: var(--text-main-title);
+    margin: 0 0 8px;
+}
+
+.event-feature-description p {
     margin: 0;
 }
