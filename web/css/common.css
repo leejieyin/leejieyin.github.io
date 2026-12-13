@@ -342,6 +342,12 @@ p,
     display: block;
 }
 
+@media screen and (min-width: 1561px) {
+    .header-container {
+        max-width: none;
+    }
+}
+
 /* FOOTER */
 
 .footer {

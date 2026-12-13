@@ -8,7 +8,6 @@
 }
 
 .hero-container {
-    max-width: 1560px;
     min-height: 1050px;
     aspect-ratio: 1560 / 1270;
     padding: 175px 70px 70px;
@@ -19,12 +18,11 @@
 
 .page-tittle {
     margin: 0 0 40px;
-    font-family: var(--font-heading);
     color: var(--text-hero-title);
     font-size: 84px;
 }
 
-.home-hero {
+.home-hero .btn-orange {
     min-width: 160px;
     min-height: 60px;
     padding: 0 20px;
@@ -52,13 +50,12 @@
 }
 
 @media screen and (min-width: 1561px) {
-    .home-hero {
-        background-position: center 60%;
+    .page-tittle {
+        font-size: 5.4vw;
     }
 
-    .header-home .header-container,
-    .hero-container {
-        max-width: none;
+    .home-hero {
+        background-position: center 60%;
     }
 
     .hero-container {
