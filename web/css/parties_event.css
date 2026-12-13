@@ -174,7 +174,7 @@
 }
 
 
-/* Section 3: Upcoming Events */
+/* Section: Upcoming Events */
 .upcoming-events-section {
     padding: 80px 0 100px;
     background-color: var(--bg-main-light);
@@ -223,7 +223,17 @@
     justify-content: space-between;
     gap: 30px;
     padding: 45px 0;
-    border-top: 1px solid #DDE1DA;
+    border-top: 2px solid #E6EAE2;
+}
+
+.ticket-list .ticket-item:first-child {
+    border-top: 2px solid var(--text-main-title);
+}
+
+/* Last Ticket - Bottom Divider */
+
+.ticket-list .ticket-item:last-child {
+    border-bottom: 2px solid #E6EAE2;
 }
 
 /* Ticket Date */
@@ -506,4 +516,237 @@
 
 .event-faq-answer {
     display: none;
+}
+
+
+/* ========================================
+   TABLET RESPONSIVE
+   768px - 1280px
+======================================== */
+
+@media screen and (min-width: 768px) and (max-width: 1280px) {
+
+
+    /* ========================================
+       SECTION : PARTIES & EVENTS
+    ======================================== */
+
+    .parties-events-section {
+        padding: 90px 0 30px;
+    }
+
+    /* Section Heading */
+
+    .parties-events-heading {
+        margin-bottom: 55px;
+        padding: 0 20px;
+    }
+
+    .parties-events-heading .section-tittle {
+        margin: 20px 0;
+    }
+
+    /* Event Feature Cards */
+
+    .parties-events-cards {
+        width: calc(100% - 40px);
+        gap: 10px;
+    }
+
+    .parties-events-caption {
+        padding: 15px 8px;
+        margin-top: 7px;
+    }
+
+
+    /* ========================================
+       SECTION : EVENT HIGHLIGHTS
+    ======================================== */
+
+    .event-highlights-section {
+        padding: 55px 0 80px;
+    }
+
+    /* Statistics */
+
+    .event-statistics {
+        width: calc(100% - 60px);
+        margin-bottom: 90px;
+    }
+
+    .event-stat h2 {
+        margin-bottom: 10px;
+    }
+
+    /* Event Feature */
+
+    .event-feature {
+        width: calc(100% - 40px);
+        gap: 22px;
+    }
+
+    /* Event Image */
+
+    .event-feature-image {
+        width: 50%;
+    }
+
+    /* Event Content */
+
+    .event-feature-content {
+        min-height: 300px;
+    }
+
+    /* Event Options */
+
+    .event-options {
+        gap: 12px;
+        margin-top: 65px;
+    }
+
+
+    /* ========================================
+       SECTION : UPCOMING EVENTS
+    ======================================== */
+
+    .upcoming-events-section {
+        padding: 55px 0 65px;
+    }
+
+    /* Running Bar */
+
+    .events-running-bar {
+        margin-bottom: 65px;
+    }
+
+    /* Upcoming Events Container */
+
+    .upcoming-events-container {
+        width: calc(100% - 60px);
+    }
+
+    /* Ticket Item */
+
+    .ticket-item {
+        gap: 20px;
+        padding: 45px 0;
+    }
+
+    /* Ticket Date */
+
+    .ticket-date {
+        width: 25%;
+        gap: 10px;
+    }
+
+    /* Ticket Details */
+
+    .ticket-details {
+        flex: 1;
+    }
+
+    /* Location and Time */
+
+    .ticket-meta {
+        flex-wrap: wrap;
+        gap: 8px 15px;
+    }
+
+    .ticket-location span,
+    .ticket-time span {
+        white-space: normal;
+    }
+
+
+    /* ========================================
+       SECTION : FOOD GALLERY
+    ======================================== */
+
+    .food-gallery-section {
+        padding: 50px 0 15px;
+    }
+
+    .food-gallery-navigation {
+        width: calc(100% - 40px);
+        margin-top: 15px;
+        padding-bottom: 22px;
+    }
+
+
+    /* ========================================
+       SECTION: TESTIMONIAL & FAQ
+    ======================================== */
+
+    .event-testimonial-faq {
+        padding: 75px 0 90px;
+    }
+
+    /* Testimonial Card */
+
+    .event-testimonial-card {
+        width: calc(100% - 40px);
+        gap: 20px;
+        padding: 25px;
+        margin-bottom: 75px;
+    }
+
+    .event-testimonial-content {
+        padding-right: 5px;
+    }
+
+    .event-testimonial-image {
+        width: 45%;
+    }
+
+    .event-testimonial-text h2 {
+        margin-bottom: 20px;
+    }
+
+    .event-stat h2 {
+        font-size: 65px;
+    }
+
+    /* Event Content */
+
+    .event-feature-content {
+        align-self: stretch;
+        min-height: 0;
+        padding-left: 15px;
+    }
+
+    /* Hide Desktop Line Break */
+
+    .event-feature-content > h2 br {
+        display: none;
+    }
+
+    /* Event Options */
+
+    .event-options {
+        margin-top: 45px;
+    }
+
+    .events-running-bar h2 {
+        font-size: 100px;
+        }
+
+    /* FAQ Section */
+
+    .event-faq-section {
+        width: calc(100% - 40px);
+        gap: 30px;
+    }
+
+    .event-faq-list {
+        padding-top: 15px;
+    }
+
+    .event-faq-item {
+        padding: 20px 0;
+    }
+
+    .event-faq-question {
+        gap: 12px;
+    }
+
 }
