@@ -172,3 +172,338 @@
 .event-feature-description p {
     margin: 0;
 }
+
+
+/* Section 3: Upcoming Events */
+.upcoming-events-section {
+    padding: 80px 0 100px;
+    background-color: var(--bg-main-light);
+}
+
+/* Static Running Bar */
+.events-running-bar {
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 120px;
+}
+
+.events-running-bar h2 {
+    color: var(--text-runningbar-dark);
+    font-size: 157px;
+    white-space: nowrap;
+    margin: 0;
+    text-align: center;
+}
+
+/* Upcoming Events Container */
+.upcoming-events-container {
+    width: calc(100% - 200px);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Section Heading */
+.upcoming-events-heading {
+    margin-bottom: 0;
+}
+
+.upcoming-events-heading .section-tittle {
+    margin: 20px 0 25px;
+}
+
+/* Ticket List */
+.ticket-list {
+    width: 100%;
+}
+
+/* Individual Ticket */
+.ticket-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 45px 0;
+    border-top: 1px solid #DDE1DA;
+}
+
+/* Ticket Date */
+.ticket-date {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    width: 35%;
+    flex-shrink: 0;
+}
+
+.ticket-date h3 {
+    margin: 0;
+    color: var(--text-main-title);
+}
+
+.ticket-date p {
+    margin: 5px 0 0;
+}
+
+/* Ticket Details */
+.ticket-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.ticket-details h3 {
+    margin: 0 0 5px;
+    color: var(--text-main-title);
+}
+
+/* Location and Time */
+.ticket-meta {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.ticket-location,
+.ticket-time {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.ticket-location img,
+.ticket-time img {
+    width: 16px;
+    height: 15px;
+    object-fit: contain;
+}
+
+.ticket-location span,
+.ticket-time span {
+    font-family: var(--font-base);
+    font-size: 13px;
+    color: var(--text-main-paragraph);
+    white-space: nowrap;
+}
+
+/* Ticket Button */
+.ticket-action {
+    flex-shrink: 0;
+}
+
+/* Food Gallery Section */
+.food-gallery-section {
+    padding: 70px 0 20px;
+    background-color: var(--bg-main-light);
+    overflow: hidden;
+}
+
+/* Gallery Track */
+.food-gallery-track {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 150%;
+    margin-left: -25%;
+}
+
+/* Gallery Images */
+.food-gallery-item {
+    width: 33.333%;
+    flex-shrink: 0;
+}
+
+.food-gallery-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Gallery Navigation */
+.food-gallery-navigation {
+    display: flex;
+    justify-content: space-between;
+    width: calc(100% - 120px);
+    margin: 20px auto 0;
+    border-bottom: 1px solid #E0E3DC;
+    padding-bottom: 28px;
+}
+
+.food-gallery-arrow {
+    border: none;
+    background: none;
+    font-size: 36px;
+    color: var(--text-main-title);
+    cursor: pointer;
+    padding: 0;
+}
+
+
+/* ========================================
+   SECTION: TESTIMONIAL & FAQ
+======================================== */
+
+.event-testimonial-faq {
+    padding: 140px 0 170px;
+    background-color: var(--bg-main-light);
+}
+
+
+/* Testimonial Card */
+.event-testimonial-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    width: calc(100% - 220px);
+    max-width: 1200px;
+    margin: 0 auto 130px;
+    padding: 50px;
+    background-color: var(--bg-section-dark);
+}
+
+.event-testimonial-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-self: stretch;
+    padding: 0 20px 0 0;
+    color: var(--text-footer-highlight);
+}
+
+/* Testimonial Content */
+
+.event-testimonial-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-self: stretch;
+    padding: 0 20px 0 0;
+    color: var(--text-footer-highlight);
+}
+
+.event-quote-mark {
+    color: var(--bg-decorate);
+    font-family: var(--font-heading);
+    font-size: 50px;
+    line-height: 1;
+}
+
+.event-testimonial-text {
+    margin-top: auto;
+}
+
+.event-testimonial-text h2 {
+    color: var(--text-footer-highlight);
+    margin: 0 0 35px;
+}
+
+.event-testimonial-author h3 {
+    color: var(--text-footer-highlight);
+    margin: 0 0 5px;
+}
+
+.event-testimonial-author p {
+    color: var(--text-footer);
+}
+
+/* Testimonial Image */
+
+.event-testimonial-image {
+    width: 48%;
+    flex-shrink: 0;
+}
+
+.event-testimonial-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+
+/* FAQ Section */
+
+.event-faq-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    width: calc(100% - 160px);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* FAQ Introduction */
+
+.event-faq-intro {
+    flex: 1;
+}
+
+.event-faq-intro > .eyebrow {
+    display: block;
+    margin-bottom: 25px;
+}
+
+.event-faq-intro h2 {
+    color: var(--text-main-title);
+    margin: 0 0 25px; 
+}
+
+.event-faq-intro p {
+    max-width: 500px;
+    margin: 0;
+}
+
+/* FAQ List */
+
+.event-faq-list {
+    flex: 1;
+    padding-top: 24px;
+}
+
+/* FAQ Item */
+
+.event-faq-item {
+    padding: 25px 0;
+    border-bottom: 1px solid var(--email-border);
+}
+
+/* FAQ Question */
+
+.event-faq-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    width: calc(100% - 220px);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.event-faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.event-faq-question h3 {
+    flex: 1;
+    min-width: 0;
+    color: var(--text-main-title);
+    margin: 0;
+}
+
+.event-faq-icon {
+    flex-shrink: 0;
+    color: var(--text-main-title);
+    font-family: var(--font-base);
+    font-size: 18px;
+    margin-left: auto;
+}
+
+/* FAQ Answer - Hidden for Static Version */
+
+.event-faq-answer {
+    display: none;
+}
