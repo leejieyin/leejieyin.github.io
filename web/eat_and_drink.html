@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/common.css">
     <link rel="stylesheet" href="css/commonbtn.css">
     <link rel="stylesheet" href="css/eat_drink.css">
+    <script src="js/hamburger_menu.js" defer></script>
 </head>
 
 <body>
@@ -21,7 +22,11 @@
 
             <a href="index.html" class="header-logo">ELEMENTRA</a>
 
-            <nav class="header-nav" aria-label="Main navigation">
+            <button type="button" class="header-hamburger" id="menu-toggle" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+                <img src="images/icon-hamburger-menu-bar.png" alt="">
+            </button>
+
+            <nav class="header-nav" id="mobile-menu" aria-label="Main navigation">
                 <a href="index.html">HOME</a>
                 <a href="eat_and_drink.html" aria-current="page">EAT &amp; DRINK</a>
                 <a href="parties_and_events.html">PARTIES &amp; EVENTS</a>
