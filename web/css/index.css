@@ -63,3 +63,161 @@
         aspect-ratio: auto;
     }
 }
+
+@media screen and (max-width: 767px) {
+    .hero-container {
+        min-height: 600px;
+        aspect-ratio: 767 / 1270;
+        padding: 42vw 20px 5vw;
+    }
+
+    .home-hero .page-tittle {
+        margin-bottom: 20px;
+        font-size: 7.3vw;
+        line-height: 1.0714;
+    }
+
+    .home-hero br {
+        display: none;
+    }
+
+    .home-hero .btn-orange {
+        min-width: 140px;
+        min-height: 45px;
+        font-size: 15px;
+        line-height: 1.2;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .hero-slogan {
+        font-size: 4.04vw;
+        line-height: 1.13;
+    }
+
+    .hero-scroll {
+        font-size: 13px;
+    }
+}
+
+/* === BOWLING EXPERIENCES === */
+
+.bowling-experiences {
+    background-color: #f5c8f6;
+    background-image: radial-gradient(ellipse at center, #f9e7fb, transparent 75%),
+        linear-gradient(110deg, #f5c2f4, #f7d0f7);
+    padding: clamp(60px, 6.1vw, 96px) 0;
+    text-align: center;
+}
+
+.bowling-experiences-container {
+    width: min(77%, 1440px);
+    margin-inline: auto;
+}
+
+.bowling-experiences .section-tittle {
+    margin: 24px 0 36px;
+}
+
+.bowling-experiences .section-tittle span {
+    display: block;
+}
+
+.bowling-experience-cards {
+    --card-gap: clamp(14px, 1.8vw, 28px);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--card-gap);
+}
+
+.bowling-experience-card {
+    flex: 0 0 calc((100% - 2 * var(--card-gap)) / 3);
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: clamp(24px, 2.6vw, 40px) clamp(12px, 1.5vw, 24px) 24px;
+    background-color: var(--bg-card-main);
+}
+
+.bowling-experience-card .supporting-text {
+    margin: 4px 0 22px;
+}
+
+.bowling-experience-card img {
+    display: block;
+    width: min(100%, 242px);
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    margin-top: auto;
+}
+
+.bowling-experience-card .btn {
+    min-height: 44px;
+    margin-top: 14px;
+    padding: 0 12px;
+    color: var(--text-main-title);
+}
+
+.bowling-experience-card .btn:hover,
+.bowling-experience-card .btn:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+.bowling-experiences-more {
+    width: 100%;
+    min-height: 54px;
+    margin-top: 46px;
+}
+
+@media screen and (max-width: 1280px) {
+    .bowling-experiences-container {
+        width: calc(100% - 80px);
+    }
+
+    .bowling-experiences-more {
+        margin-top: 28px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .bowling-experiences-container {
+        width: calc(100% - 40px);
+    }
+
+    .bowling-experiences .section-tittle {
+        margin: 12px 0 28px;
+    }
+
+    .bowling-experiences .section-tittle span {
+        display: inline;
+    }
+
+    .bowling-experience-card {
+        flex-basis: 100%;
+        padding-inline: 24px;
+    }
+
+    .bowling-experience-card .supporting-text {
+        margin-bottom: 14px;
+    }
+
+    .bowling-experience-card img {
+        width: 100%;
+    }
+
+    .bowling-experiences .btn {
+        font-size: 15px;
+        line-height: 1.2;
+    }
+
+    .bowling-experiences-more {
+        min-height: 46px;
+    }
+}

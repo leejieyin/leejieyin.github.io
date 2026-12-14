@@ -313,17 +313,14 @@ p,
 
 .header-nav a:hover,
 .header-nav a:focus,
-.header-nav .active {
+.header-nav a[aria-current="page"] {
     color: var(--text-navbar-dark-hover);
 }
 
 .header-home .header-nav a:hover,
-.header-home .header-nav a:focus {
+.header-home .header-nav a:focus,
+.header-home .header-nav a[aria-current="page"] {
     color: var(--text-navbar-light-hover);
-}
-
-.header-home .header-nav .active {
-    color: var(--text-navbar-light);
 }
 
 .header-container .social-links {
