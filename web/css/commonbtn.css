@@ -24,7 +24,6 @@
 
      /* Button Settings*/
      --btn-padding: 12px 36px;
-     --text-transform: uppercase;
      --letter-spacing: 0.04em;
  }
 
@@ -40,7 +39,6 @@
      font-weight: 400;
      line-height: 1.15;
      letter-spacing: var(--letter-spacing);
-     text-transform: var(--text-transform);
      text-align: center;
      text-decoration: none;
      white-space: nowrap;
@@ -113,5 +111,4 @@
     font-weight: 400;
     line-height: 1.2;
     letter-spacing: normal;
-    text-transform: none;
 }

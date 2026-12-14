@@ -49,7 +49,7 @@ body {
 /* BOWLING EXPERIENCES */
 
 .bowling-experiences {
-    background: #f5c8f6 url("../images/img-bgpink.jpg") center / cover no-repeat;
+    background: #f5c8f6 url("../images/img-bgpink.jpg") center / 100% 100% no-repeat;
     padding: 90px 0;
     text-align: center;
 }
@@ -67,20 +67,17 @@ body {
 .bowling-experiences .section-tittle span,
 .home-pricing .section-tittle span,
 .home-memories-title span,
-.home-about-heading span,
 .home-instagram-card h2 span {
     display: block;
 }
 
 .bowling-experience-cards {
-    --card-gap: 1.8vw;
     display: flex;
-    flex-wrap: wrap;
-    gap: var(--card-gap);
+    gap: 1.8vw;
 }
 
 .bowling-experience-card {
-    flex: 0 0 calc((100% - 2 * var(--card-gap)) / 3);
+    flex: 1;
     min-width: 0;
     display: flex;
     flex-direction: column;
@@ -234,10 +231,6 @@ body {
     border-color: var(--bg-pricing-card-center);
 }
 
-.pricing-card .compact-tittle {
-    text-transform: uppercase;
-}
-
 .pricing-rate {
     display: flex;
     flex-wrap: wrap;
@@ -361,7 +354,6 @@ body {
 
 .home-event-details .item-tittle {
     margin-bottom: 9px;
-    text-transform: uppercase;
 }
 
 .home-event-meta {
@@ -462,22 +454,7 @@ body {
 }
 
 .home-venue-stats {
-    display: flex;
-    flex-wrap: wrap;
     margin-top: 5.8vw;
-    text-align: center;
-}
-
-.home-venue-stats > div {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-
-.home-venue-number {
-    font-size: 120px;
-    line-height: 1;
 }
 
 /* ABOUT ELEMENTRA CENTER */
@@ -487,39 +464,8 @@ body {
     background-color: var(--bg-runningbar-orange);
 }
 
-.home-about-heading {
-    display: flex;
-    gap: 28px;
-    margin-bottom: 3.4vw;
-}
-
-.home-about-heading > * {
-    flex: 1;
+.home-about .venue-overview-heading > * {
     color: var(--text-section-title);
-}
-
-.home-about-photos {
-    display: flex;
-    align-items: flex-start;
-    gap: 1.8vw;
-}
-
-.home-about-photos img {
-    display: block;
-    flex: 1;
-    min-width: 0;
-    width: 0;
-    height: auto;
-    aspect-ratio: 380 / 418;
-    object-fit: cover;
-}
-
-.home-about-photos img:nth-child(2) {
-    margin-top: 3.6vw;
-}
-
-.home-about-photos img:nth-child(3) {
-    margin-top: 7.2vw;
 }
 
 /* LASTING IMPRESSIONS */
@@ -698,10 +644,6 @@ body {
         font-size: 42px;
     }
 
-    .home-venue-number {
-        font-size: 7.7vw;
-    }
-
     .home-instagram {
         --instagram-spacing: 64px;
     }
@@ -747,8 +689,8 @@ body {
         margin: 12px 0 28px;
     }
 
-    .bowling-experience-card {
-        flex-basis: 100%;
+    .bowling-experience-cards {
+        flex-direction: column;
     }
 
     .bowling-experience-card img {
@@ -822,44 +764,8 @@ body {
         padding: 18px 15px;
     }
 
-    .home-venue-stats {
-        row-gap: 30px;
-    }
-
-    .home-venue-stats > div {
-        flex: 0 0 50%;
-    }
-
     .home-about {
         padding: 8vw 0;
-    }
-
-    .home-about-heading {
-        flex-direction: column;
-        gap: 1.6vw;
-        margin-bottom: 4vw;
-    }
-
-    .home-about-heading .section-tittle {
-        font-size: 5.6vw;
-    }
-
-    .home-about-photos {
-        flex-wrap: wrap;
-        gap: var(--home-photo-gap);
-    }
-
-    .home-about-photos img {
-        flex: none;
-    }
-
-    .home-about-photos img:nth-child(2),
-    .home-about-photos img:nth-child(3) {
-        margin-top: 0;
-    }
-
-    .home-about-photos img:last-child {
-        width: 100%;
     }
 
     .home-instagram-content {
@@ -893,8 +799,7 @@ body {
         gap: var(--home-photo-gap);
     }
 
-    .home-instagram-photos img,
-    .home-about-photos img {
+    .home-instagram-photos img {
         width: calc((100% - var(--home-photo-gap)) / 2);
     }
 
@@ -913,17 +818,12 @@ body {
 
     .bowling-experiences .section-tittle span,
     .home-pricing .section-tittle span,
-    .home-about-heading span,
     .home-instagram-card h2 span {
         display: inline;
     }
 
     .home-memories-title {
         font-size: 42px;
-    }
-
-    .home-venue-number {
-        font-size: 58px;
     }
 
     .home-testimonial-dots {

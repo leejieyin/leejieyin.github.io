@@ -67,6 +67,108 @@
     font-size: 36px;
 }
 
+.gallery-difference {
+    padding: 145px 0;
+    background-color: var(--bg-main-light);
+}
+
+.gallery-difference-container {
+    width: 83%;
+    max-width: 1290px;
+    margin: 0 auto;
+}
+
+.gallery-difference .venue-stats {
+    margin-top: 9vw;
+}
+
+.gallery-moments {
+    padding: 96px 0 108px;
+    background: var(--bg-pricing-card-center) url("../images/img-bgpink.jpg") center / cover no-repeat;
+    text-align: center;
+}
+
+.gallery-moments .supporting-text {
+    margin: 6px 20px 36px;
+    color: var(--text-main-title);
+}
+
+.gallery-moments-grid {
+    --moments-gap: 20px;
+    width: 77%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: var(--moments-gap);
+    text-align: left;
+}
+
+.gallery-moment {
+    position: relative;
+    min-width: 0;
+}
+
+.gallery-moment-main {
+    flex: 5;
+    aspect-ratio: 278 / 176;
+}
+
+.gallery-moments-side {
+    display: flex;
+    flex: 4;
+    flex-direction: column;
+    gap: var(--moments-gap);
+}
+
+.gallery-moments-side .gallery-moment {
+    flex: 1;
+}
+
+.gallery-moment img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gallery-moment-main img {
+    object-position: center top;
+}
+
+.gallery-moments-side img {
+    object-position: center 40%;
+}
+
+.gallery-moment figcaption {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    right: 24px;
+    color: var(--text-section-title);
+}
+
+.gallery-panorama {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 1280px) {
+    .gallery-moments {
+        padding: 88px 0 100px;
+    }
+
+    .gallery-moments-grid {
+        width: 87%;
+    }
+
+    .gallery-difference-container {
+        width: 87%;
+    }
+}
+
 @media screen and (max-width: 767px) {
     .gallery-hero-intro {
         min-height: 28vw;
@@ -85,5 +187,51 @@
         min-height: 54px;
         margin: 0 20px;
         font-size: 28px;
+    }
+
+    .gallery-difference {
+        padding: 64px 0;
+    }
+
+    .gallery-difference-container {
+        width: calc(100% - 40px);
+    }
+
+    .gallery-difference .venue-stats {
+        margin-top: 8vw;
+    }
+
+    .gallery-moments {
+        padding: 58px 0 64px;
+    }
+
+    .gallery-moments .supporting-text {
+        margin-bottom: 26px;
+    }
+
+    .gallery-moments-grid {
+        --moments-gap: 2.55vw;
+        width: calc(100% - 40px);
+        flex-direction: column;
+    }
+
+    .gallery-moment-main,
+    .gallery-moments-side {
+        flex: auto;
+    }
+
+    .gallery-moments-side {
+        flex-direction: row;
+    }
+
+    .gallery-moments-side .gallery-moment {
+        aspect-ratio: 147 / 86;
+    }
+
+    .gallery-moment figcaption {
+        bottom: 14px;
+        left: 12px;
+        right: 12px;
+        font-size: 15px;
     }
 }

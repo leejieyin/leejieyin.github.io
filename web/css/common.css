@@ -257,6 +257,118 @@ p,
 
 }
 
+/* Venue overview and stats */
+
+.venue-overview-heading {
+    display: flex;
+    gap: 28px;
+    margin-bottom: 3.4vw;
+}
+
+.venue-overview-heading > * {
+    flex: 1;
+}
+
+.venue-overview-heading h2 span {
+    display: block;
+}
+
+.venue-overview-photos {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.8vw;
+}
+
+.venue-overview-photos img {
+    display: block;
+    flex: 1;
+    min-width: 0;
+    width: 0;
+    height: auto;
+    aspect-ratio: 380 / 418;
+    object-fit: cover;
+}
+
+.venue-overview-photos img:nth-child(2) {
+    margin-top: 3.6vw;
+}
+
+.venue-overview-photos img:nth-child(3) {
+    margin-top: 7.2vw;
+}
+
+.venue-stats {
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.venue-stats > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.venue-number {
+    font-size: 120px;
+    line-height: 1;
+}
+
+@media screen and (max-width: 1280px) {
+    .venue-number {
+        font-size: 7.7vw;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .venue-overview-heading {
+        flex-direction: column;
+        gap: 1.6vw;
+        margin-bottom: 4vw;
+    }
+
+    .venue-overview-heading .section-tittle {
+        font-size: 5.6vw;
+    }
+
+    .venue-overview-heading h2 span {
+        display: inline;
+    }
+
+    .venue-overview-photos {
+        --venue-photo-gap: 2.55vw;
+        flex-wrap: wrap;
+        gap: var(--venue-photo-gap);
+    }
+
+    .venue-overview-photos img {
+        flex: none;
+        width: calc((100% - var(--venue-photo-gap)) / 2);
+    }
+
+    .venue-overview-photos img:nth-child(2),
+    .venue-overview-photos img:nth-child(3) {
+        margin-top: 0;
+    }
+
+    .venue-overview-photos img:last-child {
+        width: 100%;
+    }
+
+    .venue-stats {
+        row-gap: 30px;
+    }
+
+    .venue-stats > div {
+        flex: 0 0 50%;
+    }
+
+    .venue-number {
+        font-size: 58px;
+    }
+}
+
 /* === HEADER === */
 
 .header,
@@ -649,7 +761,6 @@ p,
     letter-spacing: -0.02em;
     text-align: center;
     color: var(--text-footer-bigtitle);
-    text-transform: uppercase;
     white-space: nowrap;
 }
 
