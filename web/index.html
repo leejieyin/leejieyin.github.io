@@ -24,11 +24,11 @@
             </button>
 
             <nav class="header-nav" id="mobile-menu" aria-label="Main navigation">
-                <a href="index.html" class="active" aria-current="page">HOME</a>
+                <a href="index.html" aria-current="page">HOME</a>
                 <a href="eat_and_drink.html">EAT &amp; DRINK</a>
-                <a href="parties_and_events.html">PARTIES &amp; EVENTS</a>
+                <a href="partie_and_event.html">PARTIES &amp; EVENTS</a>
                 <a href="gallery.html">GALLERY</a>
-                <a href="pricing">PRICING</a>
+                <a href="#home-pricing">PRICING</a>
                 <a href="location.html">LOCATIONS</a>
             </nav>
 
@@ -50,13 +50,13 @@
     <section class="home-hero">
         <div class="hero-container">
             <div>
-                <h1 class="page-tittle">BOWLING <br>LEAGUE NIGHT</h1>
-                <a href="#" class="btn btn-orange">GET STARTED</a>
+                <h1 class="home-hero-title">BOWLING <br>LEAGUE NIGHT</h1>
+                <a href="#home-next" class="btn btn-orange">GET STARTED</a>
             </div>
 
             <div class="hero-bottom">
-                <p class="hero-slogan">STRIKE UP <br>EXCITEMENT TODAY</p>
-                <a href="#home-next" class="hero-scroll">SCROLL DOWN</a>
+                <p class="subsection-tittle hero-slogan">STRIKE UP <br>EXCITEMENT TODAY</p>
+                <a href="#home-next" class="eyebrow hero-scroll">SCROLL DOWN</a>
             </div>
         </div>
     </section>
@@ -98,6 +98,233 @@
     </section>
 
 
+
+    <!-- BOWLING BANNER -->
+
+    <div class="bowling-banner" aria-hidden="true">
+        <div class="bowling-banner-row">
+            <span class="bowling-banner-repeat">BOWLING</span>
+            <img class="bowling-banner-ball" src="images/illustration-blue-bowling.png" alt="" width="263" height="263" loading="lazy">
+            <span>BOWLING</span>
+            <img class="bowling-banner-ball bowling-banner-repeat" src="images/illustration-blue-bowling.png" alt="" width="263" height="263" loading="lazy">
+        </div>
+    </div>
+
+    <!-- PRICING -->
+
+    <section class="home-pricing" id="home-pricing" aria-labelledby="home-pricing-title">
+        <p class="eyebrow">PRICING OPTIONS FOR EVERY VISIT</p>
+        <h2 class="section-tittle" id="home-pricing-title">
+            DISCOVER A PLAN THAT FITS <span>YOUR FUN</span>
+        </h2>
+
+        <div class="pricing-options" role="group" aria-label="Plan type">
+            <button type="button" class="btn pricing-option pricing-option--current">Single Visit</button>
+            <button type="button" class="btn pricing-option">Annual Pass</button>
+        </div>
+
+        <div class="pricing-plans" role="group" aria-label="Single Visit plans">
+            <article class="pricing-card">
+                <h3 class="compact-tittle">Basic Play</h3>
+                <p class="pricing-rate">
+                    <span class="pricing-currency">$</span><span class="pricing-amount">18</span>
+                    <span class="pricing-period">/ each month</span>
+                </p>
+                <p class="supporting-text pricing-description">Enjoy open play at every game night</p>
+                <a href="mailto:info@elementra.com?subject=Basic%20Play%20plan" class="btn btn-card" aria-label="Get started with Basic Play">Get Started</a>
+            </article>
+
+            <article class="pricing-card pricing-card--featured">
+                <h3 class="compact-tittle">All Access</h3>
+                <p class="pricing-rate">
+                    <span class="pricing-currency">$</span><span class="pricing-amount">45</span>
+                    <span class="pricing-period">/ each month</span>
+                </p>
+                <p class="supporting-text pricing-description">Full events and fun for each member</p>
+                <a href="mailto:info@elementra.com?subject=All%20Access%20plan" class="btn btn-black" aria-label="Get started with All Access">Get Started</a>
+            </article>
+
+            <article class="pricing-card">
+                <h3 class="compact-tittle">Ultimate Play</h3>
+                <p class="pricing-rate">
+                    <span class="pricing-currency">$</span><span class="pricing-amount">60</span>
+                    <span class="pricing-period">/ each month</span>
+                </p>
+                <p class="supporting-text pricing-description">VIP access and perks for your group</p>
+                <a href="mailto:info@elementra.com?subject=Ultimate%20Play%20plan" class="btn btn-card" aria-label="Get started with Ultimate Play">Get Started</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- BOWLING PHOTOS -->
+
+    <div class="bowling-photo-strip">
+        <div class="bowling-photo-row">
+            <img class="bowling-photo-repeat bowling-photo-repeat--left" src="images/img-scrolling-gallery5.jpg" width="248" height="250" alt="" loading="lazy">
+            <img src="images/img-scrolling-gallery1.jpg" width="363" height="250" alt="Two guests with a green bowling ball" loading="lazy">
+            <img src="images/img-scrolling-gallery2.jpg" width="182" height="250" alt="A purple ball scattering bowling pins" loading="lazy">
+            <img src="images/img-scrolling-gallery3.jpg" width="278" height="250" alt="Two guests getting ready to bowl" loading="lazy">
+            <img src="images/img-scrolling-gallery4.jpg" width="248" height="250" alt="Colorful bowling balls on a return rack" loading="lazy">
+            <img src="images/img-scrolling-gallery5.jpg" width="248" height="250" alt="A pink bowling ball on a lit lane" loading="lazy">
+            <img class="bowling-photo-repeat bowling-photo-repeat--right" src="images/img-scrolling-gallery1.jpg" width="363" height="250" alt="" loading="lazy">
+        </div>
+    </div>
+
+    <!-- CREATE LASTING MEMORIES -->
+
+    <section class="home-memories" id="home-memories" aria-labelledby="home-memories-title">
+        <h2 id="home-memories-title" class="section-tittle home-memories-title">CREATE LASTING <span>MEMORIES</span></h2>
+
+        <div class="home-event-list">
+            <article class="home-event">
+                <p class="home-event-date">
+                    <span class="home-event-day">24</span>
+                    <span>July,<br>2026</span>
+                </p>
+                <div class="home-event-details">
+                    <h3 class="item-tittle">Where Fun Meets Elementra</h3>
+                    <div class="home-event-meta">
+                        <p><img src="images/icon-location.png" alt="">1234 Funway Drive, Austin</p>
+                        <p><img src="images/icon-time.png" alt="">Open daily: 10 a.m. – 1 a.m.</p>
+                    </div>
+                </div>
+                <a href="mailto:info@elementra.com?subject=Tickets%20for%20Where%20Fun%20Meets%20Elementra" class="btn btn-orange" aria-label="Ask about tickets for Where Fun Meets Elementra">Buy Tickets</a>
+            </article>
+
+            <article class="home-event">
+                <p class="home-event-date">
+                    <span class="home-event-day">02</span>
+                    <span>October,<br>2026</span>
+                </p>
+                <div class="home-event-details">
+                    <h3 class="item-tittle">A Place for Everyone</h3>
+                    <div class="home-event-meta">
+                        <p><img src="images/icon-location.png" alt="">Austin, Texas, USA</p>
+                        <p><img src="images/icon-time.png" alt="">Group play: 5–11 p.m.</p>
+                    </div>
+                </div>
+                <a href="mailto:info@elementra.com?subject=Tickets%20for%20A%20Place%20for%20Everyone" class="btn btn-orange" aria-label="Ask about tickets for A Place for Everyone">Buy Tickets</a>
+            </article>
+
+            <article class="home-event">
+                <p class="home-event-date">
+                    <span class="home-event-day">18</span>
+                    <span>23 January,<br>2027</span>
+                </p>
+                <div class="home-event-details">
+                    <h3 class="item-tittle">Fun With Purpose</h3>
+                    <div class="home-event-meta">
+                        <p><img src="images/icon-location.png" alt="">Downtown Austin, TX</p>
+                        <p><img src="images/icon-time.png" alt="">Events: 2 p.m. – 3 p.m.</p>
+                    </div>
+                </div>
+                <a href="mailto:info@elementra.com?subject=Tickets%20for%20Fun%20With%20Purpose" class="btn btn-orange" aria-label="Ask about tickets for Fun With Purpose">Buy Tickets</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- BOWLING DEALS & VENUE STATS -->
+
+    <section class="home-deals" aria-label="Bowling deals and venue stats">
+        <div class="home-deal-cards">
+            <article class="home-deal-card">
+                <img src="images/img-pizza.jpg" width="717" height="607" alt="A slice being lifted from a pizza" loading="lazy">
+                <div class="home-deal-content">
+                    <h2 class="subsection-tittle">BOWLING FUN</h2>
+                    <p class="compact-tittle">GATHER YOUR FRIENDS AND BOWL FOR LESS. STRIKE UP SAVINGS BEFORE SUNDAY!</p>
+                </div>
+            </article>
+
+            <article class="home-deal-card">
+                <img src="images/img-letsbowling.jpg" width="717" height="607" alt="A red bowling ball surrounded by pins" loading="lazy">
+                <div class="home-deal-content">
+                    <h2 class="subsection-tittle">LET’S BOWL</h2>
+                    <p class="compact-tittle">ROLL INTO ACTION WITH OUR BOWLING DEAL. MAKE MEMORIES THIS WEEK ONLY!</p>
+                </div>
+            </article>
+        </div>
+
+        <dl class="home-venue-stats">
+            <div>
+                <dt class="compact-tittle">EVENTS HOSTED</dt>
+                <dd>22</dd>
+            </div>
+            <div>
+                <dt class="compact-tittle">GUESTS WELCOMED</dt>
+                <dd>53</dd>
+            </div>
+            <div>
+                <dt class="compact-tittle">YEARS OF SMILES</dt>
+                <dd>9</dd>
+            </div>
+            <div>
+                <dt class="compact-tittle">GAMES COMPLETED</dt>
+                <dd>88</dd>
+            </div>
+        </dl>
+    </section>
+
+    <!-- ABOUT ELEMENTRA CENTER -->
+
+    <section class="home-about" id="home-about" aria-labelledby="home-about-title">
+        <div class="home-about-container">
+            <div class="home-about-heading">
+                <p class="eyebrow">ABOUT ELEMENTRA CENTER</p>
+                <h2 class="section-tittle" id="home-about-title">CREATING FUN SPACES <span>FOR ALL GUESTS</span></h2>
+            </div>
+
+            <div class="home-about-photos">
+                <img src="images/img-party.jpg" width="760" height="834" alt="Friends celebrating at a bowling party" loading="lazy">
+                <img src="images/img-fastfood.jpg" width="760" height="834" alt="A burger, fries and snacks on a platter" loading="lazy">
+                <img src="images/img-throwbowling.jpg" width="760" height="834" alt="A young bowler rolling a ball while friends watch" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- LASTING IMPRESSIONS -->
+
+    <section class="home-testimonial" aria-labelledby="home-testimonial-title">
+        <h2 class="section-tittle" id="home-testimonial-title">LASTING IMPRESSIONS</h2>
+
+        <figure>
+            <blockquote class="compact-tittle">
+                OUR FAMILY HAD A BLAST AT ELEMENTRA! STAFF ENSURED EVERY STEP WAS SMOOTH,
+                AND THE VENUE FELT WARM AND FUN. WE’RE ALREADY PLANNING OUR NEXT VISIT.
+            </blockquote>
+
+            <figcaption>
+                <img src="images/Megan.jpg" width="130" height="130" alt="" loading="lazy">
+                <p class="compact-tittle">MEGAN FLORES</p>
+                <p>Austin, TX</p>
+            </figcaption>
+        </figure>
+
+        <div class="home-testimonial-dots" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+
+    <section class="home-instagram" id="home-instagram" aria-labelledby="home-instagram-title">
+        <div class="home-instagram-content">
+            <div class="home-instagram-card">
+                <img src="images/icon-black-Instagram.png" width="18" height="18" alt="Instagram">
+                <h2 class="section-tittle" id="home-instagram-title">STEP UP YOUR FUN WITH <span>ELEMENTRA TODAY!</span></h2>
+                <span class="home-instagram-handle">@elementracenter</span>
+                <span class="eyebrow home-instagram-note">SEE MORE EXCITEMENT AT OUR INSTAGRAM PAGE</span>
+            </div>
+
+            <div class="home-instagram-photos">
+                <img src="images/women_hold_bowling.jpg" width="760" height="747" alt="A woman holding a red bowling ball" loading="lazy">
+                <img src="images/img-silverbowling.jpg" width="427" height="415" alt="A dark bowling ball striking pins" loading="lazy">
+                <img src="images/img-spaghetti.jpg" width="427" height="415" alt="A plate of spaghetti at the bowling center" loading="lazy">
+                <img src="images/staff_pic.jpg" width="760" height="710" alt="Three staff members in matching bowling shirts" loading="lazy">
+            </div>
+        </div>
+    </section>
 
     <!-- FOOTER-->
 

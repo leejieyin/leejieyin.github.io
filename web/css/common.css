@@ -113,8 +113,8 @@
 .subsection-tittle,
 .item-tittle,
 .compact-tittle,
-.eyebrow 
-{
+.eyebrow,
+.home-hero-title {
 font-family: var(--font-heading);
 font-weight: 400;
 }
