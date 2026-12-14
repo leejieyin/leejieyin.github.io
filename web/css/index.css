@@ -2,7 +2,7 @@ body {
     background-color: var(--bg-main-light);
 }
 
-/* === HOME HERO === */
+/* HOME HERO */
 
 .home-hero {
     background-color: var(--bg-section-dark);
@@ -43,87 +43,37 @@ body {
 }
 
 .hero-scroll {
-    font-size: 14px;
     text-decoration: none;
 }
 
-@media screen and (min-width: 1561px) {
-    .home-hero-title {
-        font-size: max(104px, 5.4vw);
-    }
-
-    .home-hero {
-        background-position: center 60%;
-    }
-
-    .hero-container {
-        min-height: 1270px;
-        aspect-ratio: auto;
-    }
-}
-
-@media screen and (max-width: 767px) {
-    .hero-container {
-        min-height: 600px;
-        aspect-ratio: 767 / 1270;
-        padding: 42vw 20px 5vw;
-    }
-
-    .home-hero-title {
-        margin-bottom: 20px;
-        font-size: 7.3vw;
-        line-height: 1.0714;
-    }
-
-    .home-hero br {
-        display: none;
-    }
-
-    .home-hero .btn-orange {
-        min-width: 140px;
-        min-height: 45px;
-    }
-
-    .hero-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px;
-    }
-
-    .hero-slogan {
-        font-size: 4.04vw;
-    }
-
-    .hero-scroll {
-        font-size: 13px;
-    }
-}
-
-/* === BOWLING EXPERIENCES === */
+/* BOWLING EXPERIENCES */
 
 .bowling-experiences {
-    background-color: #f5c8f6;
-    background-image: radial-gradient(ellipse at center, #f9e7fb, transparent 75%),
-        linear-gradient(110deg, #f5c2f4, #f7d0f7);
-    padding: clamp(60px, 6.1vw, 96px) 0;
+    background: #f5c8f6 url("../images/img-bgpink.jpg") center / cover no-repeat;
+    padding: 90px 0;
     text-align: center;
 }
 
 .bowling-experiences-container {
-    width: min(77%, 1440px);
-    margin-inline: auto;
+    width: 77%;
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 .bowling-experiences .section-tittle {
     margin: 24px 0 36px;
 }
 
-.bowling-experiences .section-tittle span {
+.bowling-experiences .section-tittle span,
+.home-pricing .section-tittle span,
+.home-memories-title span,
+.home-about-heading span,
+.home-instagram-card h2 span {
     display: block;
 }
 
 .bowling-experience-cards {
-    --card-gap: clamp(14px, 1.8vw, 28px);
+    --card-gap: 1.8vw;
     display: flex;
     flex-wrap: wrap;
     gap: var(--card-gap);
@@ -135,17 +85,18 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: clamp(24px, 2.6vw, 40px) clamp(12px, 1.5vw, 24px) 24px;
+    padding: 32px 20px 24px;
     background-color: var(--bg-card-main);
 }
 
 .bowling-experience-card .supporting-text {
-    margin: 4px 0 22px;
+    margin: 4px 0 18px;
 }
 
 .bowling-experience-card img {
     display: block;
-    width: min(100%, 242px);
+    width: 100%;
+    max-width: 242px;
     height: auto;
     aspect-ratio: 3 / 4;
     object-fit: cover;
@@ -159,10 +110,8 @@ body {
     color: var(--text-main-title);
 }
 
-.bowling-experience-card .btn:hover,
-.bowling-experience-card .btn:focus-visible {
+.bowling-experience-card .btn:hover {
     text-decoration: underline;
-    text-underline-offset: 0.2em;
 }
 
 .bowling-experiences-more {
@@ -171,58 +120,25 @@ body {
     margin-top: 46px;
 }
 
-@media screen and (max-width: 1280px) {
-    .bowling-experiences-more {
-        margin-top: 28px;
-    }
-}
-
-@media screen and (max-width: 767px) {
-    .bowling-experiences .section-tittle {
-        margin: 12px 0 28px;
-    }
-
-    .bowling-experiences .section-tittle span {
-        display: inline;
-    }
-
-    .bowling-experience-card {
-        flex-basis: 100%;
-        padding-inline: 24px;
-    }
-
-    .bowling-experience-card .supporting-text {
-        margin-bottom: 14px;
-    }
-
-    .bowling-experience-card img {
-        width: 100%;
-    }
-
-    .bowling-experiences-more {
-        min-height: 46px;
-    }
-}
-
-/* === BOWLING BANNER === */
+/* BOWLING BANNER */
 
 .bowling-banner {
     overflow: hidden;
-    padding-block: clamp(35px, 5vw, 78px);
+    padding: 5vw 0;
     color: var(--text-runningbar-dark);
     font-family: var(--font-heading);
-    font-size: clamp(100px, 17vw, 270px);
+    font-size: 17vw;
     line-height: 1;
     letter-spacing: -0.035em;
 }
 
 .bowling-banner-row {
+    position: relative;
+    left: -8vw;
     display: flex;
     align-items: center;
-    gap: clamp(24px, 4.7vw, 74px);
-    width: max-content;
-    margin-left: 50%;
-    transform: translateX(-55.5%);
+    justify-content: center;
+    gap: 4.7vw;
 }
 
 .bowling-banner-ball {
@@ -231,11 +147,11 @@ body {
     height: auto;
 }
 
-/* === HOME PRICING === */
+/* HOME PRICING */
 
 .home-pricing {
     position: relative;
-    padding: clamp(34px, 3.5vw, 54px) 20px clamp(60px, 7vw, 106px);
+    padding: 46px 20px 80px;
     text-align: center;
 }
 
@@ -243,23 +159,19 @@ body {
 .home-memories::before {
     content: "";
     position: absolute;
-    width: min(20.65vw, 322px);
+    width: 21%;
+    max-width: 322px;
     aspect-ratio: 322 / 317;
     background: url("../images/illustration-bowling.png") center / contain no-repeat;
-    pointer-events: none;
 }
 
 .home-pricing::before {
-    top: clamp(52px, 5vw, 78px);
+    top: 78px;
     left: 0;
 }
 
 .home-pricing .section-tittle {
     margin: 20px 0;
-}
-
-.home-pricing .section-tittle span {
-    display: block;
 }
 
 .pricing-options {
@@ -270,7 +182,7 @@ body {
 }
 
 .pricing-option {
-    --btn-padding: 9px clamp(12px, 2vw, 30px);
+    --btn-padding: 9px 24px;
     background-color: transparent;
     color: var(--text-address-title);
     font-size: 14px;
@@ -284,18 +196,14 @@ body {
     color: var(--text-main-title);
 }
 
-.pricing-option:focus-visible {
-    outline: 2px solid var(--text-main-title);
-    outline-offset: -2px;
-}
-
 .pricing-plans {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 14px;
-    width: min(calc(100% - 40px), 842px);
-    margin: clamp(32px, 3.6vw, 56px) auto 0;
+    width: calc(100% - 40px);
+    max-width: 842px;
+    margin: 48px auto 0;
 }
 
 .pricing-card {
@@ -339,16 +247,10 @@ body {
     line-height: 1;
 }
 
-.pricing-currency,
-.pricing-amount {
-    font-family: var(--font-heading);
-}
-
 .pricing-currency {
     align-self: flex-start;
     margin: 8px 3px 0 0;
     color: var(--text-pricing-tab);
-    font-size: 24px;
 }
 
 .pricing-card--featured .pricing-currency {
@@ -356,7 +258,7 @@ body {
 }
 
 .pricing-amount {
-    font-size: clamp(48px, 5vw, 76px);
+    line-height: 1;
     letter-spacing: -0.04em;
 }
 
@@ -376,118 +278,53 @@ body {
     min-height: 44px;
 }
 
-@media screen and (max-width: 1280px) {
-    .home-pricing::before {
-        display: none;
-    }
-
-    .pricing-card {
-        padding-inline: 16px;
-    }
-}
-
-@media screen and (max-width: 767px) {
-    .bowling-banner {
-        font-size: clamp(46px, 14vw, 100px);
-    }
-
-    .bowling-banner-row {
-        justify-content: center;
-        gap: 0.24em;
-        width: 100%;
-        margin-left: 0;
-        transform: none;
-    }
-
-    .bowling-banner-repeat {
-        display: none;
-    }
-
-    .home-pricing .section-tittle span {
-        display: inline;
-    }
-
-    .pricing-plans {
-        width: min(100%, 460px);
-    }
-
-    .pricing-card {
-        flex-basis: 100%;
-        min-height: 0;
-        padding: 24px;
-    }
-
-    .pricing-card:first-child,
-    .pricing-card:last-child {
-        transform: none;
-    }
-}
-
-/* === BOWLING PHOTOS === */
+/* BOWLING PHOTOS */
 
 .bowling-photo-strip {
     overflow: hidden;
 }
 
 .bowling-photo-row {
-    --photo-gap: clamp(4px, 1.15vw, 30px);
-    position: relative;
-    left: 50%;
     display: flex;
-    gap: var(--photo-gap);
-    width: max-content;
-    transform: translateX(-50%);
+    justify-content: center;
+    gap: 1.15vw;
 }
 
 .bowling-photo-row img {
     display: block;
     flex: 0 0 auto;
     width: auto;
-    height: clamp(44px, 16.03vw, 430px);
+    height: 16vw;
+    max-height: 430px;
 }
 
-.bowling-photo-repeat {
-    position: absolute;
-    top: 0;
+.bowling-photo-row .bowling-photo-repeat {
+    width: 12vw;
+    object-fit: cover;
 }
 
-.bowling-photo-repeat--left {
-    right: calc(100% + var(--photo-gap));
-}
-
-.bowling-photo-repeat--right {
-    left: calc(100% + var(--photo-gap));
-}
-
-/* === CREATE LASTING MEMORIES === */
+/* CREATE LASTING MEMORIES */
 
 .home-memories {
-    --memories-top-spacing: clamp(72px, 11.6vw, 182px);
     position: relative;
-    padding: var(--memories-top-spacing) 0 clamp(56px, 6.4vw, 100px);
+    padding: 11.6vw 0 72px;
 }
 
 .home-memories::before {
-    top: var(--memories-top-spacing);
+    top: 11.6vw;
     right: 0;
     transform: scaleX(-1);
 }
 
 .home-memories-title {
-    margin: 0 20px clamp(40px, 6.6vw, 104px);
+    margin: 0 20px 6.6vw;
     color: var(--text-memories-title);
-    font-size: clamp(42px, 6.67vw, 104px);
+    font-size: 104px;
     line-height: 1;
     text-align: center;
 }
 
-.home-memories-title span {
-    display: block;
-}
-
 .home-event-list {
-    width: min(77%, 1200px);
-    margin-inline: auto;
     border-top: 2px solid var(--text-main-title);
 }
 
@@ -496,7 +333,7 @@ body {
     flex-wrap: wrap;
     align-items: center;
     gap: 24px;
-    min-height: clamp(120px, 10.77vw, 168px);
+    min-height: 11vw;
     padding: 24px 0;
     border-bottom: 1px solid var(--btn-card);
 }
@@ -506,14 +343,14 @@ body {
     flex: 0 0 26.5%;
     align-items: center;
     gap: 10px;
-    font-size: clamp(15px, 1.2vw, 19px);
+    font-size: 17px;
     line-height: 1.3;
 }
 
 .home-event-day {
     color: var(--text-main-title);
     font-family: var(--font-heading);
-    font-size: clamp(42px, 3.65vw, 57px);
+    font-size: 57px;
     line-height: 1;
 }
 
@@ -530,7 +367,7 @@ body {
 .home-event-meta {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px clamp(12px, 1.6vw, 25px);
+    gap: 6px 24px;
 }
 
 .home-event-meta p {
@@ -560,55 +397,31 @@ body {
     min-height: 54px;
 }
 
-@media screen and (max-width: 1280px) {
-    .home-memories::before {
-        width: min(17vw, 210px);
-    }
-}
-
-@media screen and (max-width: 767px) {
-    .home-memories::before {
-        display: none;
-    }
-
-    .home-event {
-        gap: 14px;
-        align-items: flex-start;
-    }
-
-    .home-event-date {
-        flex-basis: 100px;
-        gap: 6px;
-    }
-
-    .home-event-meta {
-        flex-direction: column;
-    }
-
-    .home-event .btn-orange {
-        margin-left: auto;
-        min-height: 44px;
-        min-width: 125px;
-    }
-}
-
-@media screen and (max-width: 540px) {
-    .home-event-details {
-        flex-basis: calc(100% - 114px);
-    }
-}
-
-/* === BOWLING DEALS & VENUE STATS === */
+/* BOWLING DEALS & VENUE STATS */
 
 .home-deals {
-    padding-bottom: clamp(64px, 6.9vw, 108px);
+    padding-bottom: 72px;
+}
+
+.home-event-list,
+.home-venue-stats,
+.home-about-container {
+    width: 77%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.home-deal-cards,
+.home-instagram-content {
+    width: calc(100% - 108px);
+    max-width: 1452px;
+    margin: 0 auto;
 }
 
 .home-deal-cards {
     display: flex;
     gap: 18px;
-    width: min(calc(100% - 108px), 1452px);
-    margin-inline: auto;
 }
 
 .home-deal-card {
@@ -623,23 +436,19 @@ body {
     height: auto;
 }
 
-.home-deal-card::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(180deg, #08061348, #08061314 30%, #08061314 65%, #080613b3);
-}
-
 .home-deal-content {
     position: absolute;
-    inset: 0;
-    z-index: 1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
     display: flex;
+    background-color: rgba(8, 6, 19, 0.3);
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
     gap: 12px;
-    padding: clamp(20px, 2.6vw, 42px) 20px 18px;
+    padding: 2.6vw 20px 18px;
     text-align: center;
 }
 
@@ -655,8 +464,7 @@ body {
 .home-venue-stats {
     display: flex;
     flex-wrap: wrap;
-    width: min(77%, 1200px);
-    margin: clamp(45px, 5.8vw, 90px) auto 0;
+    margin-top: 5.8vw;
     text-align: center;
 }
 
@@ -667,52 +475,22 @@ body {
     gap: 6px;
 }
 
-.home-venue-stats dd {
-    order: -1;
-    color: var(--text-main-title);
-    font-family: var(--font-heading);
-    font-size: clamp(58px, 7.7vw, 120px);
+.home-venue-number {
+    font-size: 120px;
     line-height: 1;
 }
 
-@media screen and (max-width: 767px) {
-    .home-deal-cards {
-        flex-direction: column;
-        gap: 16px;
-    }
-
-    .home-deal-content {
-        padding-inline: 15px;
-    }
-
-    .home-venue-stats {
-        row-gap: 30px;
-    }
-
-    .home-venue-stats > div {
-        flex: 0 0 50%;
-    }
-}
-
-/* === ABOUT ELEMENTRA CENTER === */
+/* ABOUT ELEMENTRA CENTER */
 
 .home-about {
-    padding: clamp(58px, 6vw, 94px) 0;
-    background-color: #ff531f;
-    background-image:
-        radial-gradient(ellipse at 44% 35%, #ff7930, transparent 63%),
-        linear-gradient(115deg, #ff361a, #ff6b2d);
-}
-
-.home-about-container {
-    width: min(77%, 1200px);
-    margin-inline: auto;
+    padding: 90px 0;
+    background-color: var(--bg-runningbar-orange);
 }
 
 .home-about-heading {
     display: flex;
-    gap: clamp(20px, 1.8vw, 28px);
-    margin-bottom: clamp(30px, 3.4vw, 54px);
+    gap: 28px;
+    margin-bottom: 3.4vw;
 }
 
 .home-about-heading > * {
@@ -720,15 +498,10 @@ body {
     color: var(--text-section-title);
 }
 
-.home-about-heading span {
-    display: block;
-}
-
 .home-about-photos {
-    --photo-step: clamp(20px, 3.6vw, 56px);
     display: flex;
     align-items: flex-start;
-    gap: clamp(14px, 1.8vw, 28px);
+    gap: 1.8vw;
 }
 
 .home-about-photos img {
@@ -742,32 +515,32 @@ body {
 }
 
 .home-about-photos img:nth-child(2) {
-    margin-top: var(--photo-step);
+    margin-top: 3.6vw;
 }
 
 .home-about-photos img:nth-child(3) {
-    margin-top: calc(2 * var(--photo-step));
+    margin-top: 7.2vw;
 }
 
-/* === LASTING IMPRESSIONS === */
+/* LASTING IMPRESSIONS */
 
 .home-testimonial {
-    padding: clamp(54px, 6vw, 94px) 20px;
+    padding: 90px 20px;
     text-align: center;
 }
 
 .home-testimonial h2 {
-    margin-bottom: clamp(18px, 1.9vw, 30px);
+    margin-bottom: 24px;
 }
 
 .home-testimonial blockquote {
     max-width: 750px;
-    margin: 0 auto clamp(30px, 2.7vw, 42px);
+    margin: 0 auto 36px;
 }
 
 .home-testimonial figcaption img {
     display: block;
-    width: clamp(58px, 4.1vw, 64px);
+    width: 64px;
     height: auto;
     margin: 0 auto 15px;
     border-radius: 50%;
@@ -780,8 +553,8 @@ body {
 .home-testimonial-dots {
     display: flex;
     justify-content: center;
-    gap: clamp(12px, 1.3vw, 20px);
-    margin-top: clamp(24px, 3.3vw, 52px);
+    gap: 18px;
+    margin-top: 40px;
 }
 
 .home-testimonial-dots span {
@@ -795,59 +568,18 @@ body {
     background-color: var(--btn-bg-orange);
 }
 
-@media screen and (max-width: 767px) {
-    .home-about {
-        padding-block: clamp(32px, 8.35vw, 64px);
-    }
-
-    .home-about-heading {
-        flex-direction: column;
-        gap: clamp(6px, 1.6vw, 12px);
-        margin-bottom: clamp(16px, 4vw, 32px);
-    }
-
-    .home-about-heading .section-tittle {
-        font-size: clamp(18px, 6vw, 36px);
-    }
-
-    .home-about-heading span {
-        display: inline;
-    }
-
-    .home-about-photos {
-        --photo-gap: clamp(10px, 2.55vw, 20px);
-        flex-wrap: wrap;
-        gap: var(--photo-gap);
-    }
-
-    .home-about-photos img {
-        flex: none;
-        width: calc((100% - var(--photo-gap)) / 2);
-    }
-
-    .home-about-photos img:nth-child(2),
-    .home-about-photos img:nth-child(3) {
-        margin-top: 0;
-    }
-
-    .home-about-photos img:last-child {
-        width: 100%;
-    }
-}
-
-/* === INSTAGRAM === */
+/* INSTAGRAM */
 
 .home-instagram {
-    padding-top: clamp(64px, 5.8vw, 90px);
+    --instagram-spacing: 90px;
+    padding-top: var(--instagram-spacing);
     background-color: var(--bg-footer);
 }
 
 .home-instagram-content {
     display: flex;
     gap: 18px;
-    width: min(calc(100% - 108px), 1452px);
-    margin-inline: auto;
-    padding-bottom: clamp(64px, 5.8vw, 90px);
+    padding-bottom: var(--instagram-spacing);
     border-bottom: 1px solid var(--text-main-title);
 }
 
@@ -871,23 +603,15 @@ body {
     text-align: center;
 }
 
-.home-instagram-card h2 {
-    font-size: clamp(22px, 3.65vw, 57px);
-}
-
-.home-instagram-card h2 span {
-    display: block;
-}
-
 .home-instagram-handle {
     font-family: var(--font-base);
-    font-size: clamp(13px, 1vw, 16px);
+    font-size: 15px;
 }
 
 .home-instagram-note {
     position: absolute;
-    bottom: clamp(16px, 2.2vw, 34px);
-    font-size: clamp(12px, 0.95vw, 15px);
+    bottom: 2.2vw;
+    font-size: 13px;
 }
 
 .home-instagram-photos {
@@ -906,50 +630,47 @@ body {
     object-fit: cover;
 }
 
-@media screen and (max-width: 767px) {
-    .home-instagram-content {
-        --instagram-gap: clamp(10px, 2.55vw, 20px);
-        flex-direction: column;
-        gap: var(--instagram-gap);
+/* SHARED HOMEPAGE RESPONSIVE SIZES */
+
+@media screen and (min-width: 1561px) {
+    .home-hero {
+        background-position: center 60%;
     }
 
-    .home-instagram-card,
-    .home-instagram-photos {
-        width: 100%;
-    }
-
-    .home-instagram-card {
-        min-height: clamp(180px, 33.2vw, 255px);
+    .hero-container {
+        min-height: 1270px;
         aspect-ratio: auto;
     }
 
-    .home-instagram-card h2 {
-        font-size: clamp(18px, 5vw, 36px);
+    .bowling-banner {
+        padding: 78px 0;
+        font-size: 270px;
     }
 
-    .home-instagram-card h2 span {
-        display: inline;
+    .bowling-banner-row {
+        gap: 74px;
     }
 
-    .home-instagram-note {
-        position: static;
-        margin-top: 10px;
-        line-height: 1.2;
-    }
-
-    .home-instagram-photos {
-        justify-content: flex-start;
-        gap: var(--instagram-gap);
-    }
-
-    .home-instagram-photos img {
-        width: calc((100% - var(--instagram-gap)) / 2);
-    }
 }
 
-/* === SHARED HOMEPAGE RESPONSIVE SIZES === */
-
 @media screen and (max-width: 1280px) {
+    .bowling-experiences-more {
+        margin-top: 28px;
+    }
+
+    .home-pricing::before {
+        display: none;
+    }
+
+    .pricing-card {
+        padding: 32px 16px 24px;
+    }
+
+    .home-memories::before {
+        width: 17%;
+        max-width: 210px;
+    }
+
     body {
         --home-content-gutter: 40px;
     }
@@ -962,11 +683,224 @@ body {
     .home-instagram-content {
         width: calc(100% - 2 * var(--home-content-gutter));
     }
+
+    .bowling-experiences,
+    .home-about,
+    .home-testimonial {
+        padding: 60px 20px;
+    }
+
+    .home-memories-title {
+        font-size: 6.67vw;
+    }
+
+    .home-event-day {
+        font-size: 42px;
+    }
+
+    .home-venue-number {
+        font-size: 7.7vw;
+    }
+
+    .home-instagram {
+        --instagram-spacing: 64px;
+    }
+
+    .home-instagram-card h2 {
+        font-size: 3.65vw;
+    }
 }
 
 @media screen and (max-width: 767px) {
+    .hero-container {
+        min-height: 600px;
+        aspect-ratio: 767 / 1270;
+        padding: 42vw 20px 5vw;
+    }
+
+    .home-hero-title {
+        margin-bottom: 20px;
+        font-size: 7.3vw;
+        line-height: 1.0714;
+    }
+
+    .home-hero br {
+        display: none;
+    }
+
+    .home-hero .btn-orange {
+        min-width: 140px;
+        min-height: 45px;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .hero-slogan {
+        font-size: 4.04vw;
+    }
+
+    .bowling-experiences .section-tittle {
+        margin: 12px 0 28px;
+    }
+
+    .bowling-experience-card {
+        flex-basis: 100%;
+    }
+
+    .bowling-experience-card img {
+        max-width: none;
+    }
+
+    .bowling-experiences-more {
+        min-height: 46px;
+    }
+
+    .bowling-banner {
+        font-size: 14vw;
+        padding: 35px 0;
+    }
+
+    .bowling-banner-row {
+        left: 0;
+        gap: 0.24em;
+    }
+
+    .bowling-banner-repeat {
+        display: none;
+    }
+
+    .pricing-plans {
+        width: 100%;
+        max-width: 460px;
+    }
+
+    .pricing-card {
+        flex-basis: 100%;
+        min-height: 0;
+        padding: 24px;
+    }
+
+    .pricing-card:first-child,
+    .pricing-card:last-child {
+        transform: none;
+    }
+
+    .home-memories::before {
+        display: none;
+    }
+
+    .home-event {
+        gap: 14px;
+        align-items: flex-start;
+    }
+
+    .home-event-date {
+        flex-basis: 100px;
+        gap: 6px;
+    }
+
+    .home-event-meta {
+        flex-direction: column;
+    }
+
+    .home-event .btn-orange {
+        margin-left: auto;
+        min-height: 44px;
+        min-width: 125px;
+    }
+
+    .home-deal-cards {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .home-deal-content {
+        padding: 18px 15px;
+    }
+
+    .home-venue-stats {
+        row-gap: 30px;
+    }
+
+    .home-venue-stats > div {
+        flex: 0 0 50%;
+    }
+
+    .home-about {
+        padding: 8vw 0;
+    }
+
+    .home-about-heading {
+        flex-direction: column;
+        gap: 1.6vw;
+        margin-bottom: 4vw;
+    }
+
+    .home-about-heading .section-tittle {
+        font-size: 5.6vw;
+    }
+
+    .home-about-photos {
+        flex-wrap: wrap;
+        gap: var(--home-photo-gap);
+    }
+
+    .home-about-photos img {
+        flex: none;
+    }
+
+    .home-about-photos img:nth-child(2),
+    .home-about-photos img:nth-child(3) {
+        margin-top: 0;
+    }
+
+    .home-about-photos img:last-child {
+        width: 100%;
+    }
+
+    .home-instagram-content {
+        flex-direction: column;
+        gap: var(--home-photo-gap);
+    }
+
+    .home-instagram-card,
+    .home-instagram-photos {
+        width: 100%;
+    }
+
+    .home-instagram-card {
+        min-height: 33.2vw;
+        aspect-ratio: auto;
+        padding: 30px 20px;
+    }
+
+    .home-instagram-card h2 {
+        font-size: 5vw;
+    }
+
+    .home-instagram-note {
+        position: static;
+        margin-top: 10px;
+        line-height: 1.2;
+    }
+
+    .home-instagram-photos {
+        justify-content: flex-start;
+        gap: var(--home-photo-gap);
+    }
+
+    .home-instagram-photos img,
+    .home-about-photos img {
+        width: calc((100% - var(--home-photo-gap)) / 2);
+    }
+
     body {
         --home-content-gutter: 20px;
+        --home-photo-gap: 2.55vw;
     }
 
     .home-hero .btn,
@@ -975,5 +909,32 @@ body {
     .home-event .btn {
         font-size: 15px;
         line-height: 1.2;
+    }
+
+    .bowling-experiences .section-tittle span,
+    .home-pricing .section-tittle span,
+    .home-about-heading span,
+    .home-instagram-card h2 span {
+        display: inline;
+    }
+
+    .home-memories-title {
+        font-size: 42px;
+    }
+
+    .home-venue-number {
+        font-size: 58px;
+    }
+
+    .home-testimonial-dots {
+        gap: 12px;
+        margin-top: 24px;
+    }
+
+}
+
+@media screen and (max-width: 540px) {
+    .home-event-details {
+        flex-basis: calc(100% - 114px);
     }
 }
