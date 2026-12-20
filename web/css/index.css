@@ -171,28 +171,6 @@ body {
     margin: 20px 0;
 }
 
-.pricing-options {
-    display: inline-flex;
-    max-width: 100%;
-    padding: 4px;
-    background-color: var(--bg-card-main);
-}
-
-.pricing-option {
-    --btn-padding: 9px 24px;
-    background-color: transparent;
-    color: var(--text-address-title);
-    font-size: 14px;
-    line-height: 1;
-    letter-spacing: normal;
-    transition: none;
-}
-
-.pricing-option--current {
-    background-color: var(--btn-pricing);
-    color: var(--text-main-title);
-}
-
 .pricing-plans {
     display: flex;
     flex-wrap: wrap;
@@ -518,33 +496,28 @@ body {
 
 .home-instagram {
     --instagram-spacing: 90px;
+    --instagram-column-gap: 64px;
     padding-top: var(--instagram-spacing);
     background-color: var(--bg-footer);
 }
 
 .home-instagram-content {
     display: flex;
-    gap: 18px;
-    padding-bottom: var(--instagram-spacing);
+    gap: var(--instagram-column-gap);
+    padding: 0 45px var(--instagram-spacing);
     border-bottom: 1px solid var(--text-main-title);
-}
-
-.home-instagram-card,
-.home-instagram-photos {
-    width: calc((100% - 18px) / 2);
-    min-width: 0;
 }
 
 .home-instagram-card {
     position: relative;
+    width: 53%;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: 12px;
-    aspect-ratio: 717 / 513;
     padding: 24px 20px;
-    background: #f5c8f6 url("../images/img-bgpink.jpg") center / cover no-repeat;
+    background: #f5c8f6 url("../images/img-bgpink.jpg") center / 100% 100% no-repeat;
     color: var(--text-main-title);
     text-align: center;
 }
@@ -556,21 +529,21 @@ body {
 
 .home-instagram-note {
     position: absolute;
-    bottom: 2.2vw;
+    bottom: 32px;
     font-size: 13px;
 }
 
 .home-instagram-photos {
     display: flex;
+    flex: 1;
     flex-wrap: wrap;
-    justify-content: space-around;
     align-content: center;
-    row-gap: 12px;
+    gap: 12px var(--instagram-column-gap);
 }
 
 .home-instagram-photos img {
     display: block;
-    width: 36%;
+    width: calc((100% - var(--instagram-column-gap)) / 2);
     height: auto;
     aspect-ratio: 427 / 415;
     object-fit: cover;
@@ -646,6 +619,12 @@ body {
 
     .home-instagram {
         --instagram-spacing: 64px;
+        --instagram-column-gap: 32px;
+    }
+
+    .home-instagram-content {
+        padding-left: 0;
+        padding-right: 0;
     }
 
     .home-instagram-card h2 {
@@ -768,19 +747,17 @@ body {
         padding: 8vw 0;
     }
 
-    .home-instagram-content {
-        flex-direction: column;
-        gap: var(--home-photo-gap);
+    .home-instagram {
+        --instagram-column-gap: var(--home-photo-gap);
     }
 
-    .home-instagram-card,
-    .home-instagram-photos {
-        width: 100%;
+    .home-instagram-content {
+        flex-direction: column;
     }
 
     .home-instagram-card {
+        width: 100%;
         min-height: 33.2vw;
-        aspect-ratio: auto;
         padding: 30px 20px;
     }
 
@@ -795,12 +772,8 @@ body {
     }
 
     .home-instagram-photos {
-        justify-content: flex-start;
-        gap: var(--home-photo-gap);
-    }
-
-    .home-instagram-photos img {
-        width: calc((100% - var(--home-photo-gap)) / 2);
+        flex: none;
+        gap: var(--instagram-column-gap);
     }
 
     body {

@@ -90,6 +90,29 @@
      color: var(--btn-text-white);
  }
 
+/* Pricing period buttons */
+.pricing-options {
+    display: inline-flex;
+    max-width: 100%;
+    padding: 4px;
+    background-color: var(--bg-card-main);
+}
+
+.pricing-option {
+    --btn-padding: 9px 24px;
+    background-color: transparent;
+    color: var(--text-address-title);
+    font-size: 14px;
+    line-height: 1;
+    letter-spacing: normal;
+    transition: none;
+}
+
+.pricing-option--current {
+    background-color: var(--btn-pricing);
+    color: var(--text-main-title);
+}
+
  /* Inbox / Email Input Button */
  .btn-inbox {
      background-color: var(--btn-inbox);

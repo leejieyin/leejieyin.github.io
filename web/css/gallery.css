@@ -84,7 +84,7 @@
 
 .gallery-moments {
     padding: 96px 0 108px;
-    background: var(--bg-pricing-card-center) url("../images/img-bgpink.jpg") center / cover no-repeat;
+    background: var(--bg-pricing-card-center) url("../images/img-bgpink.jpg") center / 100% 100% no-repeat;
     text-align: center;
 }
 

@@ -1,0 +1,88 @@
+body {
+    background-color: var(--bg-main-light);
+}
+
+.pricing-hero {
+    padding: 146px 20px 150px;
+    text-align: center;
+}
+
+.pricing-hero .page-tittle {
+    margin: 24px 0 10px;
+}
+
+.pricing-hero-plans {
+    display: flex;
+    gap: 30px;
+    width: 85%;
+    max-width: 1290px;
+    margin: 60px auto 0;
+}
+
+.pricing-hero-card {
+    flex: 1;
+    min-width: 0;
+    min-height: 270px;
+    display: flex;
+    flex-direction: column;
+    padding: 32px 30px 30px;
+    border: 1px solid var(--email-border);
+    background-color: var(--bg-pricing-card);
+    text-align: left;
+}
+
+.pricing-hero-rate {
+    margin: 14px 0;
+}
+
+.pricing-hero-currency,
+.pricing-hero-period {
+    color: var(--text-pricing-tab);
+}
+
+.pricing-hero-period {
+    font-size: 14px;
+}
+
+.pricing-hero-card .supporting-text {
+    margin-bottom: 24px;
+}
+
+.pricing-hero-card .btn {
+    --btn-padding: 10px 12px;
+    min-height: 50px;
+    margin-top: auto;
+    border: 1px solid var(--email-border);
+    font-size: 14px;
+}
+
+@media screen and (max-width: 1280px) {
+    .pricing-hero {
+        padding: 110px 40px;
+    }
+
+    .pricing-hero-plans {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .pricing-hero-card {
+        padding: 24px 20px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .pricing-hero {
+        padding: 60px 20px;
+    }
+
+    .pricing-hero-plans {
+        flex-direction: column;
+        max-width: 460px;
+        margin-top: 36px;
+    }
+
+    .pricing-hero-card {
+        min-height: 0;
+    }
+}
