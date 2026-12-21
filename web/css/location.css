@@ -1,0 +1,232 @@
+/* ==============================
+   SECTION 1 - LOCATIONS
+================================ */
+
+.locations {
+    background-color: var(--bg-main-light);
+    padding: 125px 40px;
+}
+
+.location-container {
+    max-width: 1290px;
+    margin: 0 auto;
+}
+
+
+/* Section Title */
+
+.locations .section-tittle {
+    margin-top: 25px;
+    margin-bottom: 53px;
+}
+
+
+/* Location Layout */
+
+.location-layout {
+    display: flex;
+    gap: 30px;
+    font-family: var(--font-heading);
+    font-size: 19px;
+    line-height: 24px;
+    color: var(--text-main-title);
+}
+
+
+/* Location Menu */
+
+.location-menu {
+    width: 300px;
+}
+
+.location-city {
+    padding: 18px 21px;
+    margin-bottom: 6px;
+    background-color: var(--bg-card-main);
+}
+
+.location-current {
+    background-color: var(--btn-bg-orange);
+    color: var(--btn-text-white);
+}
+
+
+/* Location Card */
+
+.location-card {
+    width: 960px;
+    padding: 40px;
+    background-color: var(--bg-card-main);
+}
+
+
+/* Location Information */
+
+.location-row {
+    display: flex;
+    gap: 17px;
+    margin-bottom: 34px;
+}
+
+.location-icon {
+    width: 50px;
+    height: 50px;
+    padding: 14px;
+    background-color: var(--bg-location-icon);
+}
+
+.location-info {
+    padding-top: 14px;
+}
+
+.location-label {
+    color: var(--text-address-title);
+    margin-bottom: 14px;
+}
+
+
+/* Location Image */
+
+.location-photo {
+    display: block;
+    width: 100%;
+    padding-top: 20px;
+}
+
+/* ==============================
+   SECTION 2 - NEWSLETTER
+================================ */
+
+.location-newsletter {
+    background-color: var(--bg-inbox-section);
+}
+
+
+/* Bowling Image */
+
+.location-banner {
+    display: block;
+    width: 100%;
+}
+
+
+/* Newsletter Layout */
+
+.location-newsletter-container {
+    max-width: 1290px;
+    margin: 0 auto;
+    padding: 90px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Newsletter Left */
+
+.location-newsletter-left {
+    width: 650px;
+}
+
+
+/* Newsletter Right */
+
+.location-newsletter-right {
+    width: 540px;
+}
+
+/* Email Input */
+
+.location-inbox {
+    position: relative;
+}
+
+.location-inbox .email-icon {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: 15px;
+    top: 19px;
+}
+
+.location-inbox .btn-orange {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+}
+
+/* Consent */
+
+.location-consent {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.location-consent input {
+    width: 20px;
+    height: 20px;
+}
+
+.location-consent a {
+    color: var(--text-consent-highlight);
+    text-decoration: none;
+}
+
+/* INSTAGRAM */
+
+.home-instagram {
+    --instagram-spacing: 90px;
+    --instagram-column-gap: 64px;
+    padding-top: var(--instagram-spacing);
+    background-color: var(--bg-footer);
+}
+
+.home-instagram-content {
+    display: flex;
+    gap: var(--instagram-column-gap);
+    padding: 0 45px var(--instagram-spacing);
+    border-bottom: 1px solid var(--text-main-title);
+}
+
+.home-instagram-card {
+    position: relative;
+    width: 53%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 24px 20px;
+    background: #f5c8f6 url("../images/img-bgpink.jpg") center / 100% 100% no-repeat;
+    color: var(--text-main-title);
+    text-align: center;
+}
+
+.home-instagram-handle {
+    font-family: var(--font-base);
+    font-size: 15px;
+}
+
+.home-instagram-note {
+    position: absolute;
+    bottom: 32px;
+    font-size: 13px;
+}
+
+.home-instagram-photos {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    align-content: center;
+    gap: 12px var(--instagram-column-gap);
+}
+
+.home-instagram-photos img {
+    display: block;
+    width: calc((100% - var(--instagram-column-gap)) / 2);
+    height: auto;
+    aspect-ratio: 427 / 415;
+    object-fit: cover;
+}
