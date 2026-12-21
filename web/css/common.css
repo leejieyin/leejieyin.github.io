@@ -878,7 +878,7 @@ p,
 
 .footer-social-links {
     display: flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     align-items: center;
     gap: 5px;
     margin-top: auto;
@@ -998,10 +998,11 @@ p,
         border-left: none;
     }
 
-    .footer-columns {
+   .footer-columns {
         display: flex;
         justify-content: space-between;
         gap: 24px;
+        padding-right: 8%;
     }
 
     .footer-column {
