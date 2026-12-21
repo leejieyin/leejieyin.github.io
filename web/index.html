@@ -501,6 +501,28 @@
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
 <script src="js/common.js"></script>
 
+<script>
+gsap.fromTo(
+  ".home-hero-title",
+  {y: 50, opacity: 0},
+  {y: 0, opacity: 1, duration: 1}
+);
+
+gsap.fromTo(
+  ".btn-orange",
+  {y: 50, opacity: 0},
+  {y: 0, opacity: 1, duration: 1, delay: 0.2}
+);
+
+gsap.fromTo(
+  ".hero-slogan, .hero-scroll",
+  {y: 50, opacity: 0},
+  {y: 0, opacity: 1, duration: 1, delay: 0.4}
+);
+
+
+</script>
+
 </body>
 
 </html>
