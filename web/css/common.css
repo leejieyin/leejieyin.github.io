@@ -404,6 +404,7 @@ p,
 }
 
 .header-logo {
+    opacity: 0;
     font-size: 34px;
     line-height: 1.2;
     letter-spacing: -0.02em;
