@@ -1,6 +1,4 @@
-/* ==============================
-   SECTION 1 - LOCATIONS
-================================ */
+/* SECTION - BRANCH */
 
 .locations {
     background-color: var(--bg-main-light);
@@ -12,14 +10,12 @@
     margin: 0 auto;
 }
 
-
 /* Section Title */
 
 .locations .section-tittle {
     margin-top: 25px;
     margin-bottom: 53px;
 }
-
 
 /* Location Layout */
 
@@ -31,7 +27,6 @@
     line-height: 24px;
     color: var(--text-main-title);
 }
-
 
 /* Location Menu */
 
@@ -50,7 +45,6 @@
     color: var(--btn-text-white);
 }
 
-
 /* Location Card */
 
 .location-card {
@@ -58,7 +52,6 @@
     padding: 40px;
     background-color: var(--bg-card-main);
 }
-
 
 /* Location Information */
 
@@ -84,7 +77,6 @@
     margin-bottom: 14px;
 }
 
-
 /* Location Image */
 
 .location-photo {
@@ -93,14 +85,11 @@
     padding-top: 20px;
 }
 
-/* ==============================
-   SECTION 2 - NEWSLETTER
-================================ */
+/* SECTION - MAILBOX*/
 
 .location-newsletter {
     background-color: var(--bg-inbox-section);
 }
-
 
 /* Bowling Image */
 
@@ -108,7 +97,6 @@
     display: block;
     width: 100%;
 }
-
 
 /* Newsletter Layout */
 
@@ -229,4 +217,116 @@
     height: auto;
     aspect-ratio: 427 / 415;
     object-fit: cover;
+}
+
+/* ========================================
+   TABLET RESPONSIVE 768px - 1280px
+======================================== */
+
+@media screen and (min-width: 768px) and (max-width: 1280px) {
+
+    /*SECTION - BRANCH */
+
+    .locations {
+        padding: 70px 45px 80px;
+    }
+
+
+    /* Section Title */
+
+    .locations .section-tittle {
+        margin-top: 15px;
+        margin-bottom: 20px;
+    }
+
+
+    /* Location Layout */
+
+    .location-layout {
+        gap: 3.5%;
+    }
+
+
+    /* Location Menu */
+
+    .location-menu {
+        width: 31.5%;
+    }
+
+    .location-city {
+        padding: 18px 30px;
+    }
+
+
+    /* Location Card */
+
+    .location-card {
+        width: 65%;
+        padding: 42px 24px 26px;
+    }
+
+
+    /* Location Information */
+
+    .location-row {
+        gap: 30px;
+        margin-bottom: 40px;
+    }
+
+    .location-icon {
+        width: 58px;
+        height: 58px;
+        padding: 16px;
+    }
+
+    .location-info {
+        padding-top: 18px;
+    }
+
+    .location-label {
+        margin-bottom: 12px;
+    }
+
+
+    /* Location Image */
+
+    .location-photo {
+        padding-top: 15px;
+    }
+
+
+    /* SECTION  - MAILBOX */
+
+    .location-newsletter-container {
+        padding: 80px 6.5%;
+        gap: 4%;
+    }
+
+    .location-newsletter-left {
+        width: 46%;
+    }
+
+    .location-newsletter-right {
+        width: 50%;
+    }
+
+
+    /* Email Consent */
+
+    .location-consent {
+        margin-top: 20px;
+    }
+
+    /* SECTION - INSTAGRAM */
+
+    .home-instagram {
+        --instagram-spacing: 64px;
+        --instagram-column-gap: 32px;
+    }
+
+    .home-instagram-content {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
 }
