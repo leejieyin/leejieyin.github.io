@@ -1,4 +1,3 @@
-
 /* Section 1: Parties & Events */
 .parties-events-section {
     padding: 160px 0 40px;
@@ -67,7 +66,6 @@
 
 .parties-events-caption h2 {
     color: var(--text-section-title);
-    margin: 0;
 }
 
 
@@ -104,9 +102,9 @@
 /* Event Feature */
 .event-feature {
     display: flex;
-    align-items: center;
+    align-items: stretch;
     justify-content: space-between;
-    gap: 180px;
+    gap: 80px;
     width: calc(100% - 220px);
     max-width: 1708px;
     margin: 0 auto;
@@ -130,11 +128,9 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-    min-height: 733px;
 }
 
-.event-feature-content > h2 {
-    margin: 0;
+.event-feature-content>h2 {
     color: var(--text-main-title);
 }
 
@@ -144,13 +140,12 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 18px;
-    margin-top: 120px;
+    margin-top: 65px;
 }
 
 .event-option {
     border: none;
     background: none;
-    padding: 0;
     cursor: pointer;
     color: var(--text-section-title-nohover);
 }
@@ -167,10 +162,6 @@
 .event-feature-description h3 {
     color: var(--text-main-title);
     margin: 0 0 8px;
-}
-
-.event-feature-description p {
-    margin: 0;
 }
 
 
@@ -191,7 +182,6 @@
     color: var(--text-runningbar-dark);
     font-size: 157px;
     white-space: nowrap;
-    margin: 0;
     text-align: center;
 }
 
@@ -246,7 +236,6 @@
 }
 
 .ticket-date h3 {
-    margin: 0;
     color: var(--text-main-title);
 }
 
@@ -440,19 +429,18 @@
     flex: 1;
 }
 
-.event-faq-intro > .eyebrow {
+.event-faq-intro>.eyebrow {
     display: block;
     margin-bottom: 25px;
 }
 
 .event-faq-intro h2 {
     color: var(--text-main-title);
-    margin: 0 0 25px; 
+    margin: 0 0 25px;
 }
 
 .event-faq-intro p {
     max-width: 500px;
-    margin: 0;
 }
 
 /* FAQ List */
@@ -480,7 +468,6 @@
     flex: 1;
     min-width: 0;
     color: var(--text-main-title);
-    margin: 0;
 }
 
 .event-faq-icon {
@@ -704,7 +691,7 @@
 
     /* Hide Desktop Line Break */
 
-    .event-feature-content > h2 br {
+    .event-feature-content>h2 br {
         display: none;
     }
 
@@ -716,7 +703,7 @@
 
     .events-running-bar h2 {
         font-size: 100px;
-        }
+    }
 
     /* FAQ Section */
 
@@ -831,7 +818,7 @@
         padding-left: 0;
     }
 
-    .event-feature-content > h2 br {
+    .event-feature-content>h2 br {
         display: none;
     }
 
@@ -1018,7 +1005,7 @@
 
     /* FAQ Introduction */
 
-    .event-faq-intro > .eyebrow {
+    .event-faq-intro>.eyebrow {
         margin-bottom: 15px;
     }
 
