@@ -159,7 +159,6 @@
     flex: 1;
 }
 
-
 /* Menu Item Name and Price */
 
 .food-menu-item-top {
@@ -171,13 +170,11 @@
 
 .food-menu-item-top h3 {
     color: var(--text-main-title);
-    margin: 0;
 }
 
 .food-menu-price {
     color: var(--text-menu-price);
 }
-
 
 /* Menu Description */
 
@@ -232,7 +229,6 @@
     line-height: 1.2;
     color: #FFFEFE;
     white-space: nowrap;
-    margin: 0;
 }
 
 
@@ -322,9 +318,7 @@
 /* Special Feature Card Heading */
 
 .eat-drink-feature-content h2 {
-    line-height: 1.1;
     color: #FFFEFE;
-    margin: 0;
 }
 
 
@@ -401,14 +395,6 @@
     margin: 0 0 6px;
 }
 
-
-/* Customer Location */
-
-.testimonial-location {
-    margin: 0;
-}
-
-
 /* Testimonial Pagination */
 
 .testimonial-dots {
@@ -446,8 +432,6 @@
     display: block;
     object-fit: cover;
 }
-
-
 
 /* ========================================
    TABLET RESPONSIVE
