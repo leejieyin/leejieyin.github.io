@@ -1,4 +1,3 @@
-
 /* SECTION 1: EAT AND DRINK */
 
 .eat-drink-section {
@@ -76,7 +75,6 @@
 
 .menu-item-top h3 {
     color: var(--text-main-title);
-    margin: 0;
 }
 
 
@@ -104,17 +102,7 @@
 }
 
 
-/* Special Food Menu Heading */
-
-.food-menu-heading {
-    font-family: var(--font-heading);
-    font-weight: 400;
-    line-height: 0.97;
-    color: var(--text-main-title);
-    margin: 0;
-}
-
-.food-menu-heading > span {
+.food-menu-heading>span {
     display: block;
 }
 
@@ -169,7 +157,6 @@
 
 .food-menu-info {
     flex: 1;
-    min-width: 0;
 }
 
 
@@ -522,7 +509,7 @@
 
     /* Food Menu Heading */
 
-    .food-menu-heading > span {
+    .food-menu-heading>span {
         display: inline;
     }
 
@@ -610,18 +597,18 @@
 
     /* Bottom Food Image */
 
-.testimonial-image {
-    width: 100%;
-    max-width: none;
-    margin: 65px 0 0;
-}
+    .testimonial-image {
+        width: 100%;
+        max-width: none;
+        margin: 65px 0 0;
+    }
 
-.testimonial-image img {
-    width: 100%;
-    height: auto;
-    display: block;
-    object-fit: cover;
-}
+    .testimonial-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+    }
 
 }
 
@@ -640,7 +627,7 @@
     }
 
     .eat-drink-title {
-    margin-bottom: 25px;
+        margin-bottom: 25px;
     }
 
     .eat-drink-container {
@@ -684,209 +671,207 @@
     }
 
 
-/* SECTION 2: FOOD MENU */
+    /* SECTION 2: FOOD MENU */
 
-.food-menu-section {
-    padding: 30px 14px 45px;
+    .food-menu-section {
+        padding: 30px 14px 45px;
+    }
+
+    /* Section Introduction */
+
+    .food-menu-intro {
+        width: 100%;
+    }
+
+    .food-menu-heading>span {
+        display: inline;
+    }
+
+    .food-menu-description {
+        width: 100%;
+        margin: 12px 0 0;
+    }
+
+    /* Food Menu Grid */
+
+    .food-menu-grid {
+        width: 100%;
+        margin: 35px auto 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 35px;
+    }
+
+    .food-menu-column {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 35px;
+    }
+
+    /* Food Menu Item */
+
+    .food-menu-item {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 7px;
+    }
+
+    .food-menu-item img {
+        width: 90%;
+        max-width: 380px;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+    /* Food Menu Information */
+
+    .food-menu-info {
+        width: 90%;
+        max-width: 380px;
+    }
+
+    .food-menu-item-top {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .food-menu-item-top h3 {
+        margin: 0;
+    }
+
+    .food-menu-info p {
+        margin-top: 3px;
+    }
+
+    /* View Full Menu Button */
+
+    .food-menu-button {
+        margin-top: 35px;
+    }
+
+
+    /* SECTION 3: PROMOTIONAL SECTION */
+
+    .eat-drink-promo-banners {
+        height: 300px;
+    }
+
+    .eat-drink-promo-banner {
+        width: 120%;
+        left: -10%;
+        padding: 13px 0;
+    }
+
+    .eat-drink-promo-text {
+        font-size: 40px;
+        line-height: 1.2;
+    }
+
+    .promo-banner-blue {
+        top: 55px;
+    }
+
+    .promo-banner-orange {
+        top: 155px;
+    }
+
+    /* Promotional Image Cards */
+
+    .eat-drink-feature-cards {
+        width: calc(100% - 28px);
+        max-width: none;
+        margin: 0 auto;
+        padding-bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .eat-drink-feature-card {
+        width: 100%;
+        height: 300px;
+        flex: none;
+    }
+
+    /* Feature Card Content */
+
+    .eat-drink-feature-content {
+        padding: 18px 15px 15px;
+    }
+
+    .eat-drink-feature-content h2 {
+        line-height: 1.1;
+    }
+
+    .eat-drink-feature-content p {
+        max-width: 100%;
+    }
+
+
+    /* SECTION 4: CUSTOMER TESTIMONIALS */
+
+    .eat-drink-testimonials {
+        padding: 40px 0 0;
+    }
+
+    .testimonial-container {
+        width: 100%;
+        padding: 0 14px;
+        text-align: center;
+    }
+
+    /* Testimonial Slides */
+
+    .testimonial-slide h2 {
+        margin-bottom: 18px;
+    }
+
+    /* Testimonial Review */
+    .testimonial-review {
+        width: 100%;
+        max-width: none;
+        margin: 0 auto 30px;
+    }
+
+    /* Customer Avatar */
+    .testimonial-avatar {
+        width: 58px;
+        height: 58px;
+        margin: 0 auto 18px;
+    }
+
+    /* Customer Name */
+    .testimonial-slide h3 {
+        margin-bottom: 8px;
+    }
+
+    /* Testimonial Pagination */
+    .testimonial-dots {
+        gap: 12px;
+        margin-top: 24px;
+    }
+
+    /* Bottom Food Image */
+    .testimonial-image {
+        width: 100%;
+        max-width: none;
+        margin: 35px 0 0;
+    }
+
+    .testimonial-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+    }
+
 }
-
-/* Section Introduction */
-
-.food-menu-intro {
-    width: 100%;
-}
-
-.food-menu-heading > span {
-    display: inline;
-}
-
-.food-menu-description {
-    width: 100%;
-    margin: 12px 0 0;
-}
-
-/* Food Menu Grid */
-
-.food-menu-grid {
-    width: 100%;
-    margin: 35px auto 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 35px;
-}
-
-.food-menu-column {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 35px;
-}
-
-/* Food Menu Item */
-
-.food-menu-item {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 7px;
-}
-
-.food-menu-item img {
-    width: 90%;
-    max-width: 380px;
-    height: auto;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-}
-
-/* Food Menu Information */
-
-.food-menu-info {
-    width: 90%;
-    max-width: 380px;
-}
-
-.food-menu-item-top {
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 5px;
-}
-
-.food-menu-item-top h3 {
-    margin: 0;
-}
-
-.food-menu-info p {
-    margin-top: 3px;
-}
-
-/* View Full Menu Button */
-
-.food-menu-button {
-    margin-top: 35px;
-}
-
-
-/* SECTION 3: PROMOTIONAL SECTION */
-
-.eat-drink-promo-banners {
-    height: 300px;
-}
-
-.eat-drink-promo-banner {
-    width: 120%;
-    left: -10%;
-    padding: 13px 0;
-}
-
-.eat-drink-promo-text {
-    font-size: 40px;
-    line-height: 1.2;
-}
-
-.promo-banner-blue {
-    top: 55px;
-}
-
-.promo-banner-orange {
-    top: 155px;
-}
-
-/* Promotional Image Cards */
-
-.eat-drink-feature-cards {
-    width: calc(100% - 28px);
-    max-width: none;
-    margin: 0 auto;
-    padding-bottom: 40px;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
-.eat-drink-feature-card {
-    width: 100%;
-    height: 300px;
-    flex: none;
-}
-
-/* Feature Card Content */
-
-.eat-drink-feature-content {
-    padding: 18px 15px 15px;
-}
-
-.eat-drink-feature-content h2 {
-    line-height: 1.1;
-}
-
-.eat-drink-feature-content p {
-    max-width: 100%;
-}
-
-
-/* SECTION 4: CUSTOMER TESTIMONIALS */
-
-.eat-drink-testimonials {
-    padding: 40px 0 0;
-}
-
-.testimonial-container {
-    width: 100%;
-    padding: 0 14px;
-    text-align: center;
-}
-
-/* Testimonial Slides */
-
-.testimonial-slide h2 {
-    margin-bottom: 18px;
-}
-
-/* Testimonial Review */
-.testimonial-review {
-    width: 100%;
-    max-width: none;
-    margin: 0 auto 30px;
-}
-
-/* Customer Avatar */
-.testimonial-avatar {
-    width: 58px;
-    height: 58px;
-    margin: 0 auto 18px;
-}
-
-/* Customer Name */
-.testimonial-slide h3 {
-    margin-bottom: 8px;
-}
-
-/* Testimonial Pagination */
-.testimonial-dots {
-    gap: 12px;
-    margin-top: 24px;
-}
-
-/* Bottom Food Image */
-.testimonial-image {
-    width: 100%;
-    max-width: none;
-    margin: 35px 0 0;
-}
-
-.testimonial-image img {
-    width: 100%;
-    height: auto;
-    display: block;
-    object-fit: cover;
-}
-
-}
-
-
