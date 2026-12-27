@@ -12,7 +12,7 @@
     padding: 0 30px;
 }
 
-.parties-events-heading .section-tittle {
+.parties-events-heading .section-title {
     margin: 30px 0;
 }
 
@@ -34,7 +34,6 @@
 /* Individual Card */
 .parties-events-card {
     flex: 1;
-    min-width: 0;
 }
 
 /* Card Image */
@@ -197,7 +196,7 @@
     margin-bottom: 0;
 }
 
-.upcoming-events-heading .section-tittle {
+.upcoming-events-heading .section-title {
     margin: 20px 0 25px;
 }
 
@@ -246,7 +245,6 @@
 /* Ticket Details */
 .ticket-details {
     flex: 1;
-    min-width: 0;
 }
 
 .ticket-details h3 {
@@ -466,7 +464,6 @@
 
 .event-faq-question h3 {
     flex: 1;
-    min-width: 0;
     color: var(--text-main-title);
 }
 
@@ -508,7 +505,7 @@
         padding: 0 20px;
     }
 
-    .parties-events-heading .section-tittle {
+    .parties-events-heading .section-title {
         margin: 20px 0;
     }
 
@@ -749,7 +746,7 @@
         padding: 0 15px;
     }
 
-    .parties-events-heading .section-tittle {
+    .parties-events-heading .section-title {
         margin: 15px 0;
     }
 
@@ -861,7 +858,7 @@
 
     /* Section Heading */
 
-    .upcoming-events-heading .section-tittle {
+    .upcoming-events-heading .section-title {
         margin: 15px 0 20px;
     }
 
@@ -1034,11 +1031,11 @@
 
     /* Remove Extra Line Breaks */
 
-    .parties-events-heading .section-tittle br {
+    .parties-events-heading .section-title br {
         display: none;
     }
 
-    .upcoming-events-heading .section-tittle br {
+    .upcoming-events-heading .section-title br {
         display: none;
     }
 

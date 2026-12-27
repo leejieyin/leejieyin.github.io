@@ -7,7 +7,7 @@ body {
     text-align: center;
 }
 
-.pricing-hero .page-tittle {
+.pricing-hero .page-title {
     margin: 24px 0 10px;
 }
 
@@ -21,7 +21,6 @@ body {
 
 .pricing-hero-card {
     flex: 1;
-    min-width: 0;
     min-height: 270px;
     display: flex;
     flex-direction: column;
@@ -87,7 +86,6 @@ body {
 
 .pricing-photo {
     flex: 1;
-    min-width: 0;
     transition: transform 0.3s ease;
 }
 
@@ -182,7 +180,6 @@ body {
     display: block;
     flex: 1;
     width: 0;
-    min-width: 0;
     height: auto;
     aspect-ratio: 1 / 1;
     object-fit: cover;
@@ -231,7 +228,7 @@ body {
         gap: 12px;
     }
 
-    .pricing-faq-question .item-tittle {
+    .pricing-faq-question .item-title {
         font-size: 20px;
     }
 

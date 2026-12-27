@@ -108,28 +108,28 @@
 
 /* === TYPOGRAPHY === */
 
-.page-tittle,
-.section-tittle,
-.subsection-tittle,
-.item-tittle,
-.compact-tittle,
+.page-title,
+.section-title,
+.subsection-title,
+.item-title,
+.compact-title,
 .eyebrow,
 .home-hero-title {
 font-family: var(--font-heading);
 font-weight: 400;
 }
 
-.page-tittle,
-.section-tittle,
-.subsection-tittle,
-.item-tittle,
-.compact-tittle,
+.page-title,
+.section-title,
+.subsection-title,
+.item-title,
+.compact-title,
 .eyebrow
 {
 color: var(--text-main-title);
 }
 
-.page-tittle {
+.page-title {
     font-size: 76px;
     line-height: 1.1;
 }
@@ -141,22 +141,22 @@ color: var(--text-main-title);
     letter-spacing: -0.02em;
 }
 
-.section-tittle {
+.section-title {
     font-size: 57px;
     line-height: 1.1;
 }
 
-.subsection-tittle {
+.subsection-title {
     font-size: 47px;
     line-height: 1.15;
 }
 
-.item-tittle {
+.item-title {
     font-size: 35px;
     line-height: 1.1;
 }
 
-.compact-tittle {
+.compact-title {
     font-size: 23px;
     line-height: 1.2;
 }
@@ -178,7 +178,7 @@ p,
 /* === TABLET TYPOGRAPHY === */
 
 @media screen and (max-width: 1280px) {
-    .page-tittle {
+    .page-title {
         font-size: 60px;
         line-height: 1.10;
     }
@@ -188,22 +188,22 @@ p,
         line-height: 1.09;
     }
 
-    .section-tittle {
+    .section-title {
         font-size: 45px;
         line-height: 1.13;
     }
 
-    .subsection-tittle {
+    .subsection-title {
         font-size: 32px;
         line-height: 1.11;
     }
 
-    .item-tittle {
+    .item-title {
         font-size: 28px;
         line-height: 1.20;
     }
 
-    .compact-tittle {
+    .compact-title {
         font-size: 20px;
         line-height: 1.00;
     }
@@ -216,7 +216,7 @@ p,
 /* === MOBILE TYPOGRAPHY === */
 
 @media screen and (max-width: 767px) {
-    .page-tittle {
+    .page-title {
         font-size: 46px;
         line-height: 1.13;
     }
@@ -226,22 +226,22 @@ p,
         line-height: 1.13;
     }
 
-    .section-tittle {
+    .section-title {
         font-size: 36px;
         line-height: 1.08;
     }
 
-    .subsection-tittle {
+    .subsection-title {
         font-size: 31px;
         line-height: 1.13;
     }
 
-    .item-tittle {
+    .item-title {
         font-size: 26px;
         line-height: 1.12;
     }
 
-    .compact-tittle {
+    .compact-title {
         font-size: 19px;
         line-height: 1.21;
     }
@@ -282,7 +282,6 @@ p,
 .venue-overview-photos img {
     display: block;
     flex: 1;
-    min-width: 0;
     width: 0;
     height: auto;
     aspect-ratio: 380 / 418;
@@ -328,7 +327,7 @@ p,
         margin-bottom: 4vw;
     }
 
-    .venue-overview-heading .section-tittle {
+    .venue-overview-heading .section-title {
         font-size: 5.6vw;
     }
 
@@ -809,7 +808,6 @@ p,
     .footer-left {
         width: 50%;
         padding: 25px 30px 35px 20px;
-        min-width: 0;
     }
 
     /* Footer Inbox */
@@ -853,7 +851,6 @@ p,
 
     .footer-right {
         width: 50%;
-        min-width: 0;
         box-sizing: border-box;
         padding: 25px 15px 35px 30px;
     }
@@ -862,10 +859,6 @@ p,
 
     .footer-columns {
         gap: 20px;
-    }
-
-    .footer-column {
-        min-width: 0;
     }
 
     /* Footer Text */
@@ -927,7 +920,6 @@ p,
 
     .footer-left {
         width: 100%;
-        min-width: 0;
         padding: 15px 8px 0;
     }
 
@@ -994,7 +986,6 @@ p,
 
     .footer-right {
         width: 100%;
-        min-width: 0;
         padding: 38px 8px 30px;
         border-left: none;
     }
@@ -1004,10 +995,6 @@ p,
         justify-content: space-between;
         gap: 24px;
         padding-right: 8%;
-    }
-
-    .footer-column {
-        min-width: 0;
     }
 
     .footer-column h6 {

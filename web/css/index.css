@@ -60,12 +60,12 @@ body {
     margin: 0 auto;
 }
 
-.bowling-experiences .section-tittle {
+.bowling-experiences .section-title {
     margin: 24px 0 36px;
 }
 
-.bowling-experiences .section-tittle span,
-.home-pricing .section-tittle span,
+.bowling-experiences .section-title span,
+.home-pricing .section-title span,
 .home-memories-title span,
 .home-instagram-card h2 span {
     display: block;
@@ -78,7 +78,6 @@ body {
 
 .bowling-experience-card {
     flex: 1;
-    min-width: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -167,7 +166,7 @@ body {
     left: 0;
 }
 
-.home-pricing .section-tittle {
+.home-pricing .section-title {
     margin: 20px 0;
 }
 
@@ -183,7 +182,6 @@ body {
 
 .pricing-card {
     flex: 0 0 calc((100% - 28px) / 3);
-    min-width: 0;
     min-height: 298px;
     display: flex;
     flex-direction: column;
@@ -256,6 +254,8 @@ body {
 }
 
 .bowling-photo-row {
+    aspect-ratio: 25 / 4;
+    max-height: 430px;
     display: flex;
     justify-content: center;
     gap: 1.15vw;
@@ -265,8 +265,7 @@ body {
     display: block;
     flex: 0 0 auto;
     width: auto;
-    height: 16vw;
-    max-height: 430px;
+    height: 100%;
 }
 
 .bowling-photo-row .bowling-photo-repeat {
@@ -304,7 +303,7 @@ body {
     flex-wrap: wrap;
     align-items: center;
     gap: 24px;
-    min-height: 11vw;
+    min-height: 170px;
     padding: 24px 0;
     border-bottom: 1px solid var(--btn-card);
 }
@@ -327,10 +326,9 @@ body {
 
 .home-event-details {
     flex: 1;
-    min-width: 0;
 }
 
-.home-event-details .item-tittle {
+.home-event-details .item-title {
     margin-bottom: 9px;
 }
 
@@ -397,7 +395,6 @@ body {
 .home-deal-card {
     position: relative;
     flex: 1;
-    min-width: 0;
 }
 
 .home-deal-card img {
@@ -470,7 +467,7 @@ body {
     border-radius: 50%;
 }
 
-.home-testimonial figcaption .compact-tittle {
+.home-testimonial figcaption .compact-title {
     margin-bottom: 4px;
 }
 
@@ -613,6 +610,10 @@ body {
         font-size: 6.67vw;
     }
 
+    .home-event {
+        min-height: 120px;
+    }
+
     .home-event-day {
         font-size: 42px;
     }
@@ -664,7 +665,7 @@ body {
         font-size: 4.04vw;
     }
 
-    .bowling-experiences .section-tittle {
+    .bowling-experiences .section-title {
         margin: 12px 0 28px;
     }
 
@@ -715,6 +716,7 @@ body {
     }
 
     .home-event {
+        min-height: 0;
         gap: 14px;
         align-items: flex-start;
     }
@@ -757,7 +759,6 @@ body {
 
     .home-instagram-card {
         width: 100%;
-        min-height: 33.2vw;
         padding: 30px 20px;
     }
 
@@ -789,8 +790,8 @@ body {
         line-height: 1.2;
     }
 
-    .bowling-experiences .section-tittle span,
-    .home-pricing .section-tittle span,
+    .bowling-experiences .section-title span,
+    .home-pricing .section-title span,
     .home-instagram-card h2 span {
         display: inline;
     }

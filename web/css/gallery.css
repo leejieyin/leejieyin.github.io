@@ -33,28 +33,31 @@
 }
 
 .gallery-hero-photos {
-    height: 34.6vw;
     display: flex;
+    aspect-ratio: 500 / 173;
     gap: 15px;
+    overflow: hidden;
 }
 
-.gallery-hero-photos img {
+.gallery-hero-photo {
     flex: 1;
-    min-width: 0;
-    height: 100%;
-    object-fit: cover;
+    background-position: center;
+    background-size: cover;
 }
 
-.gallery-hero-photos img:first-child {
-    object-position: right;
+.gallery-hero-photo:first-child {
+    background-image: url("../images/img-gallery-morebowling.jpg");
+    background-position: right;
 }
 
-.gallery-hero-photos img:last-child {
-    object-position: left;
-}
-
-.gallery-hero-photos .gallery-hero-photo-main {
+.gallery-hero-photo-main {
     flex: 2;
+    background-image: url("../images/img-gallery-touchbowling.jpg");
+}
+
+.gallery-hero-photo:last-child {
+    background-image: url("../images/img-gallery-peopleeating.jpg");
+    background-position: left;
 }
 
 .gallery-hero-arrows {
@@ -105,7 +108,6 @@
 
 .gallery-moment {
     position: relative;
-    min-width: 0;
 }
 
 .gallery-moment-main {
@@ -171,11 +173,11 @@
 
 @media screen and (max-width: 767px) {
     .gallery-hero-intro {
-        min-height: 28vw;
+        min-height: 0;
         padding: 4vw 20px 3vw;
     }
 
-    .gallery-hero-intro .page-tittle {
+    .gallery-hero-intro .page-title {
         font-size: 6vw;
     }
 

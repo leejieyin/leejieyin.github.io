@@ -457,7 +457,6 @@
 
     .drink-images {
         flex: 1;
-        min-width: 0;
         gap: 15px;
     }
 
@@ -469,7 +468,6 @@
 
     .food-menu {
         width: 42%;
-        min-width: 0;
     }
 
     .food-menu-title {
@@ -511,7 +509,6 @@
     .food-menu-column {
         flex: 1;
         width: auto;
-        min-width: 0;
         gap: 30px;
     }
 
