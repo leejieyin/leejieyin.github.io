@@ -252,32 +252,32 @@
 
 /* Footer Inbox */
 .footer-inbox {
-    position: relative;
+    display: flex;
+    align-items: center;
     width: 440px;
+    max-width: 100%;
     margin-top: 45px;
+    padding: 7px 7px 7px 19px;
+    gap: 15px;
+    border: 1px solid #1E1A31;
 }
 
 /* Footer Email Input */
 .footer-inbox .email-input {
-    width: 100%;
-    padding: 15px 150px 15px 55px;
+    width: 55%;
+    padding: 0;
+    border: none;
 }
 
 /* Footer Email Icon */
 .footer-inbox .email-icon {
-    position: absolute;
     width: 20px;
     height: 20px;
-    left: 20px;
-    top: 50%;
-    transform: translateY(-50%);
 }
 
 /* Footer Inbox Button */
 .footer-inbox .btn-inbox {
-    position: absolute;
-    top: 8px;
-    right: 8px;
+    margin-left: auto;
 }
 
 /* Newsletter Consent */
@@ -292,26 +292,11 @@
 }
 
 /* Footer Checkbox */
-.footer-consent input[type="checkbox"] {
-    appearance: none;
+
+.footer-consent input {
     width: 20px;
     height: 20px;
-    flex-shrink: 0;
-    border: 2px solid var(--btn-border-white);
-    border-radius: 4px;
-    background-color: transparent;
     cursor: pointer;
-    transition: all 0.3s ease;
-}
-
-/* Checkbox Checked */
-.footer-consent input[type="checkbox"]:checked {
-    background-color: var(--btn-bg-orange);
-    border-color: var(--btn-bg-orange);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 8 3 3 7-7' fill='none' stroke='%23FFFEFE' stroke-width='2'/%3E%3C/svg%3E");
-    background-size: 14px;
-    background-position: center;
-    background-repeat: no-repeat;
 }
 
 .footer-consent a {
@@ -425,9 +410,6 @@
         row-gap: 8px;
     }
 
-    .footer-social-links .btn-social-media {
-        flex: 0 0 auto;
-    }
 }
 
 /* ========================================
@@ -462,19 +444,12 @@
     .footer-inbox {
         width: 100%;
         max-width: 460px;
-    }
-
-    .footer-inbox .email-input {
-        padding: 12px 125px 12px 45px;
-    }
-
-    .footer-inbox .email-icon {
-        left: 15px;
+        padding: 5px 5px 5px 14px;
+        gap: 10px;
     }
 
     .footer-inbox .btn-inbox {
-        top: 6px;
-        right: 6px;
+        padding: 11px 18px;
     }
 
     /* Newsletter Consent */
@@ -540,12 +515,31 @@
     /* Footer Brand */
 
     .footer-brand {
-        font-size: clamp(180px, 23vw, 400px);
+        font-size: 23vw;
     }
 
 }
 
+/* Small Tablet Footer */
 
+@media screen and (min-width: 768px) and (max-width: 879px) {
+
+    .footer-inbox {
+        gap: 6px;
+        padding-left: 10px;
+    }
+
+    .footer-inbox .email-input {
+        width: 50%;
+        font-size: 14px;
+    }
+
+    .footer-inbox .btn-inbox {
+        padding: 11px 10px;
+        font-size: 14px;
+    }
+
+}
 
 /* ========================================
    MOBILE RESPONSIVE - FOOTER
@@ -589,21 +583,23 @@
         width: 100%;
         max-width: none;
         margin-top: 20px;
+        padding: 4px 4px 4px 10px;
+        gap: 8px;
     }
 
     .footer-inbox .email-input {
-        padding: 9px 105px 9px 38px;
+        width: 50%;
+        font-size: 13px;
     }
 
     .footer-inbox .email-icon {
         width: 16px;
         height: 16px;
-        left: 11px;
     }
 
     .footer-inbox .btn-inbox {
-        top: 5px;
-        right: 5px;
+        padding: 10px 10px;
+        font-size: 14px;
     }
 
     /* Consent */

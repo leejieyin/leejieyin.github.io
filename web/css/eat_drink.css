@@ -156,7 +156,7 @@
 /* Food Menu Information */
 
 .food-menu-info {
-    flex: 1;
+    width: 100%;
 }
 
 /* Menu Item Name and Price */
@@ -203,7 +203,6 @@
 /* Promotional Banners */
 
 .eat-drink-promo-banners {
-    position: relative;
     width: 100%;
     height: 740px;
     overflow: hidden;
@@ -213,9 +212,8 @@
 /* Common Promotional Banner */
 
 .eat-drink-promo-banner {
-    position: absolute;
     width: 110%;
-    left: -5%;
+    margin-left: -5%;
     padding: 25px 0;
 }
 
@@ -235,7 +233,7 @@
 /* Blue Promotional Banner */
 
 .promo-banner-blue {
-    top: 100px;
+    margin-top: 100px;
     background-color: #9CB7C9;
     transform: rotate(3deg);
 }
@@ -244,7 +242,7 @@
 /* Orange Promotional Banner */
 
 .promo-banner-orange {
-    top: 300px;
+    margin-top: 30px;
     background-color: #F25823;
     transform: rotate(-7deg);
 }
@@ -253,10 +251,9 @@
 /* Promotional Image Cards */
 
 .eat-drink-feature-cards {
-    width: calc(100% - 160px);
-    max-width: 1284px;
+    max-width: 1444px;
     margin: 0 auto;
-    padding-bottom: 74px;
+    padding: 0 80px 74px;
     display: flex;
     gap: 20px;
 }
@@ -265,50 +262,45 @@
 /* Feature Card */
 
 .eat-drink-feature-card {
-    position: relative;
     display: block;
-    flex: 1;
-    height: auto;
-    overflow: hidden;
+    width: 50%;
     text-decoration: none;
-    transition: transform 0.3s ease;
-}
 
-.eat-drink-feature-card:hover {
-    transform: scale(0.97);
-}
+    /* EXTRA 04 - Image proportion */
+    aspect-ratio: 356 / 309;
 
-
-/* Feature Card Image */
-
-.eat-drink-feature-card img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
+    /* EXTRA 05 - Background image */
+    background-size: cover;
+    background-position: center;
 }
 
 
-/* Dark Overlay */
+/* Bowling Fun Image */
 
-.eat-drink-feature-card::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-color: rgba(0, 0, 0, 0.2);
+.bowling_fun {
+    background-image: url("../images/bowling_fun.png");
+}
+
+
+/* Let's Bowl Image */
+
+.let_bow {
+    background-image: url("../images/let_bow.png");
 }
 
 
 /* Feature Card Content */
 
 .eat-drink-feature-content {
-    position: absolute;
-    inset: 0;
-    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2);
+
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
+
     padding: 85px 30px 30px;
     text-align: center;
     color: #FFFEFE;
@@ -346,18 +338,6 @@
     width: 100%;
     text-align: center;
 }
-
-
-/* Testimonial Slides */
-
-.testimonial-slide {
-    display: none;
-}
-
-.testimonial-slide.is-active {
-    display: block;
-}
-
 
 /* Testimonial Heading */
 
@@ -451,17 +431,21 @@
     }
 
     .eat-drink-container {
-        max-width: 100%;
-        gap: 30px;
+    max-width: 100%;
     }
 
     .drink-images {
-        flex: 1;
+        width: 58%;
+        padding-right: 30px;
         gap: 15px;
     }
 
+    .drink-images div {
+        width: 50%;
+    }
+
     .drink-images img {
-        width: calc((100% - 15px) / 2);
+        width: 100%;
         height: auto;
         aspect-ratio: 278 / 473;
     }
@@ -507,8 +491,7 @@
     }
 
     .food-menu-column {
-        flex: 1;
-        width: auto;
+        width: 50%;
         gap: 30px;
     }
 
@@ -519,7 +502,7 @@
     .food-menu-item img {
         width: 85px;
         height: 85px;
-        flex-shrink: 0;
+        min-width: 85px;
     }
 
     .food-menu-item-top {
@@ -542,18 +525,17 @@
     }
 
     .promo-banner-blue {
-        top: 90px;
+        margin-top: 90px;
     }
 
     .promo-banner-orange {
-        top: 260px;
+        margin-top: 30px;
     }
 
     .eat-drink-feature-cards {
-        width: calc(100% - 80px);
-        max-width: 900px;
+        max-width: 980px;
+        padding: 0 40px 60px;
         gap: 15px;
-        padding-bottom: 60px;
     }
 
     .eat-drink-feature-content {
@@ -572,7 +554,8 @@
     }
 
     .testimonial-review {
-        width: calc(100% - 80px);
+        max-width: 820px;
+        padding: 0 40px;
         margin-bottom: 35px;
     }
 
@@ -625,8 +608,12 @@
         gap: 9px;
     }
 
+    .drink-images div {
+    width: 50%;
+    }
+
     .drink-images img {
-        width: calc((100% - 9px) / 2);
+        width: 100%;
         height: auto;
         aspect-ratio: 278 / 473;
         object-fit: cover;
@@ -748,7 +735,7 @@
 
     .eat-drink-promo-banner {
         width: 120%;
-        left: -10%;
+        margin-left: -10%;
         padding: 13px 0;
     }
 
@@ -758,29 +745,28 @@
     }
 
     .promo-banner-blue {
-        top: 55px;
+        margin-top: 55px;
     }
 
     .promo-banner-orange {
-        top: 155px;
+        margin-top: 26px;
     }
 
     /* Promotional Image Cards */
 
     .eat-drink-feature-cards {
-        width: calc(100% - 28px);
-        max-width: none;
-        margin: 0 auto;
-        padding-bottom: 40px;
-        display: flex;
-        flex-direction: column;
-        gap: 16px;
+    max-width: none;
+    margin: 0 auto;
+    padding: 0 14px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
     }
 
     .eat-drink-feature-card {
         width: 100%;
         height: 300px;
-        flex: none;
+        aspect-ratio: auto;
     }
 
     /* Feature Card Content */
