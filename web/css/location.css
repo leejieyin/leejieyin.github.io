@@ -131,21 +131,32 @@
 /* Email Input */
 
 .location-inbox {
-    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 7px 7px 14px;
+    border: 1px solid var(--email-border);
 }
+
+/* Email Icon */
 
 .location-inbox .email-icon {
-    position: absolute;
     width: 20px;
     height: 20px;
-    left: 15px;
-    top: 19px;
 }
 
+/* Email Address */
+
+.location-inbox .email-input {
+    width: 55%;
+    padding: 0;
+    border: none;
+}
+
+/* Get Started Button */
+
 .location-inbox .btn-orange {
-    position: absolute;
-    top: 8px;
-    right: 8px;
+    margin-left: auto;
 }
 
 /* Consent */
@@ -170,57 +181,94 @@
 /* INSTAGRAM */
 
 .home-instagram {
-    --instagram-spacing: 90px;
-    --instagram-column-gap: 64px;
-    padding-top: var(--instagram-spacing);
+    padding-top: 90px;
     background-color: var(--bg-footer);
 }
 
+
+/* Instagram Layout */
+
 .home-instagram-content {
     display: flex;
-    gap: var(--instagram-column-gap);
-    padding: 0 45px var(--instagram-spacing);
+    gap: 64px;
+    padding: 0 45px 90px;
     border-bottom: 1px solid var(--text-main-title);
 }
 
+
+/* Instagram Card */
+
 .home-instagram-card {
-    position: relative;
     width: 53%;
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
     gap: 12px;
     padding: 24px 20px;
-    background: #f5c8f6 url("../images/img-bgpink.jpg") center / 100% 100% no-repeat;
+
+    background-color: #F5C8F6;
+    background-image: url("../images/img-bgpink.jpg");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
     color: var(--text-main-title);
     text-align: center;
 }
+
+
+/* Instagram Icon */
+
+.home-instagram-card img {
+    margin-top: auto;
+}
+
+
+/* Instagram Username */
 
 .home-instagram-handle {
     font-family: var(--font-base);
     font-size: 15px;
 }
 
+
+/* Instagram Bottom Text */
+
 .home-instagram-note {
-    position: absolute;
-    bottom: 32px;
+    margin-top: auto;
     font-size: 13px;
 }
 
+
+/* Instagram Photos */
+
 .home-instagram-photos {
+    width: 47%;
     display: flex;
-    flex: 1;
-    flex-wrap: wrap;
-    align-content: center;
-    gap: 12px var(--instagram-column-gap);
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
 }
+
+
+/* Instagram Photo Row */
+
+.home-instagram-photos div {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Instagram Images */
 
 .home-instagram-photos img {
     display: block;
-    width: calc((100% - var(--instagram-column-gap)) / 2);
+    width: 46%;
     height: auto;
+
+    /* EXTRA - Maintain image proportion */
     aspect-ratio: 427 / 415;
+
+    /* EXTRA - Prevent image distortion */
     object-fit: cover;
 }
 
@@ -299,7 +347,6 @@
         padding-top: 15px;
     }
 
-
     /* SECTION  - MAILBOX */
 
     .location-newsletter-container {
@@ -315,6 +362,12 @@
         width: 50%;
     }
 
+    /* Email Input */
+
+    .location-inbox .btn-orange {
+        padding: 12px 14px;
+        font-size: 14px;
+    }
 
     /* Email Consent */
 
@@ -325,17 +378,20 @@
     /* SECTION - INSTAGRAM */
 
     .home-instagram {
-        --instagram-spacing: 64px;
-        --instagram-column-gap: 32px;
-    }
-
-    .home-instagram-card h2 {
-    font-size: 3.65vw;
+        padding-top: 64px;
     }
 
     .home-instagram-content {
-        padding-left: 40px;
-        padding-right: 40px;
+        padding: 0 40px 64px;
+        gap: 32px;
+    }
+
+    .home-instagram-card h2 {
+        font-size: 3.65vw;
+    }
+
+    .home-instagram-photos img {
+        width: 48%;
     }
 
 }
@@ -463,14 +519,26 @@
         width: 100%;
     }
 
-
     /* Email Input */
+
+    .location-inbox {
+        padding: 5px 5px 5px 10px;
+        gap: 6px;
+    }
 
     .location-inbox .email-icon {
         width: 16px;
         height: 16px;
-        left: 12px;
-        top: 21px;
+    }
+
+    .location-inbox .email-input {
+        width: 50%;
+        font-size: 13px;
+    }
+
+    .location-inbox .btn-orange {
+        padding: 10px 8px;
+        font-size: 12px;
     }
 
     /* Consent */
@@ -488,42 +556,44 @@
     /* SECTION - INSTAGRAM */
 
     .home-instagram {
-        --instagram-spacing: 64px;
-        --instagram-column-gap: 2.55vw;
+        padding-top: 64px;
     }
 
     .home-instagram-content {
         flex-direction: column;
-        padding-left: 20px;
-        padding-right: 20px;
+        padding: 0 20px 64px;
+        gap: 2.55vw;
     }
 
     /* Instagram Card */
-
     .home-instagram-card {
         width: 100%;
         padding: 30px 20px;
     }
-    
+
     .home-instagram-card h2 {
         font-size: 5vw;
     }
+
     .home-instagram-card h2 span {
         display: inline;
     }
 
     .home-instagram-note {
-        position: static;
         margin-top: 10px;
         line-height: 1.2;
     }
 
-
     /* Instagram Photos */
 
     .home-instagram-photos {
-        flex: none;
-        gap: var(--instagram-column-gap);
+        width: 100%;
+        gap: 2.55vw;
     }
+
+    .home-instagram-photos img {
+        width: 48.5%;
+    }
+
 
 }

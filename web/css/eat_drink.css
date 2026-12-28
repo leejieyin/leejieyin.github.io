@@ -431,7 +431,7 @@
     }
 
     .eat-drink-container {
-    max-width: 100%;
+        max-width: 100%;
     }
 
     .drink-images {
@@ -502,7 +502,6 @@
     .food-menu-item img {
         width: 85px;
         height: 85px;
-        min-width: 85px;
     }
 
     .food-menu-item-top {
@@ -566,14 +565,6 @@
         max-width: none;
         margin: 65px 0 0;
     }
-
-    .testimonial-image img {
-        width: 100%;
-        height: auto;
-        display: block;
-        object-fit: cover;
-    }
-
 }
 
 
@@ -609,7 +600,7 @@
     }
 
     .drink-images div {
-    width: 50%;
+        width: 50%;
     }
 
     .drink-images img {
@@ -755,13 +746,13 @@
     /* Promotional Image Cards */
 
     .eat-drink-feature-cards {
-    max-width: none;
-    margin: 0 auto;
-    padding: 0 14px 40px;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    }
+        max-width: none;
+        margin: 0 auto;
+        padding: 0 14px 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        }
 
     .eat-drink-feature-card {
         width: 100%;
@@ -833,12 +824,4 @@
         max-width: none;
         margin: 35px 0 0;
     }
-
-    .testimonial-image img {
-        width: 100%;
-        height: auto;
-        display: block;
-        object-fit: cover;
-    }
-
 }
