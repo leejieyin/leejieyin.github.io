@@ -119,6 +119,7 @@ body {
 /* BOWLING BANNER */
 
 .bowling-banner {
+    --bowling-banner-gap: 4.7vw;
     overflow: hidden;
     padding: 5vw 0;
     color: var(--text-runningbar-dark);
@@ -129,12 +130,15 @@ body {
 }
 
 .bowling-banner-row {
-    position: relative;
-    left: -8vw;
+    display: flex;
+    width: max-content;
+}
+
+.bowling-banner-item {
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 4.7vw;
+    gap: var(--bowling-banner-gap);
+    padding-right: var(--bowling-banner-gap);
 }
 
 .bowling-banner-ball {
@@ -559,12 +563,9 @@ body {
     }
 
     .bowling-banner {
+        --bowling-banner-gap: 74px;
         padding: 78px 0;
         font-size: 270px;
-    }
-
-    .bowling-banner-row {
-        gap: 74px;
     }
 
 }
@@ -682,17 +683,9 @@ body {
     }
 
     .bowling-banner {
+        --bowling-banner-gap: 0.24em;
         font-size: 14vw;
         padding: 35px 0;
-    }
-
-    .bowling-banner-row {
-        left: 0;
-        gap: 0.24em;
-    }
-
-    .bowling-banner-repeat {
-        display: none;
     }
 
     .pricing-plans {

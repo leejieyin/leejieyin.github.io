@@ -104,7 +104,14 @@ body {
     margin-bottom: 120px;
 }
 
+.pricing-running-bar-track {
+    display: flex;
+    width: max-content;
+}
+
 .pricing-running-bar h2 {
+    flex: 0 0 auto;
+    padding-right: 0.6em;
     color: var(--text-runningbar-dark);
     font-size: 157px;
     white-space: nowrap;
@@ -254,5 +261,17 @@ body {
     .pricing-instagram-photos img {
         flex: none;
         width: calc((100% - 20px) / 2);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pricing-running-bar-track {
+        width: auto;
+    }
+
+    .pricing-running-bar h2 {
+        flex: 1;
+        padding: 0 20px;
+        white-space: normal;
     }
 }
