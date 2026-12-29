@@ -116,6 +116,15 @@ if (eventsTrack) {
 
 }
 
+// Locations Section Fade In Animation
+
+gsap.from(".location-container", {
+    opacity: 0,
+    y: 30,
+    duration: 1,
+    ease: "power2.out"
+});
+
 // Footer Fade In
 gsap.registerPlugin(ScrollTrigger);
 
