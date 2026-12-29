@@ -68,7 +68,13 @@
     background-color: var(--bg-main-light);
 }
 
-/* Statistics */
+/* Fade In Animation */
+
+.parties-events-section .fade-in {
+    opacity: 0;
+}
+
+/* Statistics Number Animation*/
 .event-statistics {
     display: flex;
     justify-content: space-between;
@@ -160,11 +166,21 @@
     background-color: var(--bg-main-light);
 }
 
-/* Static Running Bar */
+/* Running Bar */
 .events-running-bar {
     width: 100%;
     overflow: hidden;
     margin-bottom: 120px;
+}
+
+.events-running-bar-track {
+    display: flex;
+    width: max-content;
+}
+
+.events-running-bar-item {
+    display: flex;
+    align-items: center;
 }
 
 .events-running-bar h2 {
@@ -833,7 +849,7 @@
 
     /* Ticket Date */
 
-        .ticket-date {
+    .ticket-date {
         width: 100%;
         gap: 8px;
         align-items: center;

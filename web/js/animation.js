@@ -1,7 +1,7 @@
 // Header Logo
 gsap.to(".header-logo", {
-	opacity: 1,
-	duration: 2
+    opacity: 1,
+    duration: 2
 });
 
 // Home and Pricing marquees
@@ -45,6 +45,31 @@ document.querySelectorAll(".bowling-banner-row, .pricing-running-bar-track").for
     resizeObserver.observe(banner);
     resizeObserver.observe(item);
     marqueeMotion.addEventListener("change", updateMarquee);
+});
+
+// Parties and Events Section Fade In Animation
+
+gsap.to(".parties-events-section .fade-in", {
+    opacity: 1,
+    duration: 1,
+    stagger: 0.2,
+    ease: "power2.out"
+});
+
+// Events Running Bar
+
+const eventsBar = document.querySelector(".events-running-bar");
+const eventsTrack = document.querySelector(".events-running-bar-track");
+const eventsItem = eventsTrack.firstElementChild;
+
+const eventsCopy = eventsItem.cloneNode(true);
+eventsTrack.append(eventsCopy);
+
+gsap.to(eventsTrack, {
+    x: -eventsItem.offsetWidth,
+    duration: eventsItem.offsetWidth / 100,
+    repeat: -1,
+    ease: "none"
 });
 
 // Footer Fade In
