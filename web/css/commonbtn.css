@@ -134,3 +134,8 @@
     line-height: 1.2;
     letter-spacing: normal;
 }
+
+.footer .btn-social-media:hover {
+    border-color: var(--btn-border-white-hover);
+    color: var(--btn-border-white-hover);
+}

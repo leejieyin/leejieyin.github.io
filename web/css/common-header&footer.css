@@ -367,7 +367,8 @@
     text-decoration: none;
 }
 
-.footer-links a:hover {
+.footer-links a:hover,
+.footer-column p:hover {
     color: var(--text-footer-hover);
 }
 

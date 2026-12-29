@@ -215,6 +215,7 @@
     width: 110%;
     margin-left: -5%;
     padding: 25px 0;
+    display: flex;
 }
 
 
@@ -227,6 +228,9 @@
     line-height: 1.2;
     color: #FFFEFE;
     white-space: nowrap;
+    flex-shrink: 0;
+    padding-right: 50px;
+    margin: 0;
 }
 
 

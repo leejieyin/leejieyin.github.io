@@ -47,6 +47,46 @@ document.querySelectorAll(".bowling-banner-row, .pricing-running-bar-track").for
     marqueeMotion.addEventListener("change", updateMarquee);
 });
 
+// Eat and Drink Section Fade In Animation
+
+gsap.from(".eat-drink-title, .drink-images, .eat-drink-section .food-menu", {
+    opacity: 0,
+    y: 40,
+    duration: 1,
+    stagger: 0.2,
+    ease: "power2.out"
+});
+
+// Eat and Drink Running Bar
+
+document.querySelectorAll(".eat-drink-promo-banner").forEach((banner) => {
+
+    const item = banner.firstElementChild;
+
+    const copy = item.cloneNode(true);
+    banner.append(copy);
+
+});
+
+// Blue Running Bar
+
+gsap.to(".promo-banner-blue .eat-drink-promo-text", {
+    xPercent: -100,
+    duration: 35,
+    repeat: -1,
+    ease: "none"
+});
+
+
+// Orange Running Bar
+
+gsap.from(".promo-banner-orange .eat-drink-promo-text", {
+    xPercent: -100,
+    duration: 35,
+    repeat: -1,
+    ease: "none"
+});
+
 // Parties and Events Section Fade In Animation
 
 gsap.to(".parties-events-section .fade-in", {
@@ -58,19 +98,23 @@ gsap.to(".parties-events-section .fade-in", {
 
 // Events Running Bar
 
-const eventsBar = document.querySelector(".events-running-bar");
 const eventsTrack = document.querySelector(".events-running-bar-track");
-const eventsItem = eventsTrack.firstElementChild;
 
-const eventsCopy = eventsItem.cloneNode(true);
-eventsTrack.append(eventsCopy);
+if (eventsTrack) {
 
-gsap.to(eventsTrack, {
-    x: -eventsItem.offsetWidth,
-    duration: eventsItem.offsetWidth / 100,
-    repeat: -1,
-    ease: "none"
-});
+    const eventsItem = eventsTrack.firstElementChild;
+
+    const eventsCopy = eventsItem.cloneNode(true);
+    eventsTrack.append(eventsCopy);
+
+    gsap.to(eventsTrack, {
+        x: -eventsItem.offsetWidth,
+        duration: eventsItem.offsetWidth / 100,
+        repeat: -1,
+        ease: "none"
+    });
+
+}
 
 // Footer Fade In
 gsap.registerPlugin(ScrollTrigger);
