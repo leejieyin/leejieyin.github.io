@@ -183,12 +183,9 @@
 
     .header-nav a:hover,
     .header-nav a:focus,
-    .header-nav a[aria-current="page"] {
-        color: var(--text-navbar-light-hover);
-    }
-
+    .header-nav a[aria-current="page"],
     .header-home .header-nav a[aria-current="page"] {
-        background-color: var(--bg-main-light);
+        color: var(--text-navbar-light-hover);
     }
 }
 

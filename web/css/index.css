@@ -801,7 +801,11 @@ body {
 }
 
 @media screen and (max-width: 540px) {
-    .home-event-details {
-        flex-basis: calc(100% - 114px);
+    .home-event {
+        flex-direction: column;
+    }
+
+    .home-event-date {
+        flex-basis: auto;
     }
 }
